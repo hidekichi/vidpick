@@ -13,12 +13,29 @@ const buildItem = (d) => {
   const label  = typeof STATUS[status].label === "function"
     ? STATUS[status].label(d)
     : STATUS[status].label;
+
+  // リストアイテムの日付とラベルを設定
+  // youtubeには「配信」が入るのでそれを目印に
+  const itemYear = d.year.includes("配信") ? d.year.replace("配信", "") : d.year;
+  const itemYearLabel = d.year.includes("配信") ? d.year : `${d.year}年放送`;
+
+  // 関数 - 14字以上のタイトルを12文字に丸めて「…」を付与
+  // マウスホバー文字数対策
+  const truncateTextSafe = (text) => {
+    const chars = [...text];
+    return chars.length >= 14 ? chars.slice(0, 12).join('') + '…' : text;
+  };
+
+  // タイトルを指定文字数で丸める
+  const truncateTitle = truncateTextSafe(d.title);
+
   const castStr = d.cast.map(c => c.split("：")[0].trim()).join("、");
   const url = d.thumbLinkUrl ?? d.links[0]?.url ?? "";
+  // list-item 表示部分
   return `<div class="list-item status-${status}" data-cast="${castStr}">
-    <span class="list-badge status-${status}">${label}</span>
-    <a href="${url}" target="_blank">
-      ${d.title}${d.episode ? `　${d.episode}` : ""}
+    <span class="list-badge status-${status}" title="${label}">${label}</span>
+    <a href="${url}" target="_blank" title="${truncateTitle} 動画ページへのリンク">
+      <span class="list-item-year" title="${itemYearLabel}">${itemYear}</span>${d.title}${d.episode ? `　${d.episode}` : ""}
     </a>
   </div>`;
 };
