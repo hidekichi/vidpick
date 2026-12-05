@@ -336,6 +336,7 @@ const loadThumbnail = (cardEl, thumbSrc, linkUrl, fallbackSrc = null, timeoutMs 
   const thumbEl = cardEl.querySelector(".thumbnail");
   if (!thumbEl) return;
 
+
   // この呼び出し固有のトークン。DOM入れ替え・二重リロード対策
   const token = Symbol();
   thumbEl._loadToken = token;
@@ -344,7 +345,7 @@ const loadThumbnail = (cardEl, thumbSrc, linkUrl, fallbackSrc = null, timeoutMs 
   const renderSuccess = (img, src) => {
     if (isStale()) return;
     const a = Object.assign(document.createElement("a"),
-      { href: linkUrl, target: "_blank", title: "リンク" });
+      { href: linkUrl, target: "_blank", title: `動画ページへのリンク` });
     a.appendChild(img);
     thumbEl.innerHTML = "";
     thumbEl.appendChild(a);
