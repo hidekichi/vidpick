@@ -336,7 +336,6 @@ const loadThumbnail = (cardEl, thumbSrc, linkUrl, fallbackSrc = null, timeoutMs 
   const thumbEl = cardEl.querySelector(".thumbnail");
   if (!thumbEl) return;
 
-
   // この呼び出し固有のトークン。DOM入れ替え・二重リロード対策
   const token = Symbol();
   thumbEl._loadToken = token;
