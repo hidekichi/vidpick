@@ -8,6 +8,7 @@ import { embbedYoutubePlayer } from "./module/embedYoutubePlayer.js";
 import { insertLoadlazy, externalLink, clearButton } from "./module/utils.js";
 import { initTooltip } from "./module/tooltip.js";
 import { initIndexCastSearch } from "./module/list-builder.js";
+import { getDetail } from "./module/get-detail.js";
 // import { set_isFeatured } from "./module/isFeaturedDiv.js";
 
 const layout = document.querySelector(".layout");
@@ -62,6 +63,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     formattingSorting();
     buildList(getVideoData());
     initCastSearch();
+    getDetail();
 
     //const busyman = document.querySelector(".busyman");
 

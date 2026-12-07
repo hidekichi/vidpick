@@ -34,8 +34,9 @@ const buildItem = (d) => {
   // list-item 表示部分
   return `<div class="list-item status-${status}" data-cast="${castStr}">
     <span class="list-badge status-${status}" title="${label}">${label}</span>
+    <span class="list-item-year" title="${itemYearLabel}">${itemYear}</span>
     <a href="${url}" target="_blank" title="${truncateTitle} 動画ページへのリンク">
-      <span class="list-item-year" title="${itemYearLabel}">${itemYear}</span>${d.title}${d.episode ? `　${d.episode}` : ""}
+      ${d.title}${d.episode ? `　${d.episode}` : ""}
     </a>
   </div>`;
 };
