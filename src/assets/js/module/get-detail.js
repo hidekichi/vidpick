@@ -32,7 +32,8 @@ function setViewPosition(link) {
   view.style.top = `${top}px`;
 }
 
-function viewDetail(parent, targetLink) {
+function viewDetail(parent, targetLink, media) {
+  if (!media.matches) return;
 
   if (view && parent) {
     view.classList.remove("hidden");
@@ -71,6 +72,9 @@ function getCard(cat, title) {
 }
 
 export function getDetail() {
+
+  const media = window.matchMedia('(width >= 1000px)');
+
   document.querySelectorAll(".list-item a").forEach((list) => {
     list.addEventListener("mouseenter", (e) => {
       const targetLink = e.currentTarget;
@@ -84,7 +88,7 @@ export function getDetail() {
 
       const getcard = getCard(category, listTitle);
       //console.log("paremt: ", getcard);
-      viewDetail(getcard, targetLink);
+      viewDetail(getcard, targetLink, media);
     });
 
     list.addEventListener("mouseleave", () => {
