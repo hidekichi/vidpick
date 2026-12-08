@@ -6,16 +6,6 @@ function setViewPosition(link) {
   const margin = 12;
   const gap = 48;
 
-  // 左右の位置
-  if (rect.left < window.innerWidth / 2) {
-    view.style.left = `${rect.right + gap}px`;
-    view.style.right = "auto";
-  } else {
-    view.style.left = "auto";
-    view.style.right =
-      `${window.innerWidth - rect.left + gap}px`;
-  }
-
   // 上下の位置
   const viewHeight = view.offsetHeight;
 
@@ -30,6 +20,16 @@ function setViewPosition(link) {
   top = Math.max(margin, top);
 
   view.style.top = `${top}px`;
+
+  // 左右の位置
+  if (rect.left < window.innerWidth / 2) {
+    view.style.left = `${rect.right + gap}px`;
+    view.style.right = "auto";
+  } else {
+    view.style.left = "auto";
+    view.style.right =
+      `${window.innerWidth - rect.left + gap}px`;
+  }
 }
 
 function viewDetail(parent, targetLink, media) {
