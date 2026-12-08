@@ -2,12 +2,14 @@ const view = document.querySelector(".list-view");
 
 function setViewPosition(link) {
   const rect = link.getBoundingClientRect();
+  const linkWidth = link.outerWidth;
 
   const margin = 12;
   const gap = 48;
 
   // 上下の位置
   const viewHeight = view.offsetHeight;
+  // const viewHeight = view.outerHeight;
 
   let top = rect.top;
 
