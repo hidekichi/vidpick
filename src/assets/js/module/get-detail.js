@@ -50,20 +50,30 @@ function deleteDetail() {
   view.classList.add("hidden");
 }
 
-function getCard(cat, title) {
+function getCard(cat, title, link) {
   const category = document.getElementById(cat);
   if (!category) return null;
 
   const targetEl = Array.from(category.querySelectorAll(".head .title"));
 
+/*
   const matchedTitleEl = targetEl.find((titleElement) => {
     const cardTitles = titleElement.textContent.trim();
     return cardTitles.length > 0 && title.includes(cardTitles);
   });
 
   if (!matchedTitleEl) return null;
+*/
+  const targetElLink = Array.from(category.querySelectorAll(".link a"));
 
-  const parentP = matchedTitleEl.closest("p");
+  const matchedLinkEl = targetElLink.find((linkElement) => {
+    const cardLink = linkElement.href.trim();
+    return cardLink.length > 0 && link.includes(cardLink);
+  });
+
+  if (!matchedLinkEl) return null;
+
+  const parentP = matchedLinkEl.closest("p");
   if (!parentP) return null;
 
   const clonedParent = parentP.cloneNode(true);
@@ -79,6 +89,9 @@ export function getDetail() {
     list.addEventListener("mouseenter", (e) => {
       const targetLink = e.currentTarget;
       const listTitle = targetLink.textContent.trim();
+      const listLink = targetLink.href;
+
+      //console.log("link: ",listLink)
 
       // cardのcategoryを得る
       const parentList = targetLink.closest(".list");
@@ -86,7 +99,7 @@ export function getDetail() {
         ? parentList.className.replace("list", "").trim()
         : "";
 
-      const getcard = getCard(category, listTitle);
+      const getcard = getCard(category, listTitle, listLink);
       //console.log("paremt: ", getcard);
       viewDetail(getcard, targetLink, media);
     });
