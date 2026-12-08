@@ -1753,12 +1753,12 @@ p:is(.tver, .yt) {
   padding: 1em;
   pointer-events: none;
   border-radius: 8px;
+    max-height: calc(100vh - 24px);
 
   &.visible {
     display: block;
     z-index: 1000;
     width: 420px;
-    max-height: calc(100vh - 24px);
     border: 1px solid rgb(34 211 238 / 0.05);
     background-color: oklch(0.2 0.04 216.9);
     box-shadow:

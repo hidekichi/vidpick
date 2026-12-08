@@ -1,15 +1,16 @@
 const view = document.querySelector(".list-view");
 
 function setViewPosition(link) {
-  const rect = link.getBoundingClientRect();
-  const linkWidth = link.outerWidth;
+  // ★重要：先に表示状態（または visibility: hidden で描画状態）にして高さを確定させる
+  view.style.visibility = 'hidden';
+  view.style.display = 'block'; // すでに表示中なら不要
 
+  const rect = link.getBoundingClientRect();
   const margin = 12;
   const gap = 48;
 
-  // 上下の位置
+  // 表示状態にした後なので、正確な高さが取れる
   const viewHeight = view.offsetHeight;
-  // const viewHeight = view.outerHeight;
 
   let top = rect.top;
 
@@ -29,10 +30,13 @@ function setViewPosition(link) {
     view.style.right = "auto";
   } else {
     view.style.left = "auto";
-    view.style.right =
-      `${window.innerWidth - rect.left + gap}px`;
+    view.style.right = `${window.innerWidth - rect.left + gap}px`;
   }
+
+  // 位置が決まったら見えるようにする
+  view.style.visibility = 'visible';
 }
+
 
 function viewDetail(parent, targetLink, media) {
   if (!media.matches) return;
