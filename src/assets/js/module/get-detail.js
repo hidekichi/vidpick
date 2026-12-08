@@ -3,7 +3,7 @@ const view = document.querySelector(".list-view");
 function setViewPosition(link) {
   // ★重要：先に表示状態（または visibility: hidden で描画状態）にして高さを確定させる
   view.style.visibility = 'hidden';
-  view.style.display = 'block'; // すでに表示中なら不要
+  view.hidden = false; // すでに表示中なら不要
 
   const rect = link.getBoundingClientRect();
   const margin = 12;
@@ -42,8 +42,9 @@ function viewDetail(parent, targetLink, media) {
   if (!media.matches) return;
 
   if (view && parent) {
-    view.classList.remove("hidden");
-    view.classList.add("visible"); // 必要に応じて "visible" に統一してください
+    //view.classList.remove("hidden");
+    //view.classList.add("visible"); // 必要に応じて "visible" に統一してください
+    view.style.visibility = "visible";
     view.append(parent);
   }
 
@@ -52,8 +53,9 @@ function viewDetail(parent, targetLink, media) {
 
 function deleteDetail() {
   if (!view) return;
-  view.classList.remove("visible");
-  view.classList.add("hidden");
+  //view.classList.remove("visible");
+  //view.classList.add("hidden");
+  view.style.visibility = "hidden";
 }
 
 function getCard(cat, title, link) {
