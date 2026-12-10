@@ -75,6 +75,7 @@ const fromYT = (blockText) => {
 };
 
 // メイン：ファイル全体からキャストを抽出（重複なし・期限切れ除外）
+
 const extractCast = (fileContent) => {
   const result = new Set();
 
@@ -91,4 +92,22 @@ const extractCast = (fileContent) => {
   return [...result];
 };
 
-export { extractCast };
+// export { extractCast };
+
+// 作品(ブロック)ごとの配列で返す
+const extractCastByBlock = (fileContent) => {
+  const result = [];
+  for (const [re, fn] of [
+    [/<p\s+class="tver">([\s\S]*?)<\/p>/g, fromTver],
+    [/<p\s+class="yt">([\s\S]*?)<\/p>/g,   fromYT  ],
+  ]) {
+    let m;
+    while ((m = re.exec(fileContent)) !== null) {
+      const names = fn(m[1]);
+      if (names.length) result.push(names);
+    }
+  }
+  return result;
+};
+
+export { extractCast, extractCastByBlock };

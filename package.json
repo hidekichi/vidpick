@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "eleventy --serve",
     "build": "eleventy",
+    "build-cast-master": "node scripts/build-cast-master.js",
     "preview": "npx serve _site",
     "clean": "node --eval \"fs.rmSync('_site',{recursive:true,force:true});fs.rmSync('.cache',{recursive:true,force:true});fs.rmSync('.vite',{recursive:true,force:true})\""
   },
