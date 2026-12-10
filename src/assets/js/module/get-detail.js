@@ -100,7 +100,6 @@ export function getDetail() {
       const category = parentList
         ? parentList.className.replace("list", "").trim()
         : "";
-
       const getcard = getCard(category, listTitle, listLink);
       viewDetail(getcard, targetLink, media);
     });
