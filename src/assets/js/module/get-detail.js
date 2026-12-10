@@ -1,9 +1,11 @@
 const view = document.querySelector(".list-view");
 
 function setViewPosition(link) {
+  if (!view) return;
+
   // ★重要：先に表示状態（または visibility: hidden で描画状態）にして高さを確定させる
-  view.style.visibility = 'hidden';
-  view.hidden = false; // すでに表示中なら不要
+  view.style.visibility = "hidden";
+  view.hidden = false;
 
   const rect = link.getBoundingClientRect();
   const margin = 12;
@@ -34,27 +36,34 @@ function setViewPosition(link) {
   }
 
   // 位置が決まったら見えるようにする
-  view.style.visibility = 'visible';
+  view.style.visibility = "visible";
 }
 
-
 function viewDetail(parent, targetLink, media) {
-  if (!media.matches) return;
+  if (!media.matches || !view || !parent) return;
 
-  if (view && parent) {
-    //view.classList.remove("hidden");
-    //view.classList.add("visible"); // 必要に応じて "visible" に統一してください
-    view.style.visibility = "visible";
-    view.append(parent);
-  }
-
+  view.replaceChildren(parent);
   setViewPosition(targetLink);
+
+  // カード内に画像がある場合、読み込み完了後に位置を再計算
+  const images = Array.from(view.querySelectorAll("img"));
+  images.forEach((img) => {
+    if (!img.complete) {
+      img.addEventListener(
+        "load",
+        () => {
+          if (view.contains(parent)) {
+            setViewPosition(targetLink);
+          }
+        },
+        { once: true }
+      );
+    }
+  });
 }
 
 function deleteDetail() {
   if (!view) return;
-  //view.classList.remove("visible");
-  //view.classList.add("hidden");
   view.style.visibility = "hidden";
 }
 
@@ -62,16 +71,6 @@ function getCard(cat, title, link) {
   const category = document.getElementById(cat);
   if (!category) return null;
 
-  const targetEl = Array.from(category.querySelectorAll(".head .title"));
-
-/*
-  const matchedTitleEl = targetEl.find((titleElement) => {
-    const cardTitles = titleElement.textContent.trim();
-    return cardTitles.length > 0 && title.includes(cardTitles);
-  });
-
-  if (!matchedTitleEl) return null;
-*/
   const targetElLink = Array.from(category.querySelectorAll(".link a"));
 
   const matchedLinkEl = targetElLink.find((linkElement) => {
@@ -84,22 +83,17 @@ function getCard(cat, title, link) {
   const parentP = matchedLinkEl.closest("p");
   if (!parentP) return null;
 
-  const clonedParent = parentP.cloneNode(true);
-  //console.log("a: ", clonedParent);
-  return clonedParent;
+  return parentP.cloneNode(true);
 }
 
 export function getDetail() {
-
-  const media = window.matchMedia('(width >= 1000px)');
+  const media = window.matchMedia("(width >= 1000px)");
 
   document.querySelectorAll(".list-item a").forEach((list) => {
     list.addEventListener("mouseenter", (e) => {
       const targetLink = e.currentTarget;
       const listTitle = targetLink.textContent.trim();
       const listLink = targetLink.href;
-
-      //console.log("link: ",listLink)
 
       // cardのcategoryを得る
       const parentList = targetLink.closest(".list");
@@ -108,7 +102,6 @@ export function getDetail() {
         : "";
 
       const getcard = getCard(category, listTitle, listLink);
-      //console.log("paremt: ", getcard);
       viewDetail(getcard, targetLink, media);
     });
 
