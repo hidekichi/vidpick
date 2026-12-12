@@ -393,8 +393,8 @@ const loadThumbnail = (cardEl, thumbSrc, linkUrl, fallbackSrc = null, timeoutMs 
 
   tryLoad(thumbSrc, () =>
     fallbackSrc
-      ? tryLoad(fallbackSrc, () => renderFail("（画像なし）"))
-      : renderFail("（画像なし）")
+      ? tryLoad(fallbackSrc, () => renderFail("（画像取得失敗）"))
+      : renderFail("（画像取得失敗）")
   );
 };
 
