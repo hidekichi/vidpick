@@ -7,6 +7,7 @@
   },
   "斎藤工": {
     "rank": "veteran",
+    "yomi": "さいとう たくみ",
     "_count": 10,
     "_avgPos": 4.8,
     "_lead": 4
@@ -119,12 +120,15 @@
     "_lead": 0
   },
   "窪塚洋介": {
+    "rank": "veteran",
+    "yomi": "くぼづか ようすけ",
     "_count": 2,
     "_avgPos": 5,
     "_lead": 0
   },
   "麻生祐未": {
     "rank": "veteran",
+    "yomi": "あそう ゆみ",
     "_count": 2,
     "_avgPos": 6,
     "_lead": 0
@@ -167,12 +171,14 @@
   },
   "河内大和": {
     "yomi": "こうち やまと",
+    "rank": "veteran",
     "_count": 4,
     "_avgPos": 2.8,
     "_lead": 0
   },
   "馬場徹": {
     "yomi": "ばば とおる",
+    "rank": "veteran",
     "_count": 11,
     "_avgPos": 5.5,
     "_lead": 0
@@ -394,6 +400,7 @@
     "_lead": 0
   },
   "是永瞳": {
+    "yomi": "これなが ひとみ",
     "_count": 5,
     "_avgPos": 6.4,
     "_lead": 0
@@ -458,11 +465,13 @@
     "_lead": 0
   },
   "少路勇介": {
+    "yomi": "しょうじ ゆうすけ",
     "_count": 6,
     "_avgPos": 5.8,
     "_lead": 0
   },
   "佳久創": {
+    "yomi": "かく そう",
     "_count": 3,
     "_avgPos": 5,
     "_lead": 0
@@ -779,7 +788,6 @@
   },
   "でんでん": {
     "rank": "veteran",
-    "yomi": "でんでん",
     "_count": 15,
     "_avgPos": 10.1,
     "_lead": 0
@@ -865,11 +873,13 @@
   },
   "塚地武雅(ドランクドラゴン)": {
     "rank": "veteran",
+    "yomi": "つかじ むが",
     "_count": 4,
     "_avgPos": 1.8,
     "_lead": 1
   },
   "金田朋子": {
+    "yomi": "かねだ ともこ",
     "_count": 2,
     "_avgPos": 4,
     "_lead": 0
@@ -1091,6 +1101,7 @@
     "_lead": 0
   },
   "螢雪次朗": {
+    "yomi": "ほたる ゆきじろう",
     "_count": 2,
     "_avgPos": 7.5,
     "_lead": 0
@@ -1990,6 +2001,7 @@
     "_lead": 0
   },
   "池田瑛紗(乃木坂46)": {
+    "yomi": "いけだ てれさ",
     "_count": 1,
     "_avgPos": 4,
     "_lead": 0
