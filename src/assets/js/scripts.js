@@ -60,7 +60,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     initTooltip();
   }
 
-
   if (layout) {
     formattingSorting();
     buildList(getVideoData());

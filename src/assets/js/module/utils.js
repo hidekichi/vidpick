@@ -110,7 +110,6 @@ export function clearButton() {
   });
 };
 
-
 /*
 export function allCastDorama() {
   const dramaCategory = document.getElementById("drama");
