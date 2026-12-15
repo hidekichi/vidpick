@@ -55,7 +55,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     await footnote();
   }
 
-
   if (document.querySelector(".clear-btn")) {
     initTooltip();
   }
