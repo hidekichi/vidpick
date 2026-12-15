@@ -10,15 +10,33 @@ summary: 「今夜もシリアルキラーと待ち合わせ」に出演中の�
 
 ## テレビドラマ出演情報
 
-<!--
 <section class="zxc">
+  <p class="tver">
+    ドラマ 家政婦クロミは腐った家族を許さない(2025) 1～4話の配信がTVerで始まりました。 24分
+    終了日未記載
+    関水渚、高橋光臣、阿久津仁愛、大熊杏優、藤原紀香 らが出演しています
+    https://tver.jp/episodes/epvd9y5vkm
+  </p>
+
+  <p class="tver">
+    ドラマ シガテラ(2023) 1～4話の配信がTVerで始まりました。 31分
+    終了日未記載
+    醍醐虎汰朗、関水渚 らが出演しています  
+    https://tver.jp/episodes/epddd80cnt
+  </p>
+
+  <p class="tver">
+    ドラマ 八月は夜のバッティングセンターで。(2021) 1～4話の配信がTVerで始まりました。 25分
+    終了日未記載
+    関水渚、仲村トオル、岡田圭右(ますだおかだ)、藤田朋子、木南晴夏、岡島秀樹 らが出演しています
+    https://tver.jp/episodes/ep4ic98m1m
+  </p>
 </section>
 
 <section class="layout mt-0 mb-12">
   <div id="drama"></div>
   <div id="youtube"></div>
 </section>
--->
 
 #### 2026
 
