@@ -1,4 +1,5 @@
-import castMaster from "../../../_data/castMaster.json";
+//import castMaster from "../../../_data/castMaster.json";
+import castMaster from "../../../../src/_data/castMaster.json";
 
 const getStarRankTop20 = () => {
   return Object.entries(castMaster)
