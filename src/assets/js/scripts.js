@@ -9,6 +9,7 @@ import { insertLoadlazy, externalLink, clearButton } from "./module/utils.js";
 import { initTooltip } from "./module/tooltip.js";
 import { initIndexCastSearch } from "./module/list-builder.js";
 import { getDetail } from "./module/get-detail.js";
+import { starrank } from "./module/allcast-data.js";
 // import { set_isFeatured } from "./module/isFeaturedDiv.js";
 
 const layout = document.querySelector(".layout");
@@ -64,6 +65,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     buildList(getVideoData());
     initCastSearch();
     getDetail();
+    starrank();
 
     //const busyman = document.querySelector(".busyman");
 

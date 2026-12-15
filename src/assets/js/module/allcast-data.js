@@ -1,0 +1,91 @@
+import castMaster from "../../../_data/castMaster.json";
+
+const getStarRankTop20 = () => {
+  return Object.entries(castMaster)
+    .filter(([, info]) => info?.rank === "star")
+    .map(([name, info]) => ({
+      name,
+      yomi: info.yomi ?? "",
+      count: info._count ?? 0,
+      avgPos: info._avgPos ?? 0,
+      lead: info._lead ?? 0,
+    }))
+    .sort((a, b) => {
+      if (b.count !== a.count) return b.count - a.count;
+      if (b.lead !== a.lead) return b.lead - a.lead;
+      return a.avgPos - b.avgPos;
+    })
+    .slice(0, 20);
+};
+
+const collectDramaByCast = (starNames) => {
+  const dramaByCast = new Map(starNames.map((name) => [name, []]));
+  const dramaSection = document.getElementById("drama");
+  if (!dramaSection) return dramaByCast;
+
+  const castElements = dramaSection.querySelectorAll(".cast .cast");
+
+  castElements.forEach((castEl) => {
+    const castsInCard = (castEl.textContent ?? "")
+      .split("、")
+      .map((s) => s.trim())
+      .filter(Boolean);
+
+    if (castsInCard.length === 0) return;
+
+    const card = castEl.closest(".tver");
+    if (!card) return;
+
+    const titleEl = card.querySelector(".head .title");
+    const linkEl = card.querySelector(".link .part-link");
+    const title = titleEl?.textContent?.trim() ?? "";
+    const href = linkEl?.getAttribute("href") ?? linkEl?.href ?? "";
+
+    if (!title || !href) return;
+
+    for (const starName of starNames) {
+      const matched = castsInCard.some((c) => c.includes(starName));
+      if (matched) {
+        dramaByCast.get(starName).push({ title, href });
+      }
+    }
+  });
+
+  return dramaByCast;
+};
+
+export function starrank() {
+  const container = document.querySelector(".startop20-month");
+  if (!container) return;
+
+  const top20 = getStarRankTop20();
+  const starNames = top20.map((d) => d.name);
+  const dramaByCast = collectDramaByCast(starNames);
+
+  const fragment = document.createDocumentFragment();
+
+  for (const { name } of top20) {
+    const nameEl = document.createElement("div");
+    nameEl.className = "name";
+    nameEl.textContent = name;
+
+    const titlesEl = document.createElement("div");
+    titlesEl.className = "titles";
+
+    const dramas = dramaByCast.get(name) ?? [];
+    for (const { title, href } of dramas) {
+      const link = document.createElement("a");
+      link.className = "perma-link block";
+      link.href = href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = title;
+      titlesEl.append(link);
+    }
+
+    nameEl.append(titlesEl);
+    fragment.append(nameEl);
+  }
+
+  container.replaceChildren(fragment);
+}

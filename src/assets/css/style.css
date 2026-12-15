@@ -2731,6 +2731,75 @@ kbd {
   view-transition-name: area-other;
 }
 
+.startop-rank{
+  h2 {
+    padding-inline: 0.5em;
+    margin-block-end: 1em;
+
+    p {
+      padding-block-start: 0.5em;
+      padding-inline: 1em;
+      line-height: 1.6;
+      font-size: 1rem;
+      font-weight: 400;
+    }
+  }
+
+  .startop20-month {
+    padding-inline: 2em;
+    display: grid;
+    grid-template-columns: 1fr;
+    counter-reset: rank;
+    gap: 1em;
+
+    .name {
+      font-size: 2em;
+      counter-increment: rank;
+      display: block;
+      width: 100%;
+      padding-block-end: 0.5em;
+      border-bottom: 0.05em solid oklch(0.39 0.01 283.94);
+
+      &::before {
+        display: inline-block;
+        font-size: inherit;
+        font-style: italic;
+        content: counter(rank)".";
+        margin-right: 0.5em;
+      }
+
+      &:nth-of-type(n+5) {
+        font-size: 1.8em;
+      }
+
+      &:nth-of-type(n+10) {
+        font-size: 1.3em;
+      }
+
+      .titles {
+        font-size: 1rem;
+        margin-inline-start: 3em;
+        display: flex;
+        flex-flow: row wrap;
+
+        a:not(:first-of-type)::before {
+          content: "|";
+          margin-inline: 0.5em;
+          color: #fff;
+
+        }
+
+        &:not(:has(a))::before {
+          display:block;
+          content: "（現在は該当なし）";
+          color: #999;
+        }
+      }
+
+    }
+  }
+}
+
 
 .site-footer {
   .social {

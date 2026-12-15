@@ -109,3 +109,26 @@ export function clearButton() {
     input.focus(); // クリア後にフォーカスを戻す
   });
 };
+
+/*
+export function allCastDorama() {
+  const dramaCategory = document.getElementById("drama");
+  const castEl = dramaCategory.querySelectorAll(".tver .cast .cast");
+  const allCastDorama = [];
+  castEl.forEach(cast => {
+    const c = cast.textContent.split("、");
+    allCastDorama.push(c);
+  });
+
+const countMap = new Map();
+
+  for (const name of allCastDorama.flat()) {
+    countMap.set(name, (countMap.get(name) || 0) + 1);
+  }
+
+  const uniqueUsers = Array.from(countMap, ([name, count]) => ({ name, count }));
+  const sortedUsers = uniqueUsers.toSorted((a, b) => b.count - a.count);
+
+  console.log("cast: ", sortedUsers)
+}
+*/
