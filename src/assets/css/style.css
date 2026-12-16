@@ -2750,31 +2750,17 @@ kbd {
     padding-inline: 2em;
     display: grid;
     grid-template-columns: 1fr;
-    counter-reset: rank;
     gap: 1em;
 
     .name {
-      font-size: 2em;
-      counter-increment: rank;
+      font-size: 1.5rem;
       display: block;
       width: 100%;
       padding-block-end: 0.5em;
       border-bottom: 0.05em solid oklch(0.39 0.01 283.94);
 
       &::before {
-        display: inline-block;
-        font-size: inherit;
-        font-style: italic;
-        content: counter(rank)".";
-        margin-right: 0.5em;
-      }
-
-      &:nth-of-type(n+5) {
-        font-size: 1.8em;
-      }
-
-      &:nth-of-type(n+10) {
-        font-size: 1.3em;
+        content: "";
       }
 
       ruby {
@@ -2784,9 +2770,28 @@ kbd {
         }
       }
 
+      .rank {
+        font-size: 1.25rem;
+        font-style: italic;
+        color: #aaa;
+        width: 3em;
+        display: inline-flex;
+        align-items: flex-start;
+
+        &::after {
+          content: "位";
+          font-size: 0.8em;
+          margin-inline-end: 0.5em;
+          align-self: flex-end;
+        }
+
+        &.hidden {
+          display: none;
+        }
+      }
+
       .titles {
         font-size: 1rem;
-        margin-inline-start: 3em;
         display: flex;
         flex-flow: row wrap;
 
@@ -2794,7 +2799,6 @@ kbd {
           content: "|";
           margin-inline: 0.5em;
           color: #fff;
-
         }
 
         &:not(:has(a))::before {

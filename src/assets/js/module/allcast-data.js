@@ -78,15 +78,26 @@ export function starrank() {
 
   const fragment = document.createDocumentFragment();
 
-  for (const { name, yomi, count } of top20) {
+  let rank = 1;
+  let lastCount = null;
+
+  for (const [index, { name, yomi, count }] of top20.entries()) {
+    const position = index + 1;
     const nameEl = document.createElement("div");
     nameEl.className = "name";
     const nameYomi = createRuby(name, yomi);
+
+    if (lastCount !== null && count !== lastCount) {
+      //rank = position;
+
+      rank = position > 1 ? position : rank;
+    }
+    lastCount = count;
+
+    const outRank = `<span class="rank">${rank.toString().padStart(2, "0")}</span>`;
     //nameEl.textContent = name;
     //nameEl.innerHTML = `${ nameYomi }(${count})`;
-    nameEl.innerHTML = nameYomi;
-
-
+    nameEl.innerHTML = `${outRank}${nameYomi}`;
     //console.log("yomi: ", yomi)
 
     const titlesEl = document.createElement("div");
