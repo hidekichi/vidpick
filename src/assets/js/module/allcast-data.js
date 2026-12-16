@@ -62,7 +62,7 @@ function createRuby(name, yomi) {
 
   if (name.includes("(")) {
     const [kanjiName, group] = name.split("(");
-    return `<ruby>${kanjiName}<rt>${yomi}</rt></ruby>(${group})`;
+    return `<ruby>${kanjiName}<rt>${yomi}</rt></ruby>(${group}`;
   }
 
   return `<ruby>${name}<rt>${yomi}</rt></ruby>`;
