@@ -55,6 +55,19 @@ const collectDramaByCast = (starNames) => {
   return dramaByCast;
 };
 
+function createRuby(name, yomi) {
+  if (!yomi) {
+    return name;
+  }
+
+  if (name.includes("(")) {
+    const [kanjiName, group] = name.split("(");
+    return `<ruby>${kanjiName}<rt>${yomi}</rt></ruby>(${group})`;
+  }
+
+  return `<ruby>${name}<rt>${yomi}</rt></ruby>`;
+}
+
 export function starrank() {
   const container = document.querySelector(".startop20-month");
   if (!container) return;
@@ -65,10 +78,14 @@ export function starrank() {
 
   const fragment = document.createDocumentFragment();
 
-  for (const { name } of top20) {
+  for (const { name, yomi } of top20) {
     const nameEl = document.createElement("div");
     nameEl.className = "name";
-    nameEl.textContent = name;
+    const nameYomi = createRuby(name, yomi);
+    //nameEl.textContent = name;
+    nameEl.innerHTML = nameYomi;
+
+    //console.log("yomi: ", yomi)
 
     const titlesEl = document.createElement("div");
     titlesEl.className = "titles";

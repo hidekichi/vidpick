@@ -2777,6 +2777,13 @@ kbd {
         font-size: 1.3em;
       }
 
+      ruby {
+        rt {
+          padding-block-end: 0.2em;
+          color: oklch(0.72 0.12 104.14);
+        }
+      }
+
       .titles {
         font-size: 1rem;
         margin-inline-start: 3em;
