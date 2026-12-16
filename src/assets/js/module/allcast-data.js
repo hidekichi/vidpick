@@ -103,12 +103,20 @@ export function starrank() {
     const titlesEl = document.createElement("div");
     titlesEl.className = "titles";
 
+    const truncateTextSafe = (text) => {
+      const chars = [...text];
+      return chars.length >= 14 ? chars.slice(0, 12).join('') + '…' : text;
+    };
+
+
     const dramas = dramaByCast.get(name) ?? [];
     for (const { title, href } of dramas) {
+      const targetLinkTitle = truncateTextSafe(`${title}`);
       const link = document.createElement("a");
       link.className = "perma-link block";
       link.href = href;
       link.target = "_blank";
+      link.title = `${targetLinkTitle} 動画ページへのリンク`;
       link.rel = "noopener noreferrer";
       link.textContent = title;
       titlesEl.append(link);
