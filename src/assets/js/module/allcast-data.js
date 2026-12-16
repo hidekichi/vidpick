@@ -108,7 +108,6 @@ export function starrank() {
       return chars.length >= 14 ? chars.slice(0, 12).join('') + '…' : text;
     };
 
-
     const dramas = dramaByCast.get(name) ?? [];
     for (const { title, href } of dramas) {
       const targetLinkTitle = truncateTextSafe(`${title}`);
