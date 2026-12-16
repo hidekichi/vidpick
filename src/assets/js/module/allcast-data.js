@@ -78,12 +78,14 @@ export function starrank() {
 
   const fragment = document.createDocumentFragment();
 
-  for (const { name, yomi } of top20) {
+  for (const { name, yomi, count } of top20) {
     const nameEl = document.createElement("div");
     nameEl.className = "name";
     const nameYomi = createRuby(name, yomi);
     //nameEl.textContent = name;
+    //nameEl.innerHTML = `${ nameYomi }(${count})`;
     nameEl.innerHTML = nameYomi;
+
 
     //console.log("yomi: ", yomi)
 
