@@ -2746,6 +2746,53 @@ kbd {
     }
   }
 
+  .wrapper {
+    position: relative;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-inline: 2.5em;
+    overflow: hidden;
+    overflow-y: auto;
+    height: 80vh;
+  }
+
+  .buttons {
+    position: sticky;
+    top: 0px;
+    background-color: #111;
+    padding: 1em;
+    display: flex;
+    justify-content: space-evenly;
+    column-gap: 0.5em;
+    margin-block-end: 1.5em;
+    z-index: 100;
+
+    button {
+      padding-inline: 1em;
+      padding-block: 0.125em;
+      font-size: 1.5em;
+      color: #111;
+      background-color: #ccc;
+      border-radius: 10px;
+      min-width: 30%;
+      cursor: pointer;
+      transition: 0.4s;
+
+      &:hover {
+        font-weight: bold;
+        text-transform: uppercase;
+        color: #fff;
+        background-color: #16c;
+      }
+
+      &.active {
+        color: #fff;
+        background-color: #16c;
+        font-weight: bold;
+      }
+    }
+  }
+
   .startop20-month {
     padding-inline: 2em;
     display: grid;
@@ -2753,6 +2800,9 @@ kbd {
     gap: 1em;
 
     .name {
+      transform: translateX(0px);
+      transition: opacity 0.4s, transform 0.2s;
+      transition-delay: calc((sibling-index() - 1) * 0.05s);
       font-size: 1.5rem;
       display: block;
       width: 100%;
@@ -2808,6 +2858,14 @@ kbd {
         }
       }
 
+    }
+
+    @starting-style {
+      .name {
+        --translateX: calc((sibling-index() - 1) * 150px);
+        opacity: 0;
+        transform: translateX(var(--translateX));
+      }
     }
   }
 }

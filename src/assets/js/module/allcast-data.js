@@ -1,6 +1,13 @@
 //import castMaster from "../../../_data/castMaster.json";
 import castMaster from "../../../../src/_data/castMaster.json";
 
+
+const compareRanking = (a, b) => {
+  if (b.count !== a.count) return b.count - a.count;
+  if (b.lead !== a.lead) return b.lead - a.lead;
+  return a.avgPos - b.avgPos;
+};
+
 const getRankTop20 = (rankType) => {
   return Object.entries(castMaster)
     .filter(([, info]) => info?.rank === rankType)
@@ -11,11 +18,6 @@ const getRankTop20 = (rankType) => {
       avgPos: info._avgPos ?? 0,
       lead: info._lead ?? 0,
     }))
-    .sort((a, b) => {
-      if (b.count !== a.count) return b.count - a.count;
-      if (b.lead !== a.lead) return b.lead - a.lead;
-      return a.avgPos - b.avgPos;
-    })
     .sort(compareRanking)
     .slice(0, 20);
 };
@@ -56,6 +58,37 @@ const collectDramaByCast = (starNames) => {
   return dramaByCast;
 };
 
+function appendRuby(target, name, yomi) {
+  if (!yomi) {
+    target.append(document.createTextNode(name));
+    return;
+  }
+
+  const bracketIndex = name.indexOf("(");
+
+  const base = bracketIndex === -1
+    ? name
+    : name.slice(0, bracketIndex);
+
+  const suffix = bracketIndex === -1
+    ? ""
+    : name.slice(bracketIndex);
+
+  const ruby = document.createElement("ruby");
+  ruby.append(document.createTextNode(base));
+
+  const rt = document.createElement("rt");
+  rt.textContent = yomi;
+
+  ruby.append(rt);
+  target.append(ruby);
+
+  if (suffix) {
+    target.append(document.createTextNode(suffix));
+  }
+}
+
+/*
 function createRuby(name, yomi) {
   if (!yomi) {
     return name;
@@ -68,12 +101,7 @@ function createRuby(name, yomi) {
 
   return `<ruby>${name}<rt>${yomi}</rt></ruby>`;
 }
-
-const compareRanking = (a, b) => {
-  if (b.count !== a.count) return b.count - a.count;
-  if (b.lead !== a.lead) return b.lead - a.lead;
-  return a.avgPos - b.avgPos;
-};
+*/
 
 /*
 ranks | star, veteran, mix | string
@@ -129,7 +157,7 @@ export function starrank(ranks) {
 
   const dramaByCast = collectDramaByCast(allNames);
 
-  console.log("cast",dramaByCast)
+  //console.log("cast",dramaByCast)
 
   const fragment = document.createDocumentFragment();
 
@@ -141,19 +169,26 @@ export function starrank(ranks) {
     const position = index + 1;
     const nameEl = document.createElement("div");
     nameEl.className = "name";
-    const nameYomi = createRuby(name, yomi);
+    //const nameYomi = createRuby(name, yomi);
 
     if (lastCount !== null && count !== lastCount) {
-      //rank = position;
+      rank = position;
 
-      rank = position > 1 ? position : rank;
+      //rank = position > 1 ? position : rank;
     }
     lastCount = count;
 
-    const outRank = `<span class="rank">${rank.toString().padStart(2, "0")}</span>`;
+    const outRankEl = document.createElement("span");
+    outRankEl.className = "rank";
+    outRankEl.textContent = rank.toString().padStart(2, "0");
+
+    nameEl.append(outRankEl);
+    appendRuby(nameEl, name, yomi);
+
+    //const outRank = `<span class="rank">${rank.toString().padStart(2, "0")}</span>`;
     //nameEl.textContent = name;
     //nameEl.innerHTML = `${ nameYomi }(${count})`;
-    nameEl.innerHTML = `${outRank}${nameYomi}`;
+    //nameEl.innerHTML = `${outRank}${nameYomi}`;
     //console.log("yomi: ", yomi)
 
     const titlesEl = document.createElement("div");

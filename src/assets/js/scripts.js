@@ -64,7 +64,35 @@ document.addEventListener("DOMContentLoaded", async () => {
     buildList(getVideoData());
     initCastSearch();
     getDetail();
-    starrank("star");
+
+    const rankArea = document.getElementById("buttons");
+
+    if (rankArea) {
+      const buttons = rankArea.querySelectorAll("button");
+      const validRanks = ["star", "veteran", "mix"];
+
+      const changeRanking = (rankType) => {
+        if (!validRanks.includes(rankType)) return;
+
+        starrank(rankType);
+
+        buttons.forEach((button) => {
+          const active = button.value === rankType;
+
+          button.classList.toggle("active", active);
+          button.setAttribute("aria-pressed", String(active));
+        });
+      };
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          changeRanking(button.value);
+        });
+      });
+
+      // 初期表示
+      changeRanking("star");
+    }
 
     //const busyman = document.querySelector(".busyman");
 

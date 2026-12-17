@@ -2,10 +2,17 @@
 
 <section class="startop-rank">
   <h2>おおよそこの1ヶ月分のTVer配信中ドラマ出演ランキング Top 20
-      <p>主役級のみ、ベテラン・その他の出演者、タレントはなるべく除いてます。以下はランカーの本日({{ date | dateJP}})配信タイトル<br>
-        他の出演者や概要・期限は上下のセクションで確認してください<br>
-        配信中の特集やシリーズの偏りなどによるので俳優の個人の人気ということではなく配信中のタイトルで一番出ているのは誰かランキングです。実際のランクは同位が多いのも付け加えておきます
+      <p>以下はランカーの本日（<strong class="text-amber-300">{{ date | dateJP }}</strong>）配信タイトル。上部のボタンを押すとデータが切り替わります<br>
+        リンクのタイトルの他の出演者や概要・期限は上下のセクションで確認してください<br>
+        順位は俳優の個人の人気ということではなく、配信中のタイトルで一番出演しているのは誰かランキングです。配信中の特集やシリーズの偏りなどに影響されます。
       </p>
   </h2>
+  <div class="wrapper">
+    <div id="buttons" class="buttons">
+      <button type="button" name="star" value="star" title="主役級のランキング">Star</button>
+      <button type="button" name="veteran" value="veteran" title="ベテラン級のランキング">Veteran</button>
+      <button type="button" name="mix" value="mix" title="主役・ベテラン級のミックスランキング">mix</button>
+    </div>
   <div class="startop20-month"></div>
+  </div>
 </section>
