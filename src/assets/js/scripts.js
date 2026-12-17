@@ -65,6 +65,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     initCastSearch();
     getDetail();
 
+    // ranking
     const rankArea = document.getElementById("buttons");
 
     if (rankArea) {
