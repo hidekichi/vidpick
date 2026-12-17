@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     buildList(getVideoData());
     initCastSearch();
     getDetail();
-    starrank();
+    starrank("star");
 
     //const busyman = document.querySelector(".busyman");
 

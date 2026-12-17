@@ -1,9 +1,9 @@
 //import castMaster from "../../../_data/castMaster.json";
 import castMaster from "../../../../src/_data/castMaster.json";
 
-const getStarRankTop20 = () => {
+const getRankTop20 = (rankType) => {
   return Object.entries(castMaster)
-    .filter(([, info]) => info?.rank === "star")
+    .filter(([, info]) => info?.rank === rankType)
     .map(([name, info]) => ({
       name,
       yomi: info.yomi ?? "",
@@ -16,6 +16,7 @@ const getStarRankTop20 = () => {
       if (b.lead !== a.lead) return b.lead - a.lead;
       return a.avgPos - b.avgPos;
     })
+    .sort(compareRanking)
     .slice(0, 20);
 };
 
@@ -68,18 +69,73 @@ function createRuby(name, yomi) {
   return `<ruby>${name}<rt>${yomi}</rt></ruby>`;
 }
 
-export function starrank() {
+const compareRanking = (a, b) => {
+  if (b.count !== a.count) return b.count - a.count;
+  if (b.lead !== a.lead) return b.lead - a.lead;
+  return a.avgPos - b.avgPos;
+};
+
+/*
+ranks | star, veteran, mix | string
+*/
+export function starrank(ranks) {
   const container = document.querySelector(".startop20-month");
   if (!container) return;
 
-  const top20 = getStarRankTop20();
-  const starNames = top20.map((d) => d.name);
+  //const top20 = getRankTop20(ranks);
+  //const starTop20 = getRankTop20("star");
+  //const veteranTop20 = getRankTop20("veteran");
+
+
+  const rankingData = {
+    star: getRankTop20("star"),
+    veteran: getRankTop20("veteran"),
+  };
+
+  rankingData.mix = [
+    ...rankingData.star,
+    ...rankingData.veteran,
+  ]
+    .sort(compareRanking)
+    .slice(0, 20);
+
+  /*
+  if (ranks !== "mix") {
+    starNames = starTop20.map((d) => d.name);
+  } else {
+    starNames = starTop20.map((d) => d.name);
+    veteranNames = veteranTop20.map((d) => d.name);
+    mixNames = [
+      ...starNames,
+      ...veteranNames
+    ]
+    .sort(compareRanking)
+    .slice(0, 20);
+
+    //starNames = mixNames;
+    const mixTop20 = mixNames;
+    console.log("mix", mixTop20, "star", starNames);
+  }
   const dramaByCast = collectDramaByCast(starNames);
+*/
+
+  const allNames = [
+    ...new Set(
+      Object.values(rankingData)
+        .flat()
+        .map((item) => item.name)
+    ),
+  ];
+
+  const dramaByCast = collectDramaByCast(allNames);
+
+  console.log("cast",dramaByCast)
 
   const fragment = document.createDocumentFragment();
 
   let rank = 1;
   let lastCount = null;
+  const top20 = rankingData[ranks];
 
   for (const [index, { name, yomi, count }] of top20.entries()) {
     const position = index + 1;
