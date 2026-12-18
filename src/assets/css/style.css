@@ -1995,8 +1995,8 @@ kbd {
 .attention {
   color: oklch(0.97 0.08 111.61);
   font-size: 0.8em;
-  margin-inline-start: 0.8em;
-  margin-block-end: 1em;
+  padding-inline: 0.5em;
+  max-width: 100%;
 }
 
 .reading-main {
@@ -2731,7 +2731,9 @@ kbd {
   view-transition-name: area-other;
 }
 
-.startop-rank{
+.startop-rank {
+  max-width: 1200px;
+  margin-inline: auto !important;
 
   h2 {
     padding-inline: 0.5em;
@@ -2749,6 +2751,7 @@ kbd {
   .wrapper {
     position: relative;
     border: 1px solid #ccc;
+    max-width: 1200px;
     border-radius: 10px;
     margin-inline: 2.5em;
     overflow: hidden;
