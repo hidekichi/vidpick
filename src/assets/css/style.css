@@ -2865,7 +2865,7 @@ kbd {
 
     @starting-style {
       .name {
-        --translateX: calc((sibling-index() - 1) * 150px);
+        --translateX: calc((sibling-index() - 1) * 250px);
         opacity: 0;
         transform: translateX(var(--translateX));
       }

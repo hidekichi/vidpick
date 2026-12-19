@@ -85,9 +85,21 @@ document.addEventListener("DOMContentLoaded", async () => {
         });
       };
 
+      const areas = document.querySelector(".startop-rank .wrapper");
+      const items = document.querySelectorAll('.startop20-month .name');
       buttons.forEach((button) => {
         button.addEventListener("click", () => {
           changeRanking(button.value);
+
+          if (areas.scrollTop > 0) {
+            setTimeout(() => {
+              areas.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+              });
+            }, 50 * 20 + 50)
+          }
+
         });
       });
 
