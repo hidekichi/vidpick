@@ -96,12 +96,13 @@ const extractCast = (fileContent) => {
 // export { extractCast };
 
 // 作品(ブロック)ごとの配列で返す
-const extractCastByBlock = (fileContent) => {
+// 関連記事の照合には今まで通り .yt も使い、castMaster の集計だけ外します。extractCastByBlock に引数を足します。
+const extractCastByBlock = (fileContent, { includeYT = true } = {}) => {
   const result = [];
-  for (const [re, fn] of [
-    [/<p\s+class="tver">([\s\S]*?)<\/p>/g, fromTver],
-    [/<p\s+class="yt">([\s\S]*?)<\/p>/g,   fromYT  ],
-  ]) {
+  const sources = [[/<p\s+class="tver">([\s\S]*?)<\/p>/g, fromTver]];
+  if (includeYT) sources.push([/<p\s+class="yt">([\s\S]*?)<\/p>/g, fromYT]);
+
+  for (const [re, fn] of sources) {
     let m;
     while ((m = re.exec(fileContent)) !== null) {
       const names = fn(m[1]);
