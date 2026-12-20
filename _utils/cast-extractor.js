@@ -17,10 +17,11 @@ const checkExpired = (rawStr) => {
 
 // グループ名(name1、name2、...) → name1(グループ名)、name2(グループ名)
 const expandGroupNotation = (line) =>
-  line.replace(/([^、\s()]+)\(([^()]*、[^()]*)\)/g, (_, group, names) =>
-    names.split("、").map(n => `${n.trim()}(${group})`).join("、")
+  line.replace(
+    /(^|、)([^、()（）]+?)\(([^()]*、[^()]*)\)/g,
+    (_, sep, group, names) =>
+      sep + names.split("、").map(n => `${n.trim()}(${group.trim()})`).join("、")
   );
-
 // TVer形式ブロックからキャスト抽出
 const fromTver = (blockText) => {
   const lines = blockText.split("\n").map(s => s.trim()).filter(Boolean);
