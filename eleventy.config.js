@@ -79,8 +79,8 @@ export default async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   //eleventyConfig.addPassthroughCopy("src/assets/css/style.css");
   //eleventyConfig.addPassthroughCopy("src/assets/fonts");
-  eleventyConfig.addPassthroughCopy("src/assets/images");
-  //eleventyConfig.addPassthroughCopy("src/images");
+  eleventyConfig.addPassthroughCopy("src/images");
+  eleventyConfig.addPassthroughCopy("src/**/img");
   //eleventyConfig.addPassthroughCopy("src/assets/images/favicons");
   //eleventyConfig.addPassthroughCopy("src/assets/js");
   //eleventyConfig.addPassthroughCopy("src/assets/css");
