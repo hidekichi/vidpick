@@ -2,29 +2,51 @@ import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
 
+const siteRoot = path.resolve(process.cwd(), "_site");
+
 export default defineConfig({
   plugins: [tailwindcss()],
-  root: path.resolve(process.cwd(), "_site"),
-  resolve: {
-    alias: {
-      '/assets/css': path.resolve(process.cwd(), 'src/assets/css'),
-      // '/assets/images': path.resolve(process.cwd(), 'src/assets/images'),
-    }
-  },
+
+  root: siteRoot,
+
   server: {
     host: "localhost",
     port: 5173,
     open: false,
     fs: {
       allow: [
-        path.resolve(process.cwd(), 'src'),
-        path.resolve(process.cwd(), '_site'),
-      ]
+        path.resolve(process.cwd(), "src"),
+        siteRoot,
+      ],
     },
     watch: {
       usePolling: true,
-      // CSSだけ除外、HTMLなどは_site/の変更を監視
-      ignored: ['**/_site/assets/css/**'],
+      ignored: ["**/_site/assets/css/**"],
+    },
+  },
+
+  build: {
+    outDir: ".vite-build",
+    emptyOutDir: true,
+
+    rollupOptions: {
+      input: {
+        style: path.resolve(siteRoot, "assets/css/style.css"),
+        scripts: path.resolve(siteRoot, "assets/js/scripts.js"),
+      },
+
+      output: {
+        entryFileNames: "assets/js/[name].js",
+        chunkFileNames: "assets/js/[name]-[hash].js",
+
+        assetFileNames: (assetInfo) => {
+          if (assetInfo.name?.endsWith(".css")) {
+            return "assets/css/[name][extname]";
+          }
+
+          return "assets/[name]-[hash][extname]";
+        },
+      },
     },
   },
 });

@@ -28,11 +28,20 @@ export default async function (eleventyConfig) {
   }
 
   //ignore
-  eleventyConfig.watchIgnores.add("src/assets");
+  //eleventyConfig.watchIgnores.add("src/assets");
 
   // passthrough を実コピーにする（Vite の root から見えるようにするため）
   eleventyConfig.setServerPassthroughCopyBehavior("copy");
   eleventyConfig.addPassthroughCopy("public");
+
+  // -----------------------------------------------------------------
+    // Whatch target
+    // -----------------------------------------------------------------
+
+    eleventyConfig.setWatchThrottleWaitTime(100);
+    eleventyConfig.addWatchTarget("./src/posts/*.md");
+    eleventyConfig.addWatchTarget("./src/assets/images/");
+
 
   // -----------------------------------------------------------------
   // plugins
@@ -69,11 +78,11 @@ export default async function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy("src/assets");
   //eleventyConfig.addPassthroughCopy("src/assets/css/style.css");
-  eleventyConfig.addPassthroughCopy("src/assets/fonts");
+  //eleventyConfig.addPassthroughCopy("src/assets/fonts");
   eleventyConfig.addPassthroughCopy("src/assets/images");
-  eleventyConfig.addPassthroughCopy("src/images");
-  eleventyConfig.addPassthroughCopy("src/assets/images/favicons");
-  eleventyConfig.addPassthroughCopy("src/assets/js");
+  //eleventyConfig.addPassthroughCopy("src/images");
+  //eleventyConfig.addPassthroughCopy("src/assets/images/favicons");
+  //eleventyConfig.addPassthroughCopy("src/assets/js");
   //eleventyConfig.addPassthroughCopy("src/assets/css");
   eleventyConfig.addPassthroughCopy("src/_plugins");
   eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg,json}");
