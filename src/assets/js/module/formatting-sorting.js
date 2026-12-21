@@ -1,3 +1,27 @@
+/*
+import castMaster from "../../../../src/_data/castMaster.json";
+
+const compareRanking = (a, b) => {
+  if (b.count !== a.count) return b.count - a.count;
+  if (b.lead !== a.lead) return b.lead - a.lead;
+  return a.avgPos - b.avgPos;
+};
+
+const readCastMasterJSON = () => {
+  return Object.entries(castMaster)
+    .map(([name, info]) => ({
+      name,
+      yomi: info.yomi ?? "",
+      count: info._count ?? 0,
+      avgPos: info._avgPos ?? 0,
+      lead: info._lead ?? 0,
+    })
+    );
+};
+
+console.log("json: ", readCastMasterJSON())
+*/
+
 const leftDay = (limit) =>
   Math.ceil((new Date(limit) - new Date()) / 864e5);
 

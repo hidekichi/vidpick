@@ -110,26 +110,37 @@ export function clearButton() {
   });
 };
 
-
 /*
-export function allCastDorama() {
-  const dramaCategory = document.getElementById("drama");
-  const castEl = dramaCategory.querySelectorAll(".tver .cast .cast");
-  const allCastDorama = [];
-  castEl.forEach(cast => {
-    const c = cast.textContent.split("、");
-    allCastDorama.push(c);
-  });
-
-const countMap = new Map();
-
-  for (const name of allCastDorama.flat()) {
-    countMap.set(name, (countMap.get(name) || 0) + 1);
+target | rubyを入れる要素
+name   | 対象の名前
+yomi   | ルビ
+*/
+export function appendRuby(target, name, yomi) {
+  if (!yomi) {
+    target.append(document.createTextNode(name));
+    return;
   }
 
-  const uniqueUsers = Array.from(countMap, ([name, count]) => ({ name, count }));
-  const sortedUsers = uniqueUsers.toSorted((a, b) => b.count - a.count);
+  const bracketIndex = name.indexOf("(");
 
-  console.log("cast: ", sortedUsers)
+  const base = bracketIndex === -1
+    ? name
+    : name.slice(0, bracketIndex);
+
+  const suffix = bracketIndex === -1
+    ? ""
+    : name.slice(bracketIndex);
+
+  const ruby = document.createElement("ruby");
+  ruby.append(document.createTextNode(base));
+
+  const rt = document.createElement("rt");
+  rt.textContent = yomi;
+
+  ruby.append(rt);
+  target.append(ruby);
+
+  if (suffix) {
+    target.append(document.createTextNode(suffix));
+  }
 }
-*/

@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@source "../../**/*.{njk,md,js}";
 @import "./uaplus.css";
 @import "./syntax.css";
 @import "./font-settings.css";

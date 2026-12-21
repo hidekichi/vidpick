@@ -1,6 +1,6 @@
 //import castMaster from "../../../_data/castMaster.json";
 import castMaster from "../../../../src/_data/castMaster.json";
-
+import { appendRuby } from "./utils.js";  // rubyを作る関数
 
 const compareRanking = (a, b) => {
   if (b.count !== a.count) return b.count - a.count;
@@ -58,50 +58,7 @@ const collectDramaByCast = (starNames) => {
   return dramaByCast;
 };
 
-function appendRuby(target, name, yomi) {
-  if (!yomi) {
-    target.append(document.createTextNode(name));
-    return;
-  }
 
-  const bracketIndex = name.indexOf("(");
-
-  const base = bracketIndex === -1
-    ? name
-    : name.slice(0, bracketIndex);
-
-  const suffix = bracketIndex === -1
-    ? ""
-    : name.slice(bracketIndex);
-
-  const ruby = document.createElement("ruby");
-  ruby.append(document.createTextNode(base));
-
-  const rt = document.createElement("rt");
-  rt.textContent = yomi;
-
-  ruby.append(rt);
-  target.append(ruby);
-
-  if (suffix) {
-    target.append(document.createTextNode(suffix));
-  }
-}
-
-/*
-function createRuby(name, yomi) {
-  if (!yomi) {
-    return name;
-  }
-
-  if (name.includes("(")) {
-    const [kanjiName, group] = name.split("(");
-    return `<ruby>${kanjiName}<rt>${yomi}</rt></ruby>(${group}`;
-  }
-
-  return `<ruby>${name}<rt>${yomi}</rt></ruby>`;
-}
-*/
 /*
 const getStepColor = (rank) => {
     const maxSteps = 20;
@@ -124,11 +81,6 @@ export function starrank(ranks) {
   const container = document.querySelector(".startop20-month");
   if (!container) return;
 
-  //const top20 = getRankTop20(ranks);
-  //const starTop20 = getRankTop20("star");
-  //const veteranTop20 = getRankTop20("veteran");
-
-
   const rankingData = {
     star: getRankTop20("star"),
     veteran: getRankTop20("veteran"),
@@ -140,26 +92,6 @@ export function starrank(ranks) {
   ]
     .sort(compareRanking)
     .slice(0, 20);
-
-  /*
-  if (ranks !== "mix") {
-    starNames = starTop20.map((d) => d.name);
-  } else {
-    starNames = starTop20.map((d) => d.name);
-    veteranNames = veteranTop20.map((d) => d.name);
-    mixNames = [
-      ...starNames,
-      ...veteranNames
-    ]
-    .sort(compareRanking)
-    .slice(0, 20);
-
-    //starNames = mixNames;
-    const mixTop20 = mixNames;
-    console.log("mix", mixTop20, "star", starNames);
-  }
-  const dramaByCast = collectDramaByCast(starNames);
-*/
 
   const allNames = [
     ...new Set(

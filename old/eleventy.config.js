@@ -4,21 +4,29 @@ import { DateTime } from "luxon";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import pluginNavigation from "@11ty/eleventy-navigation";
-import tailwind from "@tailwindcss/vite";
+//import tailwind from "@tailwindcss/vite";
 import sitemap from "@quasibit/eleventy-plugin-sitemap";
-import Image from "@11ty/eleventy-img";
-import EleventyVitePlugin from "@11ty/eleventy-plugin-vite";
+import Image from '@11ty/eleventy-img';
+// import EleventyVitePlugin from "@11ty/eleventy-plugin-vite";
 import syntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import markdownIt from "markdown-it";
 import rubyPlugin from "markdown-it-ruby";
 import attrs from "markdown-it-attrs";
 import markdownItMultimdTable from "markdown-it-multimd-table-ext";
 import youtubeEmbedPlugin, { markdownItYoutube } from "./src/_plugins/markdown-youtube.js";
-import EleventyPassthroughBridge from './src/_plugins/eleventy-passthrough-bridge.js';
+//import EleventyPassthroughBridge from './src/_plugins/eleventy-passthrough-bridge.js';
 
 const isServe = process.env.ELEVENTY_RUN_MODE === "serve";
 
-export default function (eleventyConfig) {
+export default async function (eleventyConfig) {
+  if (isServe) {
+    const { runDeadlineCheckOnce } = await import("./scripts/check-deadline.js");
+    // ビルドをブロックしないよう非同期で裏走り
+    runDeadlineCheckOnce().catch(e =>
+      console.error("終了日チェックでエラー:", e.message)
+    );
+  }
+
   //ignore
   eleventyConfig.watchIgnores.add("src/assets");
 
@@ -33,7 +41,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(pluginNavigation);
   eleventyConfig.addPlugin(sitemap, {
     sitemap: {
-      hostname: "https://vidpick.pages.dev/",
+      hostname: "https://vidpick.pages.dev",
     },
   });
   eleventyConfig.addPlugin(pluginRss);
@@ -48,131 +56,29 @@ export default function (eleventyConfig) {
     },
     errorOnInvalidLanguage: false,
   });
-
+  //eleventyConfig.addPlugin(image);
   // オプションを渡す場合
   // eleventyConfig.addPlugin(youtubeEmbedPlugin, { defaultClass: "video-embed" });
   eleventyConfig.addPlugin(youtubeEmbedPlugin);
 
-  // Vite プラグインは最後に追加
-  eleventyConfig.addPlugin(EleventyVitePlugin, {
-      tempFolderName: ".11ty-vite",
-      serverOptions: {
-        module: "@11ty/eleventy-dev-server",
-        domDiff: false, // Vite HMR と競合するため無効化推奨
-      },
-      viteOptions: {
-        plugins: [tailwind(
-          //{ content: ['./src/**/*.{html,njk,md,js}'],}
-        ),
-        {
-          name: 'serve-src-js',
-          configureServer(server) {
-            server.middlewares.use(async (req, res, next) => {
-              if (req.url?.startsWith('/assets/js/')) {
-                const relPath = req.url.split('?')[0].slice('/assets/js/'.length);
-                const absPath = path.resolve('./src/assets/js', relPath)
-                                    .replace(/\\/g, '/');
-                const fsUrl = '/@fs/' + absPath;
-                try {
-                  const result = await server.transformRequest(fsUrl);
-                  if (result) {
-                    res.setHeader('Content-Type', 'application/javascript');
-                    res.setHeader('Cache-Control', 'no-store');
-                    res.end(result.code);
-                    return;
-                  }
-                } catch (e) {
-                  console.error('[serve-src-js]', e);
-                }
-              }
-              next();
-            });
-
-            server.watcher.add(path.resolve('./src/assets/js'));
-            server.watcher.on('change', (file) => {
-              if (file.replace(/\\/g, '/').includes('src/assets/js')) {
-                server.moduleGraph.invalidateAll();
-                server.ws.send({ type: 'full-reload' });
-              }
-            });
-          }
-        }
-        ],
-        //plugins: [tailwind()],
-        publicDir: "public",
-        clearScreen: false,
-        appType: "mpa",
-        assetsInclude: ["**/*.xml", "**/*.txt"],
-        server: {
-          middlewareMode: true,
-          fs: {
-              allow: ['..'],  // ← 追加
-            },
-          headers: {
-            'Cache-Control': 'no-store', // ← devは常に新鮮なファイルを取得
-          },
-          watch: {
-              ignored: [
-                '**/.11ty-vite/assets/js/**',
-                '**/.11ty-vite/assets/images/**',
-                '**/.11ty-vite/assets/fonts/**',
-                '**/_site/**',
-              ]
-            }
-        },
-        build: {
-          emptyOutDir: true,
-          //manifest: true,
-          assetsInlineLimit: 0,
-          rollupOptions: {
-            output: {
-              /*
-              // Viteがアセットをbase64でcss化してしまう場合に
-              assetFileNames: (assetInfo) => {
-                if (assetInfo.name?.endsWith('.css')) {
-                  return 'assets/css/[name].[hash][extname]';
-                }
-                if (/\.(png|jpe?g|gif|svg|avif|webp|ico)$/.test(assetInfo.name ?? '')) {
-                  return 'assets/images/[name].[hash][extname]';
-                }
-                if (/\.(woff2?|ttf|eot|otf)$/.test(assetInfo.name ?? '')) {
-                  return 'assets/fonts/[name].[hash][extname]';
-                }
-                return 'assets/[name].[hash][extname]';
-              },
-              */
-              // assetFileNames: "assets/css/[name].[hash].css",
-              //chunkFileNames: "assets/js/[name].[hash].js",
-              //entryFileNames: "assets/js/[name].[hash].js",
-            },
-          },
-        },
-        resolve: {
-          alias: {
-            '@css': path.resolve('./src/assets/css'),
-            "/node_modules": path.resolve(".", "node_modules"),
-          },
-        },
-      },
-    });
-
-  eleventyConfig.addPlugin(EleventyPassthroughBridge, { verbose: true });
 
 
-// -----------------------------------------------------------------
-// Passthrough
-// -----------------------------------------------------------------
+  // -----------------------------------------------------------------
+  // Passthrough
+  // -----------------------------------------------------------------
 
-eleventyConfig.addPassthroughCopy("src/assets");
-//eleventyConfig.addPassthroughCopy("src/assets/css/style.css");
-eleventyConfig.addPassthroughCopy("src/assets/fonts");
-eleventyConfig.addPassthroughCopy("src/assets/images");
-eleventyConfig.addPassthroughCopy("src/assets/images/favicons");
-eleventyConfig.addPassthroughCopy("src/assets/js");
-//eleventyConfig.addPassthroughCopy("src/assets/css");
-eleventyConfig.addPassthroughCopy("src/_plugins");
-eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg}");
-//eleventyConfig.addPassthroughCopy({ "src/public/**/*.css": "/assets/css" });
+  eleventyConfig.addPassthroughCopy("src/assets");
+  //eleventyConfig.addPassthroughCopy("src/assets/css/style.css");
+  eleventyConfig.addPassthroughCopy("src/assets/fonts");
+  eleventyConfig.addPassthroughCopy("src/assets/images");
+  eleventyConfig.addPassthroughCopy("src/images");
+  eleventyConfig.addPassthroughCopy("src/assets/images/favicons");
+  eleventyConfig.addPassthroughCopy("src/assets/js");
+  //eleventyConfig.addPassthroughCopy("src/assets/css");
+  eleventyConfig.addPassthroughCopy("src/_plugins");
+  eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg,json}");
+
+  //eleventyConfig.addPassthroughCopy({ "src/public/**/*.css": "/assets/css" });
 
   // -----------------------------------------------------------------
   // filter
@@ -217,9 +123,9 @@ eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg}");
   });
 
   // 4. タグからpostsを除外（タグ一覧表示用）
-    eleventyConfig.addFilter("excludeTag", (tags, exclude) => {
-      return (tags || []).filter((tag) => tag !== exclude);
-    });
+  eleventyConfig.addFilter("excludeTag", (tags, exclude) => {
+    return (tags || []).filter((tag) => tag !== exclude);
+  });
 
   eleventyConfig.addFilter("sortByTagMatch", (posts, currentTags, currentUrl) => {
     if (!currentTags || currentTags.length === 0) return [];
@@ -240,6 +146,45 @@ eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg}");
     return `${date.getFullYear()}年${date.getMonth() + 1}月${date.getDate()}日`;
   });
 
+  // page navi用フィルター
+  eleventyConfig.addFilter("getPageDateObj", (dateObj) =>  {
+      if (!dateObj) return null;
+
+      // Luxonでパース
+      const dt = DateTime.fromJSDate(dateObj, { zone: "utc" });
+      const currentYear = DateTime.now().year; // 現在の西暦（2026）
+
+      // 記事の年が「今年」と異なる場合のみ year を返す（今年なら null）
+      const displayYear = (dt.year !== currentYear) ? dt.year : null;
+
+      return {
+        year: displayYear,   // 今年なら null, 去年以前なら 2025 など
+        month: dt.month,     // 7
+        day: dt.day          // 14
+      };
+    });
+
+  eleventyConfig.addFilter("getPickUrl", function(currentDate, offsetDays) {
+      if (!currentDate) return null;
+
+      // Luxonで日付オブジェクトを作成し、タイムゾーンを日本時間に固定して日数計算
+      const targetDate = DateTime.fromJSDate(new Date(currentDate))
+        .setZone("Asia/Tokyo")
+        .plus({ days: offsetDays });
+
+      // "260815" のような yyMMdd 形式文字列を取得
+      const dateSlug = targetDate.toFormat("yyMMdd"); // yy:年2桁, MM:月2桁, dd:日2桁
+      const fileName = `pick${dateSlug}.njk`; // ※拡張子は使用しているファイル形式に合わせて指定
+
+      // 実際にファイルが存在するかチェック
+      const filePath = path.join(process.cwd(), "src/posts", fileName); // パスは環境に合わせて調整
+
+      if (fs.existsSync(filePath)) {
+        return `pick${dateSlug}`;
+      }
+      return null; // ファイルが削除済みなら null
+    });
+
   //eleventyConfig.addFilter("dateToRfc3339", pluginRss.dateToRfc3339);
 
   // -----------------------------------------------------------------
@@ -258,7 +203,19 @@ eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg}");
   };
 
   eleventyConfig.addCollection("posts", (api) => {
-    return noDraft(api.getFilteredByGlob("src/posts/**/*.njk")).reverse();
+    const posts = noDraft(api.getFilteredByGlob("src/posts/**/*.njk")).reverse();
+
+      const oneMonthAgo = new Date();
+      oneMonthAgo.setMonth(oneMonthAgo.getMonth() - 1);
+
+      const old = posts.filter(p => new Date(p.date) < oneMonthAgo);
+      if (old.length) {
+        console.log("\n⚠️  1ヶ月経過したピックアップページ:");
+        old.forEach(p => console.log(`  - ${p.data.title} (${p.date.toISOString().slice(0, 10)})`));
+        console.log("");
+      }
+
+      return posts;
   });
 
   eleventyConfig.addCollection("allTags", (api) => {
@@ -300,52 +257,75 @@ eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg}");
   });
 
   eleventyConfig.addCollection("postsWithArticles", (collection) => {
-    const posts    = collection.getFilteredByTag("vidpick")
-                               .sort((a, b) => b.date - a.date);
+    const posts = collection.getFilteredByTag("vidpick")
+      .sort((a, b) => b.date - a.date);
     const articles = collection.getFilteredByTag("article");
 
+    const calcLeft = (expiry) => {
+      if (!expiry) return null;
+
+      // DateオブジェクトまたはISO文字列どちらにも対応
+      const dateStr = expiry instanceof Date
+        ? expiry.toISOString().slice(0, 10)
+        : String(expiry).slice(0, 10);
+
+      const [y, m, d] = dateStr.split("-");
+      const deadline = new Date(y, m - 1, d, 23, 59, 59);
+      const days = Math.ceil((deadline - new Date()) / 864e5);
+      return days;
+    };
+
     return posts.map(post => {
-      const postCast = post.data.cast ?? [];
-          post.relatedArticles = articles.filter(art => {
-            const artCast = art.data.cast ?? [];
-            return artCast.some(c => postCast.includes(c));
-          });
-          return post;
+      post.relatedArticles = articles
+        .filter(art => (art.data.cast ?? []).some(c => (post.data.cast ?? []).includes(c)))
+        .map(art => {
+          art.daysLeft = calcLeft(art.data.expiry); // ← 直接追加
+          return art;
+        })
+        .filter(art => art.daysLeft === null || art.daysLeft > 0);
+      return post;
     });
   });
 
   // articlesをコレクション
   eleventyConfig.addCollection("article", (api) => {
-     return noDraft(api.getFilteredByGlob("src/articles/**/*.md")).reverse();
-   });
+    return noDraft(api.getFilteredByGlob("src/articles/**/*.md")).reverse();
+  });
+
+  eleventyConfig.addCollection("ongoing", (api) => {
+    return noDraft(api.getFilteredByTag("ongoing")).reverse();
+  });
+
+  eleventyConfig.addCollection("individual", (api) => {
+    return noDraft(api.getFilteredByTag("individual")).reverse();
+  });
 
   // -----------------------------------------------------------------
   // shortcode
   // -----------------------------------------------------------------
 
-  eleventyConfig.addNunjucksAsyncShortcode(
-    "image",
-    async (src, alt, sizes = "100vw") => {
-
-      let metadata = await Image(src, {
-
-        widths: [400, 800, 1200],
-        formats: ["avif", "webp", "jpeg"],
-
-        outputDir: "_site/assets/images/",
-        urlPath: "/images/"
-      })
-
-      let imageAttributes = {
-        alt,
-        sizes,
-        loading: "lazy",
-        decoding: "async"
+  eleventyConfig.addShortcode("image", async function (src, alt, widths = [400, 800, 1200], sizes = "") {
+    const inputPath = path.join("src", src);
+    //const dirPath = isServe ? "/images/" : "./_site/images/";
+    //const oudDirPath = isServe ? "./src/images/" : "./_site/images/";
+//.11ty-vite
+    return Image(inputPath, {
+      widths,
+      formats: ["avif", "webp"],
+      returnType: "html",
+      urlPath: "/images/",
+      outputDir: "./src/images/",
+      htmlOptions: {
+        imgAttributes: {
+          alt,
+          sizes,
+          loading: "lazy",
+          decoding: "async",
+        }
       }
+    });
+  });
 
-      return Image.generateHTML(metadata, imageAttributes)
-    }
-  )
 
   // -----------------------------------------------------------------
   // Markdown Library
@@ -373,7 +353,7 @@ eleventyConfig.addPassthroughCopy("src/public/*.{txt,xsl,jpg,png,svg}");
   eleventyConfig.setLibrary("md", mdLib);
 
   return {
-    templateFormats: ["md", "njk", "html"],
+    templateFormats: ["md", "njk", "11ty.js", "html"],
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
 
