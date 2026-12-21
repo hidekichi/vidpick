@@ -102,6 +102,20 @@ function createRuby(name, yomi) {
   return `<ruby>${name}<rt>${yomi}</rt></ruby>`;
 }
 */
+/*
+const getStepColor = (rank) => {
+    const maxSteps = 20;
+    const startHue = 80;
+    const endHue = 220;
+    const clampedStep = Math.max(1, Math.min(rank, maxSteps));
+    const ratio = (clampedStep - 1) / (maxSteps - 1);
+    const hue = Math.round(startHue + (endHue - startHue) * ratio);
+
+    return `hsl(${hue}, 90%, 50%)`;
+};
+console.log("color: ", getStepColor(1));
+*/
+
 
 /*
 ranks | star, veteran, mix | string
@@ -180,6 +194,7 @@ export function starrank(ranks) {
 
     const outRankEl = document.createElement("span");
     outRankEl.className = "rank";
+    //outRankEl.style.color = getStepColor(rank);
     outRankEl.textContent = rank.toString().padStart(2, "0");
 
     nameEl.append(outRankEl);
