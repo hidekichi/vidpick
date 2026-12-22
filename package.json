@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"eleventy --watch\" \"vite\"",
+    "dev": "concurrently \"eleventy --watch --incremental\" \"vite\"",
     "build": "eleventy && vite build && node scripts/copy-vite-assets.js",
     "build-cast-master": "node scripts/build-cast-master.js",
     "preview": "npx serve _site",

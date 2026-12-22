@@ -20,7 +20,7 @@ const isServe = process.env.ELEVENTY_RUN_MODE === "serve";
 
 export default async function (eleventyConfig) {
   if (isServe) {
-    const { runDeadlineCheckOnce } = await import("./scripts/check-deadline.js");
+    const { runDeadlineCheckOnce } = await import("scripts/check-deadline.js");
     // ビルドをブロックしないよう非同期で裏走り
     runDeadlineCheckOnce().catch(e =>
       console.error("終了日チェックでエラー:", e.message)
@@ -39,8 +39,8 @@ export default async function (eleventyConfig) {
     // -----------------------------------------------------------------
 
     eleventyConfig.setWatchThrottleWaitTime(100);
-    eleventyConfig.addWatchTarget("./src/posts/*.md");
-    eleventyConfig.addWatchTarget("./src/assets/images/");
+    eleventyConfig.addWatchTarget("src/posts/*.md");
+    eleventyConfig.addWatchTarget("src/assets/images/");
 
 
   // -----------------------------------------------------------------
