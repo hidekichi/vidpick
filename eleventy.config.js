@@ -34,6 +34,10 @@ export default async function (eleventyConfig) {
   //eleventyConfig.setServerPassthroughCopyBehavior("copy");
   eleventyConfig.addPassthroughCopy("public");
 
+  eleventyConfig.setServerOptions({
+    domDiff: false,
+  });
+
   // -----------------------------------------------------------------
     // Whatch target
     // -----------------------------------------------------------------

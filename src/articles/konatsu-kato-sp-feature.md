@@ -21,6 +21,7 @@ summary: ゲーム配信でも話題の加藤小夏について
     加藤小夏、奥野壮、工藤遥、大倉空人(原因は自分にある。)、小島愛子、柳ゆり菜、沢田幸二、長岡大雅、居内陽平 らが出演しています  
     https://tver.jp/episodes/epk62yjsxg
   </p>
+  
 </section>
 
 <section class="layout mt-0 mb-12">
