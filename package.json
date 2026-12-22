@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"eleventy --watch --incremental\" \"vite\"",
-    "build": "eleventy && vite build && node scripts/copy-vite-assets.js",
+    "dev": "concurrently \"eleventy --serve --incremental\" \"vite\"",
+    "build": "eleventy && vite build",
     "build-cast-master": "node scripts/build-cast-master.js",
     "preview": "npx serve _site",
     "clean": "node --eval \"fs.rmSync('_site',{recursive:true,force:true});fs.rmSync('.cache',{recursive:true,force:true});fs.rmSync('.vite',{recursive:true,force:true})\"",

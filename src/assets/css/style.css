@@ -2,6 +2,7 @@
 @import "./uaplus.css";
 @import "./syntax.css";
 @import "./font-settings.css";
+@source "../../";
 
 @theme {
   /* フォント (theme.fontFamily.sans) */

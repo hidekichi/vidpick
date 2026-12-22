@@ -1,5 +1,5 @@
 //import castMaster from "../../../_data/castMaster.json";
-import castMaster from "../../../../src/_data/castMaster.json";
+import castMaster from "../../../_data/castMaster.json";
 import { appendRuby } from "./utils.js";  // rubyを作る関数
 
 const compareRanking = (a, b) => {

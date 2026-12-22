@@ -7,7 +7,12 @@
   <meta name="description" content="{{ description or site.description }}">
 
 	<link rel="alternate" type="application/atom+xml" title="{{ site.name }} Atom Feed" href="/feed.xml" />
-    <link rel="stylesheet" href="/assets/css/style.css" />
+{% if eleventy.env.runMode == "serve" %}
+	<script type="module" src="http://localhost:5173/@vite/client"></script>
+	<link rel="stylesheet" href="http://localhost:5173/src/assets/css/style.css" />
+{% else %}
+	<link rel="stylesheet" href="/assets/css/style.css" />
+{% endif %}
     <link rel="icon" type="image/png" href="/assets/images/favicons/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/assets/images/favicons/favicon.svg" />
     <link rel="shortcut icon" href="/assets/images/favicons/favicon.ico" />
@@ -106,6 +111,11 @@
   {% include "components/footer.njk" %}
 
 <div id="custom-tooltip"></div>
-<script type="module" src="/assets/js/scripts.js"></script>
+{% if eleventy.env.runMode == "serve" %}
+	<script type="module" src="http://localhost:5173/src/assets/js/scripts.js"></script>
+{% else %}
+	<script type="module" src="/assets/js/scripts.js"></script>
+{% endif %}
+
 </body>
 </html>

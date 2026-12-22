@@ -6,7 +6,7 @@ import pluginRss from "@11ty/eleventy-plugin-rss";
 import pluginNavigation from "@11ty/eleventy-navigation";
 //import tailwind from "@tailwindcss/vite";
 import sitemap from "@quasibit/eleventy-plugin-sitemap";
-import Image from '@11ty/eleventy-img';
+//import Image from '@11ty/eleventy-img';
 // import EleventyVitePlugin from "@11ty/eleventy-plugin-vite";
 import syntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import markdownIt from "markdown-it";
@@ -20,7 +20,7 @@ const isServe = process.env.ELEVENTY_RUN_MODE === "serve";
 
 export default async function (eleventyConfig) {
   if (isServe) {
-    const { runDeadlineCheckOnce } = await import("scripts/check-deadline.js");
+    const { runDeadlineCheckOnce } = await import("./scripts/check-deadline.js");
     // ビルドをブロックしないよう非同期で裏走り
     runDeadlineCheckOnce().catch(e =>
       console.error("終了日チェックでエラー:", e.message)
@@ -31,7 +31,7 @@ export default async function (eleventyConfig) {
   //eleventyConfig.watchIgnores.add("src/assets");
 
   // passthrough を実コピーにする（Vite の root から見えるようにするため）
-  eleventyConfig.setServerPassthroughCopyBehavior("copy");
+  //eleventyConfig.setServerPassthroughCopyBehavior("copy");
   eleventyConfig.addPassthroughCopy("public");
 
   // -----------------------------------------------------------------
@@ -39,8 +39,8 @@ export default async function (eleventyConfig) {
     // -----------------------------------------------------------------
 
     eleventyConfig.setWatchThrottleWaitTime(100);
-    eleventyConfig.addWatchTarget("src/posts/*.md");
-    eleventyConfig.addWatchTarget("src/assets/images/");
+    //eleventyConfig.addWatchTarget("src/posts/*.md");
+    //eleventyConfig.addWatchTarget("src/assets/images/");
 
 
   // -----------------------------------------------------------------
