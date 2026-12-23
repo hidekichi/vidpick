@@ -44,13 +44,17 @@ const collectDramaByCast = (starNames) => {
     const linkEl = card.querySelector(".link .part-link");
     const title = titleEl?.textContent?.trim() ?? "";
     const href = linkEl?.getAttribute("href") ?? linkEl?.href ?? "";
+    const episode = card.querySelector(".episode");
+    const ep = episode?.textContent?.trim() ?? "";
+    const broadcastYear = card.querySelector(".broadcastYear");
+    const year = broadcastYear.querySelector(".season")?.textContent.trim() || broadcastYear.textContent.trim();
 
-    if (!title || !href) return;
+    if (!title || !href || !ep || !year) return;
 
     for (const starName of starNames) {
       const matched = castsInCard.some((c) => c.includes(starName));
       if (matched) {
-        dramaByCast.get(starName).push({ title, href });
+        dramaByCast.get(starName).push({ title, href, ep, year });
       }
     }
   });
@@ -147,15 +151,16 @@ export function starrank(ranks) {
     };
 
     const dramas = dramaByCast.get(name) ?? [];
-    for (const { title, href } of dramas) {
+
+    for (const { title, href, ep, year } of dramas) {
       const targetLinkTitle = truncateTextSafe(`${title}`);
       const link = document.createElement("a");
       link.className = "perma-link block";
       link.href = href;
       link.target = "_blank";
-      link.title = `${targetLinkTitle} 動画ページへのリンク`;
+      link.title = `${targetLinkTitle} ${ep}へのリンク`;
       link.rel = "noopener noreferrer";
-      link.textContent = title;
+      link.textContent = `${title}(${year})`;
       titlesEl.append(link);
     }
 
