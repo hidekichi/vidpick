@@ -10,7 +10,7 @@ const compareRanking = (a, b) => {
 
 const getRankTop20 = (rankType) => {
   return Object.entries(castMaster)
-    .filter(([, info]) => info?.rank === rankType)
+    .filter( ([, info]) => info?.rank === rankType)
     .map(([name, info]) => ({
       name,
       yomi: info.yomi ?? "",

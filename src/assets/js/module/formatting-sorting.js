@@ -1,26 +1,26 @@
+import castMaster from "../../../_data/castMaster.json";
 /*
-import castMaster from "../../../../src/_data/castMaster.json";
 
 const compareRanking = (a, b) => {
   if (b.count !== a.count) return b.count - a.count;
   if (b.lead !== a.lead) return b.lead - a.lead;
   return a.avgPos - b.avgPos;
 };
+*/
 
-const readCastMasterJSON = () => {
+const readCastMasterJSON = (searchName) => {
   return Object.entries(castMaster)
-    .map(([name, info]) => ({
-      name,
-      yomi: info.yomi ?? "",
-      count: info._count ?? 0,
-      avgPos: info._avgPos ?? 0,
-      lead: info._lead ?? 0,
-    })
-    );
+    .filter(([prename, { } ]) => (prename === searchName))
+      .map( ([name, info]) => ({
+        name,
+        yomi: info.yomi ?? "",
+        count: info._count ?? 0,
+        avgPos: info._avgPos ?? 0,
+        lead: info._lead ?? 0,
+      }));
 };
 
-console.log("json: ", readCastMasterJSON())
-*/
+console.log("json: ", readCastMasterJSON("小栗旬"));
 
 const leftDay = (limit) =>
   Math.ceil((new Date(limit) - new Date()) / 864e5);
@@ -179,10 +179,11 @@ const links = [];
     } else if (line.includes("：") || line.includes("｜")) {
       // キャスト：キャラクター 形式（複数行）
       //castNames.push(line.split("：")[0].replace(/[\s　]+/g, ""));
-		castNames.push(line);
+      castNames.push(line);
     } else if (line.includes("、") || line.includes("らが出演")) {
       let withoutLastSpace = line.replace(/\s+?(他|らが出演)/,"|").split("|")[0];
       // 読点区切りキャスト
+      //console.log("split: ", `<span title="${nm.yomi}">${nm.name}</span>`)
       castNames.push(withoutLastSpace);
 
     } else {
