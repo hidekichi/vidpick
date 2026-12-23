@@ -140,15 +140,15 @@
   },
   "でんでん": {
     "rank": "veteran",
-    "_count": 19,
-    "_avgPos": 9.3,
+    "_count": 20,
+    "_avgPos": 9.1,
     "_lead": 0
   },
   "ともさかりえ": {
     "rank": "veteran",
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 15.2
+    "_avgPos": 14
   },
   "とよた真帆": {
     "rank": "veteran",
@@ -166,7 +166,7 @@
   "ひかる一平": {
     "rank": "veteran",
     "yomi": "ひかる いっぺい",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 5,
     "_lead": 0
   },
@@ -180,7 +180,7 @@
     "rank": "veteran",
     "_count": 1,
     "_lead": 0,
-    "_avgPos": 14
+    "_avgPos": 17
   },
   "りょう": {
     "rank": "veteran",
@@ -210,14 +210,14 @@
   "キムラ緑子": {
     "rank": "veteran",
     "yomi": "きむら みどりこ",
-    "_count": 7,
-    "_avgPos": 12.9,
+    "_count": 8,
+    "_avgPos": 12,
     "_lead": 0
   },
   "シシド・カフカ": {
     "rank": "veteran",
-    "_count": 7,
-    "_avgPos": 5.4,
+    "_count": 8,
+    "_avgPos": 5.5,
     "_lead": 0
   },
   "ジェシー(SixTONES)": {
@@ -241,8 +241,8 @@
   },
   "トリンドル玲奈": {
     "yomi": "とりんどる れいな",
-    "_count": 9,
-    "_avgPos": 5.6,
+    "_count": 10,
+    "_avgPos": 5.4,
     "_lead": 0
   },
   "ヒコロヒー": {
@@ -260,8 +260,8 @@
   },
   "ファーストサマーウイカ": {
     "rank": "veteran",
-    "_count": 17,
-    "_avgPos": 7.2,
+    "_count": 18,
+    "_avgPos": 7.3,
     "_lead": 0
   },
   "ホラン千秋": {
@@ -273,9 +273,9 @@
   },
   "ムロツヨシ": {
     "rank": "star",
-    "_count": 29,
-    "_avgPos": 5.3,
-    "_lead": 10
+    "_count": 30,
+    "_avgPos": 5.2,
+    "_lead": 11
   },
   "モト冬樹": {
     "rank": "veteran",
@@ -292,8 +292,8 @@
   },
   "ユースケ・サンタマリア": {
     "rank": "veteran",
-    "_count": 7,
-    "_avgPos": 4.3,
+    "_count": 8,
+    "_avgPos": 4.5,
     "_lead": 1
   },
   "ラウール(Snow Man)": {
@@ -362,8 +362,8 @@
   "三宅弘城": {
     "rank": "veteran",
     "yomi": "みやけ ひろき",
-    "_count": 11,
-    "_avgPos": 5.7,
+    "_count": 12,
+    "_avgPos": 5.8,
     "_lead": 0
   },
   "三浦友和": {
@@ -376,8 +376,8 @@
   "三浦春馬": {
     "rank": "star",
     "yomi": "みうら はるま",
-    "_count": 14,
-    "_avgPos": 1.3,
+    "_count": 15,
+    "_avgPos": 1.4,
     "_lead": 4
   },
   "三浦理恵子": {
@@ -403,8 +403,8 @@
   },
   "三石琴乃": {
     "yomi": "みついし ことの",
-    "_count": 3,
-    "_avgPos": 4.7,
+    "_count": 4,
+    "_avgPos": 4,
     "_lead": 0
   },
   "三船敏郎": {
@@ -416,7 +416,7 @@
   },
   "上地雄輔": {
     "yomi": "かみじ ゆうすけ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 4,
     "_lead": 0
   },
@@ -430,8 +430,8 @@
   "上杉柊平": {
     "rank": "star",
     "yomi": "うえすぎ しゅうへい",
-    "_count": 26,
-    "_avgPos": 2.6,
+    "_count": 27,
+    "_avgPos": 2.7,
     "_lead": 2
   },
   "上條恒彦": {
@@ -546,8 +546,8 @@
   "中山秀征": {
     "rank": "veteran",
     "yomi": "なかやま ひでゆき",
-    "_count": 4,
-    "_avgPos": 3.5,
+    "_count": 5,
+    "_avgPos": 3,
     "_lead": 0
   },
   "中山美穂": {
@@ -593,7 +593,7 @@
   "中川大志": {
     "rank": "star",
     "yomi": "なかがわ たいし",
-    "_count": 20,
+    "_count": 21,
     "_avgPos": 2.3,
     "_lead": 8
   },
@@ -635,8 +635,8 @@
   "中村倫也": {
     "rank": "star",
     "yomi": "なかむら ともや",
-    "_count": 15,
-    "_avgPos": 4.6,
+    "_count": 16,
+    "_avgPos": 4.4,
     "_lead": 2
   },
   "中村嶺亜(KEY TO LIT)": {
@@ -675,8 +675,8 @@
   "中村蒼": {
     "rank": "star",
     "yomi": "なかむら あおい",
-    "_count": 20,
-    "_avgPos": 4.3,
+    "_count": 22,
+    "_avgPos": 4.1,
     "_lead": 4
   },
   "中田喜子": {
@@ -717,8 +717,8 @@
   "丸山智己": {
     "rank": "veteran",
     "yomi": "まるやま ともみ",
-    "_count": 31,
-    "_avgPos": 7.9,
+    "_count": 34,
+    "_avgPos": 7.8,
     "_lead": 0
   },
   "久住小春": {
@@ -828,7 +828,7 @@
   "京本政樹": {
     "rank": "veteran",
     "yomi": "きょうもと まさき",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 2,
     "_lead": 0
   },
@@ -849,15 +849,15 @@
   "今井翼": {
     "rank": "veteran",
     "yomi": "いまい つばさ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 2,
     "_lead": 0
   },
   "今田美桜": {
     "rank": "star",
     "yomi": "いまだ みお",
-    "_count": 12,
-    "_avgPos": 4.8,
+    "_count": 13,
+    "_avgPos": 4.7,
     "_lead": 0
   },
   "今野浩喜": {
@@ -884,15 +884,15 @@
   "仲里依紗": {
     "rank": "star",
     "yomi": "なか りいさ",
-    "_count": 23,
-    "_avgPos": 3.7,
+    "_count": 25,
+    "_avgPos": 3.8,
     "_lead": 1
   },
   "仲野太賀": {
     "rank": "star",
     "yomi": "なかの たいが",
-    "_count": 26,
-    "_avgPos": 3.2,
+    "_count": 28,
+    "_avgPos": 3.1,
     "_lead": 0
   },
   "仲間由紀恵": {
@@ -905,7 +905,7 @@
   "伊勢谷友介": {
     "rank": "star",
     "yomi": "いせや ゆうすけ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 16,
     "_lead": 0
   },
@@ -919,9 +919,9 @@
   "伊原剛志": {
     "rank": "veteran",
     "yomi": "いはら つよし",
-    "_count": 6,
+    "_count": 7,
     "_avgPos": 0,
-    "_lead": 6
+    "_lead": 7
   },
   "伊吹吾郎": {
     "rank": "veteran",
@@ -954,7 +954,7 @@
   "伊藤健太郎": {
     "rank": "star",
     "yomi": "いとう けんたろう",
-    "_count": 17,
+    "_count": 18,
     "_avgPos": 1,
     "_lead": 2
   },
@@ -982,15 +982,15 @@
   "伊藤英明": {
     "rank": "star",
     "yomi": "いとう ひであき",
-    "_count": 8,
-    "_avgPos": 3.6,
+    "_count": 9,
+    "_avgPos": 4.1,
     "_lead": 4
   },
   "伊藤蘭": {
     "rank": "veteran",
     "yomi": "いとう らん",
-    "_count": 9,
-    "_avgPos": 9.4,
+    "_count": 10,
+    "_avgPos": 9.7,
     "_lead": 0
   },
   "伊藤裕子": {
@@ -1023,7 +1023,7 @@
   "佐久間由衣": {
     "rank": "star",
     "yomi": "さくま ゆい",
-    "_count": 5,
+    "_count": 6,
     "_avgPos": 4.2,
     "_lead": 0
   },
@@ -1064,9 +1064,9 @@
   "佐藤めぐみ": {
     "rank": "veteran",
     "yomi": "さとう めぐみ",
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 7
+    "_avgPos": 8
   },
   "佐藤二朗": {
     "rank": "star",
@@ -1085,9 +1085,9 @@
   "佐藤健": {
     "rank": "star",
     "yomi": "さとう たける",
-    "_count": 9,
-    "_avgPos": 0.8,
-    "_lead": 4
+    "_count": 10,
+    "_avgPos": 0.7,
+    "_lead": 5
   },
   "佐藤勝利(timelesz)": {
     "yomi": "さとう しょうり",
@@ -1138,8 +1138,8 @@
   "佐野史郎": {
     "rank": "veteran",
     "yomi": "さの しろう",
-    "_count": 18,
-    "_avgPos": 8.5,
+    "_count": 19,
+    "_avgPos": 8.6,
     "_lead": 0
   },
   "佐野晶哉(Aぇ! group)": {
@@ -1202,8 +1202,8 @@
   "優香": {
     "rank": "veteran",
     "yomi": "ゆうか",
-    "_count": 6,
-    "_avgPos": 5.2,
+    "_count": 7,
+    "_avgPos": 5.4,
     "_lead": 1
   },
   "光宗薫": {
@@ -1215,8 +1215,8 @@
   "光石研": {
     "rank": "veteran",
     "yomi": "みついし けん",
-    "_count": 30,
-    "_avgPos": 8.5,
+    "_count": 32,
+    "_avgPos": 8.3,
     "_lead": 0
   },
   "児玉清": {
@@ -1229,8 +1229,8 @@
   "入山杏奈": {
     "rank": "veteran",
     "yomi": "いりやま あんな",
-    "_count": 9,
-    "_avgPos": 4.1,
+    "_count": 10,
+    "_avgPos": 4.2,
     "_lead": 0
   },
   "入山法子": {
@@ -1257,14 +1257,14 @@
   "八嶋智人": {
     "rank": "veteran",
     "yomi": "やしま のりと",
-    "_count": 21,
-    "_avgPos": 5.7,
+    "_count": 22,
+    "_avgPos": 5.5,
     "_lead": 0
   },
   "八木莉可子": {
     "rank": "star",
     "yomi": "やぎ りかこ",
-    "_count": 5,
+    "_count": 6,
     "_avgPos": 1,
     "_lead": 0
   },
@@ -1326,8 +1326,8 @@
   "内藤剛志": {
     "rank": "veteran",
     "yomi": "ないとう たかし",
-    "_count": 8,
-    "_avgPos": 12.6,
+    "_count": 9,
+    "_avgPos": 13,
     "_lead": 0
   },
   "内藤理沙": {
@@ -1408,8 +1408,8 @@
   "前田公輝": {
     "rank": "star",
     "yomi": "まえだ ごうき",
-    "_count": 11,
-    "_avgPos": 6.7,
+    "_count": 12,
+    "_avgPos": 6.5,
     "_lead": 0
   },
   "前田愛": {
@@ -1428,8 +1428,8 @@
   "前田敦子": {
     "rank": "star",
     "yomi": "まえだ あつこ",
-    "_count": 11,
-    "_avgPos": 2,
+    "_count": 13,
+    "_avgPos": 1.9,
     "_lead": 0
   },
   "前田旺志郎": {
@@ -1448,8 +1448,8 @@
   "前野朋哉": {
     "rank": "veteran",
     "yomi": "まえの ともや",
-    "_count": 15,
-    "_avgPos": 12.1,
+    "_count": 17,
+    "_avgPos": 11.3,
     "_lead": 0
   },
   "剛力彩芽": {
@@ -1521,15 +1521,15 @@
   "加賀まりこ": {
     "rank": "veteran",
     "yomi": "かが まりこ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 13,
     "_lead": 0
   },
   "勝地涼": {
     "rank": "star",
     "yomi": "かつじ りょう",
-    "_count": 8,
-    "_avgPos": 3.5,
+    "_count": 9,
+    "_avgPos": 3.4,
     "_lead": 0
   },
   "勝村政信": {
@@ -1549,8 +1549,8 @@
   "北乃きい": {
     "rank": "star",
     "yomi": "きたの きい",
-    "_count": 8,
-    "_avgPos": 5.3,
+    "_count": 9,
+    "_avgPos": 5.4,
     "_lead": 0
   },
   "北原佐和子": {
@@ -1562,8 +1562,8 @@
   "北大路欣也": {
     "rank": "veteran",
     "yomi": "きたおうじ きんや",
-    "_count": 6,
-    "_avgPos": 9.5,
+    "_count": 7,
+    "_avgPos": 9.1,
     "_lead": 0
   },
   "北川弘美": {
@@ -1582,8 +1582,8 @@
   "北村一輝": {
     "rank": "star",
     "yomi": "きたむら かずき",
-    "_count": 21,
-    "_avgPos": 8.5,
+    "_count": 23,
+    "_avgPos": 8.6,
     "_lead": 0
   },
   "北村匠海": {
@@ -1598,7 +1598,7 @@
     "yomi": "きたむら ゆきや",
     "_count": 1,
     "_lead": 0,
-    "_avgPos": 12
+    "_avgPos": 9
   },
   "北村総一朗": {
     "rank": "veteran",
@@ -1648,15 +1648,15 @@
   "升毅": {
     "rank": "veteran",
     "yomi": "ます たけし",
-    "_count": 16,
-    "_avgPos": 6.2,
+    "_count": 17,
+    "_avgPos": 6.3,
     "_lead": 0
   },
   "半海一晃": {
     "rank": "veteran",
     "yomi": "はんかい かずあき",
-    "_count": 6,
-    "_avgPos": 8.5,
+    "_count": 7,
+    "_avgPos": 8.3,
     "_lead": 0
   },
   "南果歩": {
@@ -1696,8 +1696,8 @@
   "原日出子": {
     "rank": "veteran",
     "yomi": "はら ひでこ",
-    "_count": 8,
-    "_avgPos": 11.1,
+    "_count": 9,
+    "_avgPos": 11.2,
     "_lead": 0
   },
   "原沙知絵": {
@@ -1745,9 +1745,9 @@
   "及川光博": {
     "rank": "veteran",
     "yomi": "おいかわ みつひろ",
-    "_count": 15,
+    "_count": 17,
     "_avgPos": 7.9,
-    "_lead": 4
+    "_lead": 5
   },
   "反町隆史": {
     "rank": "star",
@@ -1764,15 +1764,15 @@
   },
   "古川琴音": {
     "yomi": "よしかわ ことね",
-    "_count": 7,
-    "_avgPos": 3.9,
+    "_count": 8,
+    "_avgPos": 3.8,
     "_lead": 0
   },
   "古川雄大": {
     "rank": "veteran",
     "yomi": "ふるかわ ゆうた",
-    "_count": 16,
-    "_avgPos": 5.6,
+    "_count": 17,
+    "_avgPos": 5.9,
     "_lead": 0
   },
   "古田新太": {
@@ -1824,8 +1824,8 @@
   "吉川愛": {
     "rank": "star",
     "yomi": "よしかわ あい",
-    "_count": 14,
-    "_avgPos": 3.5,
+    "_count": 15,
+    "_avgPos": 3.7,
     "_lead": 0
   },
   "吉本実憂": {
@@ -1837,7 +1837,7 @@
   "吉沢亮": {
     "rank": "star",
     "yomi": "よしざわ りょう",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 0.6,
     "_lead": 3
   },
@@ -1891,8 +1891,8 @@
   "吉田鋼太郎": {
     "rank": "veteran",
     "yomi": "よしだ こうたろう",
-    "_count": 27,
-    "_avgPos": 12.1,
+    "_count": 28,
+    "_avgPos": 11.9,
     "_lead": 0
   },
   "吉行和子": {
@@ -1947,14 +1947,14 @@
   "吹越満": {
     "rank": "veteran",
     "yomi": "ふきこし みつる",
-    "_count": 21,
-    "_avgPos": 9.9,
+    "_count": 22,
+    "_avgPos": 10.1,
     "_lead": 0
   },
   "味方良介": {
     "rank": "veteran",
     "yomi": "みかた りょうすけ",
-    "_count": 16,
+    "_count": 17,
     "_avgPos": 5.1,
     "_lead": 0
   },
@@ -1981,8 +1981,8 @@
   "和田聰宏": {
     "rank": "veteran",
     "yomi": "わだ そうこう",
-    "_count": 16,
-    "_avgPos": 5.4,
+    "_count": 18,
+    "_avgPos": 5.6,
     "_lead": 0
   },
   "唐沢寿明": {
@@ -2035,15 +2035,15 @@
   "國村隼": {
     "rank": "veteran",
     "yomi": "くにむら はやと",
-    "_count": 6,
-    "_avgPos": 8.3,
+    "_count": 7,
+    "_avgPos": 9.1,
     "_lead": 1
   },
   "土屋太鳳": {
     "rank": "star",
     "yomi": "つちや たお",
-    "_count": 10,
-    "_avgPos": 0.4,
+    "_count": 11,
+    "_avgPos": 0.5,
     "_lead": 6
   },
   "土師孝也": {
@@ -2082,7 +2082,7 @@
   "坂口健太郎": {
     "rank": "star",
     "yomi": "さかぐち けんたろう",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 1.4,
     "_lead": 0
   },
@@ -2123,15 +2123,15 @@
   "坂東龍汰": {
     "rank": "star",
     "yomi": "ばんどう りょうた",
-    "_count": 27,
+    "_count": 29,
     "_avgPos": 3.1,
     "_lead": 0
   },
   "坪倉由幸(我が家)": {
     "rank": "veteran",
     "yomi": "つぼくら よしゆき",
-    "_count": 12,
-    "_avgPos": 7.4,
+    "_count": 13,
+    "_avgPos": 7.5,
     "_lead": 0
   },
   "城島茂": {
@@ -2191,8 +2191,8 @@
   "堀部圭亮": {
     "rank": "veteran",
     "yomi": "ほりべ けいすけ",
-    "_count": 13,
-    "_avgPos": 9,
+    "_count": 14,
+    "_avgPos": 8.9,
     "_lead": 0
   },
   "堂本光一(DOMOTO)": {
@@ -2294,8 +2294,8 @@
   "夏帆": {
     "rank": "star",
     "yomi": "かほ",
-    "_count": 9,
-    "_avgPos": 1.4,
+    "_count": 10,
+    "_avgPos": 1.5,
     "_lead": 0
   },
   "夏木マリ": {
@@ -2327,7 +2327,7 @@
   "夙川アトム": {
     "rank": "veteran",
     "yomi": "しゅくかわ あとむ",
-    "_count": 10,
+    "_count": 11,
     "_avgPos": 4.1,
     "_lead": 0
   },
@@ -2340,22 +2340,22 @@
   "多岐川裕美": {
     "rank": "veteran",
     "yomi": "たきがわ ゆみ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 14,
     "_lead": 0
   },
   "多部未華子": {
     "rank": "star",
     "yomi": "たべ みかこ",
-    "_count": 18,
-    "_avgPos": 3.4,
+    "_count": 19,
+    "_avgPos": 3.3,
     "_lead": 3
   },
   "大倉孝二": {
     "rank": "veteran",
     "yomi": "おおくら こうじ",
-    "_count": 16,
-    "_avgPos": 7.3,
+    "_count": 17,
+    "_avgPos": 7.4,
     "_lead": 0
   },
   "大原優乃": {
@@ -2368,7 +2368,7 @@
   "大友康平": {
     "rank": "veteran",
     "yomi": "おおとも こうへい",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 15,
     "_lead": 0
   },
@@ -2402,8 +2402,8 @@
   "大島蓉子": {
     "rank": "veteran",
     "yomi": "おおしま ようこ",
-    "_count": 5,
-    "_avgPos": 7.6,
+    "_count": 6,
+    "_avgPos": 7.2,
     "_lead": 0
   },
   "大平透": {
@@ -2422,8 +2422,8 @@
   "大杉漣": {
     "rank": "veteran",
     "yomi": "おおすぎ れん",
-    "_count": 8,
-    "_avgPos": 12.4,
+    "_count": 9,
+    "_avgPos": 11.4,
     "_lead": 0
   },
   "大東駿介": {
@@ -2475,7 +2475,7 @@
   "大滝秀治": {
     "rank": "veteran",
     "yomi": "おおたき ひでじ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 8,
     "_lead": 0
   },
@@ -2496,8 +2496,8 @@
   "大谷亮平": {
     "rank": "star",
     "yomi": "おおたに りょうへい",
-    "_count": 9,
-    "_avgPos": 7.3,
+    "_count": 10,
+    "_avgPos": 6.9,
     "_lead": 0
   },
   "大谷直子": {
@@ -2516,9 +2516,9 @@
   "大野智": {
     "rank": "veteran",
     "yomi": "おおの さとし",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 0,
-    "_lead": 4
+    "_lead": 5
   },
   "大鶴義丹": {
     "rank": "veteran",
@@ -2543,8 +2543,8 @@
   "奈緒": {
     "rank": "star",
     "yomi": "なお",
-    "_count": 9,
-    "_avgPos": 7.9,
+    "_count": 11,
+    "_avgPos": 7.3,
     "_lead": 0
   },
   "奥村佳恵": {
@@ -2624,8 +2624,8 @@
   "安田顕": {
     "rank": "veteran",
     "yomi": "やすだ けん",
-    "_count": 15,
-    "_avgPos": 6.9,
+    "_count": 16,
+    "_avgPos": 7,
     "_lead": 0
   },
   "安藤サクラ": {
@@ -2645,8 +2645,8 @@
   "安達祐実": {
     "rank": "star",
     "yomi": "あだち ゆみ",
-    "_count": 11,
-    "_avgPos": 6.2,
+    "_count": 12,
+    "_avgPos": 6.3,
     "_lead": 0
   },
   "宍戸錠": {
@@ -2740,15 +2740,15 @@
   "富田望生": {
     "rank": "star",
     "yomi": "とみた みう",
-    "_count": 10,
-    "_avgPos": 5.5,
+    "_count": 11,
+    "_avgPos": 5.6,
     "_lead": 0
   },
   "富田靖子": {
     "rank": "veteran",
     "yomi": "とみた やすこ",
-    "_count": 18,
-    "_avgPos": 10.6,
+    "_count": 19,
+    "_avgPos": 10.3,
     "_lead": 0
   },
   "寛一郎": {
@@ -2781,7 +2781,7 @@
   "寺脇康文": {
     "rank": "veteran",
     "yomi": "てらわき やすふみ",
-    "_count": 5,
+    "_count": 6,
     "_avgPos": 5.2,
     "_lead": 0
   },
@@ -2937,9 +2937,9 @@
   "小栗旬": {
     "rank": "star",
     "yomi": "おぐり しゅん",
-    "_count": 12,
-    "_avgPos": 4.7,
-    "_lead": 5
+    "_count": 13,
+    "_avgPos": 4.3,
+    "_lead": 6
   },
   "小栗有以(AKB48)": {
     "yomi": "おぐり ゆい",
@@ -2971,8 +2971,8 @@
   "小池栄子": {
     "rank": "veteran",
     "yomi": "こいけ えいこ",
-    "_count": 7,
-    "_avgPos": 8,
+    "_count": 8,
+    "_avgPos": 7.3,
     "_lead": 0
   },
   "小沢仁志": {
@@ -2999,8 +2999,8 @@
   "小泉孝太郎": {
     "rank": "star",
     "yomi": "こいずみ こうたろう",
-    "_count": 14,
-    "_avgPos": 1.1,
+    "_count": 16,
+    "_avgPos": 1.6,
     "_lead": 4
   },
   "小澤征悦": {
@@ -3034,8 +3034,8 @@
   "小野武彦": {
     "rank": "veteran",
     "yomi": "おの たけひこ",
-    "_count": 16,
-    "_avgPos": 10.4,
+    "_count": 17,
+    "_avgPos": 10.6,
     "_lead": 0
   },
   "小野真弓": {
@@ -3048,15 +3048,15 @@
   "小野花梨": {
     "rank": "star",
     "yomi": "おの かりん",
-    "_count": 11,
+    "_count": 12,
     "_avgPos": 4.4,
     "_lead": 3
   },
   "小関裕太": {
     "rank": "star",
     "yomi": "こせき ゆうた",
-    "_count": 18,
-    "_avgPos": 3.2,
+    "_count": 19,
+    "_avgPos": 3.7,
     "_lead": 0
   },
   "小雪": {
@@ -3088,8 +3088,8 @@
   "尾美としのり": {
     "rank": "veteran",
     "yomi": "おみ としのり",
-    "_count": 6,
-    "_avgPos": 7.3,
+    "_count": 7,
+    "_avgPos": 7,
     "_lead": 0
   },
   "尾野真千子": {
@@ -3137,8 +3137,8 @@
   "山中崇": {
     "rank": "veteran",
     "yomi": "やまなか たかし",
-    "_count": 9,
-    "_avgPos": 3,
+    "_count": 10,
+    "_avgPos": 3.3,
     "_lead": 0
   },
   "山中柔太朗(M!LK)": {
@@ -3202,14 +3202,14 @@
   "山城新伍": {
     "rank": "veteran",
     "yomi": "やましろ しんご",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 4,
     "_lead": 0
   },
   "山寺宏一": {
     "yomi": "やまでら こういち",
-    "_count": 21,
-    "_avgPos": 14.1,
+    "_count": 22,
+    "_avgPos": 14.3,
     "_lead": 0
   },
   "山崎樹範": {
@@ -3262,7 +3262,7 @@
   "山本未來": {
     "rank": "veteran",
     "yomi": "やまもと みらい",
-    "_count": 11,
+    "_count": 12,
     "_avgPos": 7.7,
     "_lead": 0
   },
@@ -3316,22 +3316,22 @@
   "山田キヌヲ": {
     "rank": "veteran",
     "yomi": "やまだ きぬを",
-    "_count": 12,
-    "_avgPos": 2.6,
+    "_count": 15,
+    "_avgPos": 2.5,
     "_lead": 0
   },
   "山田五十鈴": {
     "rank": "veteran",
     "yomi": "やまだ いすず",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 3,
     "_lead": 0
   },
   "山田優": {
     "rank": "star",
     "yomi": "やまだ ゆう",
-    "_count": 7,
-    "_avgPos": 3.9,
+    "_count": 8,
+    "_avgPos": 3.6,
     "_lead": 0
   },
   "山田孝之": {
@@ -3344,8 +3344,8 @@
   "山田杏奈": {
     "rank": "star",
     "yomi": "やまだ あんな",
-    "_count": 6,
-    "_avgPos": 1.5,
+    "_count": 7,
+    "_avgPos": 1.4,
     "_lead": 0
   },
   "山田杏華": {
@@ -3365,7 +3365,7 @@
   "山田真歩": {
     "rank": "veteran",
     "yomi": "やまだ まほ",
-    "_count": 10,
+    "_count": 11,
     "_avgPos": 3.8,
     "_lead": 0
   },
@@ -3438,7 +3438,7 @@
   "岡本信人": {
     "rank": "veteran",
     "yomi": "おかもと のぶと",
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 2
   },
@@ -3452,15 +3452,15 @@
   "岡江久美子": {
     "rank": "veteran",
     "yomi": "おかえ くみこ",
-    "_count": 5,
-    "_avgPos": 7.4,
+    "_count": 6,
+    "_avgPos": 7.7,
     "_lead": 0
   },
   "岡田准一": {
     "rank": "star",
     "yomi": "おかだ じゅんいち",
-    "_count": 11,
-    "_avgPos": 2.3,
+    "_count": 12,
+    "_avgPos": 2.2,
     "_lead": 5
   },
   "岡田将生": {
@@ -3506,8 +3506,8 @@
   "岡部たかし": {
     "rank": "veteran",
     "yomi": "おかべ たかし",
-    "_count": 10,
-    "_avgPos": 7.2,
+    "_count": 11,
+    "_avgPos": 7.3,
     "_lead": 0
   },
   "岡部麟": {
@@ -3526,8 +3526,8 @@
   "岩本照(Snow Man)": {
     "rank": "star",
     "yomi": "いわもと てる",
-    "_count": 9,
-    "_avgPos": 3.6,
+    "_count": 10,
+    "_avgPos": 3.8,
     "_lead": 3
   },
   "岩松了": {
@@ -3561,7 +3561,7 @@
   "岸谷五朗": {
     "rank": "veteran",
     "yomi": "きしたに ごろう",
-    "_count": 5,
+    "_count": 6,
     "_avgPos": 12,
     "_lead": 0
   },
@@ -3631,7 +3631,7 @@
   "川口春奈": {
     "rank": "star",
     "yomi": "かわぐち はるな",
-    "_count": 15,
+    "_count": 16,
     "_avgPos": 1,
     "_lead": 0
   },
@@ -3645,8 +3645,8 @@
   "川平慈英": {
     "rank": "veteran",
     "yomi": "かびら じえい",
-    "_count": 5,
-    "_avgPos": 12.6,
+    "_count": 6,
+    "_avgPos": 11.5,
     "_lead": 0
   },
   "川栄李奈": {
@@ -3712,8 +3712,8 @@
   "市川実和子": {
     "rank": "veteran",
     "yomi": "いちかわ みわこ",
-    "_count": 9,
-    "_avgPos": 8.7,
+    "_count": 10,
+    "_avgPos": 8.6,
     "_lead": 0
   },
   "市川実日子": {
@@ -3773,8 +3773,8 @@
   "平山浩行": {
     "rank": "veteran",
     "yomi": "ひらやま ひろゆき",
-    "_count": 15,
-    "_avgPos": 4.2,
+    "_count": 16,
+    "_avgPos": 4.1,
     "_lead": 0
   },
   "平山祐介": {
@@ -3840,8 +3840,8 @@
   "平田満": {
     "rank": "veteran",
     "yomi": "ひらた みつる",
-    "_count": 7,
-    "_avgPos": 12.6,
+    "_count": 8,
+    "_avgPos": 12.4,
     "_lead": 0
   },
   "平祐奈": {
@@ -3892,8 +3892,8 @@
   "影山優佳": {
     "rank": "star",
     "yomi": "かげやま ゆうか",
-    "_count": 17,
-    "_avgPos": 4.4,
+    "_count": 19,
+    "_avgPos": 4.1,
     "_lead": 0
   },
   "役所広司": {
@@ -3913,8 +3913,8 @@
   "徳井優": {
     "rank": "veteran",
     "yomi": "とくい ゆう",
-    "_count": 10,
-    "_avgPos": 5.9,
+    "_count": 11,
+    "_avgPos": 5.7,
     "_lead": 0
   },
   "徳井義実(チュートリアル)": {
@@ -3927,7 +3927,7 @@
   "徳永えり": {
     "rank": "veteran",
     "yomi": "とくなが えり",
-    "_count": 10,
+    "_count": 11,
     "_avgPos": 7.7,
     "_lead": 0
   },
@@ -3947,14 +3947,14 @@
   "忍成修吾": {
     "rank": "veteran",
     "yomi": "おしなり しゅうご",
-    "_count": 5,
-    "_avgPos": 6.6,
+    "_count": 6,
+    "_avgPos": 6.3,
     "_lead": 0
   },
   "志尊淳": {
     "rank": "star",
     "yomi": "しそん じゅん",
-    "_count": 25,
+    "_count": 26,
     "_avgPos": 2.7,
     "_lead": 5
   },
@@ -3968,9 +3968,9 @@
   "志田未来": {
     "rank": "star",
     "yomi": "しだ みらい",
-    "_count": 28,
-    "_avgPos": 3.4,
-    "_lead": 8
+    "_count": 30,
+    "_avgPos": 3.2,
+    "_lead": 9
   },
   "志賀廣太郎": {
     "rank": "veteran",
@@ -3982,7 +3982,7 @@
   "恒松祐里": {
     "rank": "star",
     "yomi": "つねまつ ゆり",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 4.6,
     "_lead": 1
   },
@@ -4028,16 +4028,16 @@
   },
   "戸塚純貴": {
     "yomi": "とづか じゅんき",
-    "_count": 22,
-    "_avgPos": 6.7,
+    "_count": 24,
+    "_avgPos": 6.8,
     "_lead": 0
   },
   "戸次重幸": {
     "rank": "veteran",
     "yomi": "とつぎ しげゆき",
-    "_count": 7,
-    "_avgPos": 14.3,
-    "_lead": 0
+    "_count": 8,
+    "_avgPos": 12.5,
+    "_lead": 1
   },
   "戸田恵子": {
     "rank": "veteran",
@@ -4084,8 +4084,8 @@
   "手越祐也": {
     "rank": "star",
     "yomi": "てごし ゆうや",
-    "_count": 6,
-    "_avgPos": 1.8,
+    "_count": 7,
+    "_avgPos": 1.9,
     "_lead": 1
   },
   "斉木しげる": {
@@ -4144,22 +4144,22 @@
   },
   "新井浩文": {
     "yomi": "あらい ひろふみ",
-    "_count": 5,
-    "_avgPos": 6.2,
+    "_count": 6,
+    "_avgPos": 6.3,
     "_lead": 0
   },
   "新垣結衣": {
     "rank": "star",
     "yomi": "あらがき ゆい",
-    "_count": 10,
-    "_avgPos": 3.9,
+    "_count": 11,
+    "_avgPos": 4.4,
     "_lead": 3
   },
   "新山千春": {
     "rank": "veteran",
     "yomi": "にいやま ちはる",
     "_count": 1,
-    "_avgPos": 12,
+    "_avgPos": 6,
     "_lead": 0
   },
   "新川優愛": {
@@ -4259,7 +4259,7 @@
   "有村架純": {
     "rank": "star",
     "yomi": "ありむら かすみ",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 0.6,
     "_lead": 3
   },
@@ -4273,8 +4273,8 @@
   "望月歩": {
     "rank": "veteran",
     "yomi": "もちづき あゆむ",
-    "_count": 17,
-    "_avgPos": 5.3,
+    "_count": 18,
+    "_avgPos": 5.2,
     "_lead": 0
   },
   "朝加真由美": {
@@ -4336,7 +4336,7 @@
   "木村文乃": {
     "rank": "star",
     "yomi": "きむら ふみの",
-    "_count": 15,
+    "_count": 16,
     "_avgPos": 2.4,
     "_lead": 1
   },
@@ -4396,9 +4396,9 @@
   "本田翼": {
     "rank": "star",
     "yomi": "ほんだ つばさ",
-    "_count": 11,
-    "_avgPos": 1.6,
-    "_lead": 9
+    "_count": 12,
+    "_avgPos": 1.5,
+    "_lead": 10
   },
   "本田響矢": {
     "rank": "star",
@@ -4417,15 +4417,15 @@
   "杉咲花": {
     "rank": "star",
     "yomi": "すぎさき はな",
-    "_count": 12,
-    "_avgPos": 3,
-    "_lead": 5
+    "_count": 13,
+    "_avgPos": 2.8,
+    "_lead": 6
   },
   "杉本哲太": {
     "rank": "veteran",
     "yomi": "すぎもと てった",
-    "_count": 26,
-    "_avgPos": 7.2,
+    "_count": 29,
+    "_avgPos": 7,
     "_lead": 0
   },
   "杉浦太陽": {
@@ -4444,14 +4444,14 @@
   "杉良太郎": {
     "rank": "veteran",
     "yomi": "すぎ りょうたろう",
-    "_count": 4,
-    "_lead": 4,
+    "_count": 5,
+    "_lead": 5,
     "_avgPos": 0
   },
   "杉野遥亮": {
     "rank": "star",
     "yomi": "すぎの ようすけ",
-    "_count": 25,
+    "_count": 26,
     "_avgPos": 2.2,
     "_lead": 5
   },
@@ -4478,8 +4478,8 @@
   "村上弘明": {
     "rank": "veteran",
     "yomi": "むらかみ ひろあき",
-    "_count": 8,
-    "_avgPos": 2.3,
+    "_count": 9,
+    "_avgPos": 2.1,
     "_lead": 0
   },
   "村井国夫": {
@@ -4520,8 +4520,8 @@
   "東根作寿英": {
     "rank": "veteran",
     "yomi": "とねさく としひで",
-    "_count": 7,
-    "_avgPos": 3.4,
+    "_count": 8,
+    "_avgPos": 3.3,
     "_lead": 0
   },
   "東野英治郎": {
@@ -4548,8 +4548,8 @@
   "松下洸平": {
     "rank": "star",
     "yomi": "まつした こうへい",
-    "_count": 19,
-    "_avgPos": 11.9,
+    "_count": 20,
+    "_avgPos": 11.4,
     "_lead": 0
   },
   "松下由樹": {
@@ -4561,8 +4561,8 @@
   },
   "松井玲奈": {
     "yomi": "まつい れな",
-    "_count": 12,
-    "_avgPos": 4.8,
+    "_count": 13,
+    "_avgPos": 4.9,
     "_lead": 0
   },
   "松坂慶子": {
@@ -4575,9 +4575,9 @@
   "松坂桃李": {
     "rank": "star",
     "yomi": "まつざか とおり",
-    "_count": 28,
-    "_avgPos": 4,
-    "_lead": 7
+    "_count": 30,
+    "_avgPos": 3.8,
+    "_lead": 8
   },
   "松尾諭": {
     "rank": "veteran",
@@ -4596,9 +4596,9 @@
   "松山ケンイチ": {
     "rank": "star",
     "yomi": "まつやま けんいち",
-    "_count": 9,
-    "_avgPos": 0.6,
-    "_lead": 4
+    "_count": 10,
+    "_avgPos": 0.5,
+    "_lead": 5
   },
   "松岡昌宏": {
     "rank": "star",
@@ -4610,8 +4610,8 @@
   "松岡茉優": {
     "rank": "star",
     "yomi": "まつおか まゆ",
-    "_count": 23,
-    "_avgPos": 1.7,
+    "_count": 24,
+    "_avgPos": 1.8,
     "_lead": 9
   },
   "松嶋菜々子": {
@@ -4720,8 +4720,8 @@
   "松田翔太": {
     "rank": "star",
     "yomi": "まつだ しょうた",
-    "_count": 8,
-    "_avgPos": 6,
+    "_count": 9,
+    "_avgPos": 6.6,
     "_lead": 0
   },
   "松田龍平": {
@@ -4734,8 +4734,8 @@
   "松重豊": {
     "rank": "veteran",
     "yomi": "まつしげ ゆたか",
-    "_count": 13,
-    "_avgPos": 11.2,
+    "_count": 14,
+    "_avgPos": 10.6,
     "_lead": 0
   },
   "松金よね子": {
@@ -4769,8 +4769,8 @@
   "板谷由夏": {
     "rank": "veteran",
     "yomi": "いたや ゆか",
-    "_count": 11,
-    "_avgPos": 8.6,
+    "_count": 12,
+    "_avgPos": 8.7,
     "_lead": 0
   },
   "林家木久扇": {
@@ -4789,15 +4789,15 @@
   "林遣都": {
     "rank": "star",
     "yomi": "はやし けんと",
-    "_count": 12,
-    "_avgPos": 3.9,
-    "_lead": 4
+    "_count": 13,
+    "_avgPos": 3.6,
+    "_lead": 5
   },
   "柄本佑": {
     "rank": "veteran",
     "yomi": "えもと たすく",
-    "_count": 5,
-    "_avgPos": 2.6,
+    "_count": 6,
+    "_avgPos": 2.7,
     "_lead": 0
   },
   "柄本明": {
@@ -4810,8 +4810,8 @@
   "柄本時生": {
     "rank": "veteran",
     "yomi": "えもと ときお",
-    "_count": 16,
-    "_avgPos": 5,
+    "_count": 19,
+    "_avgPos": 4.8,
     "_lead": 0
   },
   "柏原収史": {
@@ -4824,8 +4824,8 @@
   "染谷将太": {
     "rank": "star",
     "yomi": "そめや しょうた",
-    "_count": 9,
-    "_avgPos": 6,
+    "_count": 10,
+    "_avgPos": 6.5,
     "_lead": 0
   },
   "柳楽優弥": {
@@ -4852,9 +4852,9 @@
   "柴咲コウ": {
     "rank": "star",
     "yomi": "しばさき こう",
-    "_count": 5,
-    "_avgPos": 2.4,
-    "_lead": 4
+    "_count": 6,
+    "_avgPos": 2,
+    "_lead": 5
   },
   "柴本幸": {
     "rank": "veteran",
@@ -4894,9 +4894,9 @@
   "栗山千明": {
     "rank": "star",
     "yomi": "くりやま ちあき",
-    "_count": 23,
-    "_avgPos": 1.6,
-    "_lead": 18
+    "_count": 25,
+    "_avgPos": 1.5,
+    "_lead": 20
   },
   "桃月なしこ": {
     "yomi": "ももつき なしこ",
@@ -4907,8 +4907,8 @@
   "桐山漣": {
     "rank": "veteran",
     "yomi": "きりやま れん",
-    "_count": 18,
-    "_avgPos": 4.7,
+    "_count": 20,
+    "_avgPos": 4.5,
     "_lead": 0
   },
   "桐谷健太": {
@@ -4955,7 +4955,7 @@
   "梅宮万紗子": {
     "rank": "veteran",
     "yomi": "うめみや まさこ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 6,
     "_lead": 0
   },
@@ -4969,7 +4969,7 @@
   "梅津栄": {
     "rank": "veteran",
     "yomi": "うめづ さかえ",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 6,
     "_lead": 0
   },
@@ -5051,8 +5051,8 @@
   },
   "森田想": {
     "yomi": "もりた こころ",
-    "_count": 17,
-    "_avgPos": 6.5,
+    "_count": 18,
+    "_avgPos": 6.7,
     "_lead": 0
   },
   "森田望智": {
@@ -5191,9 +5191,9 @@
   "橋本愛": {
     "rank": "star",
     "yomi": "はしもと あい",
-    "_count": 8,
+    "_count": 10,
     "_avgPos": 2.5,
-    "_lead": 4
+    "_lead": 5
   },
   "橋本環奈": {
     "rank": "star",
@@ -5252,8 +5252,8 @@
   "正名僕蔵": {
     "rank": "veteran",
     "yomi": "まさな ぼくぞう",
-    "_count": 15,
-    "_avgPos": 15.7,
+    "_count": 16,
+    "_avgPos": 15.1,
     "_lead": 0
   },
   "正鋳真優(AKB48)": {
@@ -5278,9 +5278,9 @@
   "武田梨奈": {
     "rank": "star",
     "yomi": "たけだ りな",
-    "_count": 23,
-    "_avgPos": 0.9,
-    "_lead": 21
+    "_count": 26,
+    "_avgPos": 0.8,
+    "_lead": 24
   },
   "武田真治": {
     "rank": "veteran",
@@ -5330,9 +5330,9 @@
   },
   "水上恒司": {
     "yomi": "みずかみ こうし",
-    "_count": 2,
-    "_avgPos": 1,
-    "_lead": 0
+    "_count": 3,
+    "_avgPos": 0.7,
+    "_lead": 1
   },
   "水原希子": {
     "yomi": "みずはら きこ",
@@ -5416,8 +5416,8 @@
   "永山絢斗": {
     "rank": "veteran",
     "yomi": "ながやま けんと",
-    "_count": 7,
-    "_avgPos": 5.3,
+    "_count": 8,
+    "_avgPos": 4.9,
     "_lead": 0
   },
   "永瀬廉(King & Prince)": {
@@ -5430,7 +5430,7 @@
   "永野芽郁": {
     "rank": "star",
     "yomi": "ながの めい",
-    "_count": 6,
+    "_count": 7,
     "_avgPos": 0.7,
     "_lead": 2
   },
@@ -5472,8 +5472,8 @@
   "池内万作": {
     "rank": "veteran",
     "yomi": "いけだ まんさく",
-    "_count": 9,
-    "_avgPos": 9,
+    "_count": 10,
+    "_avgPos": 9.1,
     "_lead": 0
   },
   "池内博之": {
@@ -5486,8 +5486,8 @@
   "池松壮亮": {
     "rank": "star",
     "yomi": "いけまつ そうすけ",
-    "_count": 6,
-    "_avgPos": 8,
+    "_count": 7,
+    "_avgPos": 8.4,
     "_lead": 0
   },
   "池津祥子": {
@@ -5566,8 +5566,8 @@
   },
   "沢城みゆき": {
     "yomi": "さわしろ みゆき",
-    "_count": 28,
-    "_avgPos": 3.1,
+    "_count": 32,
+    "_avgPos": 3.4,
     "_lead": 1
   },
   "沢尻エリカ": {
@@ -5633,8 +5633,8 @@
   },
   "泉澤祐希": {
     "yomi": "いずみさわ ゆうき",
-    "_count": 8,
-    "_avgPos": 7.9,
+    "_count": 9,
+    "_avgPos": 7.4,
     "_lead": 0
   },
   "泉谷しげる": {
@@ -5647,16 +5647,16 @@
   "波岡一喜": {
     "rank": "veteran",
     "yomi": "なみおか かずき",
-    "_count": 14,
-    "_avgPos": 9.4,
+    "_count": 15,
+    "_avgPos": 10,
     "_lead": 0
   },
   "波瑠": {
     "rank": "star",
     "yomi": "はる",
-    "_count": 21,
+    "_count": 23,
     "_avgPos": 0.7,
-    "_lead": 15
+    "_lead": 16
   },
   "洞口依子": {
     "rank": "veteran",
@@ -5675,7 +5675,7 @@
   "津田健次郎": {
     "rank": "veteran",
     "yomi": "つだ けんじろう",
-    "_count": 15,
+    "_count": 16,
     "_avgPos": 8.9,
     "_lead": 0
   },
@@ -5703,7 +5703,7 @@
   "浅野ゆう子": {
     "rank": "veteran",
     "yomi": "あさの ゆうこ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 9,
     "_lead": 0
   },
@@ -5717,8 +5717,8 @@
   "浅香航大": {
     "rank": "veteran",
     "yomi": "あさか こうだい",
-    "_count": 21,
-    "_avgPos": 4.1,
+    "_count": 22,
+    "_avgPos": 4.4,
     "_lead": 1
   },
   "浜丘麻矢": {
@@ -5744,8 +5744,8 @@
   "浜野謙太": {
     "rank": "veteran",
     "yomi": "はまの けんた",
-    "_count": 26,
-    "_avgPos": 7.3,
+    "_count": 27,
+    "_avgPos": 7.4,
     "_lead": 0
   },
   "浮所飛貴(ACEes)": {
@@ -5776,9 +5776,9 @@
   "深田恭子": {
     "rank": "star",
     "yomi": "ふかだ きょうこ",
-    "_count": 12,
+    "_count": 13,
     "_avgPos": 0.4,
-    "_lead": 7
+    "_lead": 8
   },
   "淵上泰史": {
     "rank": "veteran",
@@ -5959,8 +5959,8 @@
   "温水洋一": {
     "rank": "veteran",
     "yomi": "ぬくみず よういち",
-    "_count": 1,
-    "_avgPos": 16,
+    "_count": 2,
+    "_avgPos": 11,
     "_lead": 0
   },
   "湯江タケユキ": {
@@ -5980,8 +5980,8 @@
   "満島ひかり": {
     "rank": "star",
     "yomi": "みつしま ひかり",
-    "_count": 5,
-    "_avgPos": 3,
+    "_count": 6,
+    "_avgPos": 2.7,
     "_lead": 0
   },
   "満島真之介": {
@@ -6014,8 +6014,8 @@
   },
   "濱尾ノリタカ": {
     "yomi": "はまお のりたか",
-    "_count": 1,
-    "_avgPos": 2,
+    "_count": 2,
+    "_avgPos": 6,
     "_lead": 0
   },
   "濱津隆之": {
@@ -6028,15 +6028,15 @@
   "濱田マリ": {
     "rank": "veteran",
     "yomi": "はまだ まり",
-    "_count": 10,
-    "_avgPos": 5.3,
+    "_count": 11,
+    "_avgPos": 5.5,
     "_lead": 0
   },
   "濱田岳": {
     "rank": "veteran",
     "yomi": "はまだ がく",
-    "_count": 10,
-    "_avgPos": 5.5,
+    "_count": 11,
+    "_avgPos": 5.2,
     "_lead": 0
   },
   "濱田龍臣": {
@@ -6049,8 +6049,8 @@
   "瀧内公美": {
     "rank": "veteran",
     "yomi": "たきうち くみ",
-    "_count": 17,
-    "_avgPos": 8.2,
+    "_count": 18,
+    "_avgPos": 7.9,
     "_lead": 0
   },
   "瀧本美織": {
@@ -6096,8 +6096,8 @@
   "片山友希": {
     "rank": "star",
     "yomi": "かたやま ゆき",
-    "_count": 9,
-    "_avgPos": 4.6,
+    "_count": 10,
+    "_avgPos": 4.7,
     "_lead": 0
   },
   "片岡凜": {
@@ -6229,8 +6229,8 @@
   "生瀬勝久": {
     "rank": "veteran",
     "yomi": "なませ かつひさ",
-    "_count": 30,
-    "_avgPos": 9.6,
+    "_count": 32,
+    "_avgPos": 9.8,
     "_lead": 1
   },
   "生田斗真": {
@@ -6250,8 +6250,8 @@
   "生見愛瑠": {
     "rank": "star",
     "yomi": "ぬくみ める",
-    "_count": 6,
-    "_avgPos": 6.8,
+    "_count": 7,
+    "_avgPos": 6.7,
     "_lead": 0
   },
   "生駒里奈": {
@@ -6277,16 +6277,16 @@
   "田中哲司": {
     "rank": "veteran",
     "yomi": "たなか てつし",
-    "_count": 30,
-    "_avgPos": 11.2,
+    "_count": 31,
+    "_avgPos": 10.9,
     "_lead": 0
   },
   "田中圭": {
     "rank": "star",
     "yomi": "たなか けい",
-    "_count": 26,
+    "_count": 28,
     "_avgPos": 1.8,
-    "_lead": 2
+    "_lead": 3
   },
   "田中好子": {
     "rank": "veteran",
@@ -6339,8 +6339,8 @@
   "田中裕子": {
     "rank": "veteran",
     "yomi": "たなか ゆうこ",
-    "_count": 4,
-    "_avgPos": 9.3,
+    "_count": 5,
+    "_avgPos": 9.4,
     "_lead": 0
   },
   "田中要次": {
@@ -6423,8 +6423,8 @@
   "田辺桃子": {
     "rank": "star",
     "yomi": "たなべ ももこ",
-    "_count": 9,
-    "_avgPos": 4.2,
+    "_count": 11,
+    "_avgPos": 4.8,
     "_lead": 3
   },
   "田辺誠一": {
@@ -6444,8 +6444,8 @@
   "甲本雅裕": {
     "rank": "veteran",
     "yomi": "こうもと まさひろ",
-    "_count": 7,
-    "_avgPos": 5.6,
+    "_count": 8,
+    "_avgPos": 5.8,
     "_lead": 0
   },
   "町田啓太": {
@@ -6485,7 +6485,7 @@
   "白洲迅": {
     "rank": "star",
     "yomi": "しらす じん",
-    "_count": 27,
+    "_count": 28,
     "_avgPos": 3.9,
     "_lead": 0
   },
@@ -6498,7 +6498,7 @@
   "白石加代子": {
     "rank": "veteran",
     "yomi": "しらいし かよこ",
-    "_count": 8,
+    "_count": 10,
     "_avgPos": 10,
     "_lead": 0
   },
@@ -6512,8 +6512,8 @@
   "白石聖": {
     "rank": "star",
     "yomi": "しらいし せい",
-    "_count": 11,
-    "_avgPos": 3.7,
+    "_count": 12,
+    "_avgPos": 3.6,
     "_lead": 0
   },
   "白石隼也": {
@@ -6533,15 +6533,15 @@
   "白竜": {
     "rank": "veteran",
     "yomi": "はくりゅう",
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 1
   },
   "白鳥玉季": {
     "rank": "star",
     "yomi": "しらとり たまき",
-    "_count": 12,
-    "_avgPos": 5.3,
+    "_count": 13,
+    "_avgPos": 5,
     "_lead": 0
   },
   "的場浩司": {
@@ -6589,8 +6589,8 @@
   "相武紗季": {
     "rank": "star",
     "yomi": "あいぶ さき",
-    "_count": 10,
-    "_avgPos": 8.1,
+    "_count": 11,
+    "_avgPos": 8.3,
     "_lead": 0
   },
   "相田翔子": {
@@ -6726,8 +6726,8 @@
   "石井正則": {
     "rank": "veteran",
     "yomi": "いしい まさのり",
-    "_count": 11,
-    "_avgPos": 3.8,
+    "_count": 13,
+    "_avgPos": 4.4,
     "_lead": 0
   },
   "石倉三郎": {
@@ -6746,9 +6746,9 @@
   },
   "石原良純": {
     "yomi": "いしはら よしずみ",
-    "_count": 1,
-    "_avgPos": 2,
-    "_lead": 0
+    "_count": 2,
+    "_avgPos": 1,
+    "_lead": 1
   },
   "石坂浩二": {
     "rank": "veteran",
@@ -6815,8 +6815,8 @@
   "石野真子": {
     "rank": "veteran",
     "yomi": "いしの まこ",
-    "_count": 25,
-    "_avgPos": 9.7,
+    "_count": 27,
+    "_avgPos": 9.5,
     "_lead": 0
   },
   "石黒賢": {
@@ -6836,15 +6836,15 @@
   "神保悟志": {
     "rank": "veteran",
     "yomi": "じんぼ さとし",
-    "_count": 7,
-    "_avgPos": 9.6,
+    "_count": 8,
+    "_avgPos": 9.5,
     "_lead": 0
   },
   "神尾佑": {
     "rank": "veteran",
     "yomi": "かみお ゆう",
-    "_count": 14,
-    "_avgPos": 9.4,
+    "_count": 15,
+    "_avgPos": 9.7,
     "_lead": 0
   },
   "神尾楓珠": {
@@ -6857,8 +6857,8 @@
   "神木隆之介": {
     "rank": "star",
     "yomi": "かみき りゅうのすけ",
-    "_count": 10,
-    "_avgPos": 5.3,
+    "_count": 11,
+    "_avgPos": 5.2,
     "_lead": 0
   },
   "神田正輝": {
@@ -6871,16 +6871,16 @@
   "福原遥": {
     "rank": "star",
     "yomi": "ふくはら はるか",
-    "_count": 10,
+    "_count": 11,
     "_avgPos": 2.8,
     "_lead": 0
   },
   "福士蒼汰": {
     "rank": "star",
     "yomi": "ふくし そうた",
-    "_count": 16,
-    "_avgPos": 1.1,
-    "_lead": 8
+    "_count": 18,
+    "_avgPos": 0.9,
+    "_lead": 10
   },
   "福士誠治": {
     "yomi": "ふくし せいじ",
@@ -6950,8 +6950,8 @@
   "稲森いずみ": {
     "rank": "star",
     "yomi": "いなもり いずみ",
-    "_count": 19,
-    "_avgPos": 7.6,
+    "_count": 20,
+    "_avgPos": 7.3,
     "_lead": 0
   },
   "稲葉友": {
@@ -6990,9 +6990,9 @@
   "竜星涼": {
     "rank": "star",
     "yomi": "りゅうせい りょう",
-    "_count": 18,
-    "_avgPos": 3.5,
-    "_lead": 4
+    "_count": 20,
+    "_avgPos": 3.3,
+    "_lead": 5
   },
   "竜雷太": {
     "rank": "veteran",
@@ -7025,9 +7025,9 @@
   "竹内結子": {
     "rank": "star",
     "yomi": "たけうち ゆうこ",
-    "_count": 5,
+    "_count": 6,
     "_avgPos": 0.2,
-    "_lead": 4
+    "_lead": 5
   },
   "竹財輝之助": {
     "rank": "veteran",
@@ -7058,8 +7058,8 @@
   },
   "笠松将": {
     "yomi": "かさまつ しょう",
-    "_count": 11,
-    "_avgPos": 5.5,
+    "_count": 12,
+    "_avgPos": 5.3,
     "_lead": 0
   },
   "笹野高史": {
@@ -7114,8 +7114,8 @@
   "篠井英介": {
     "rank": "veteran",
     "yomi": "ささい えいすけ",
-    "_count": 8,
-    "_avgPos": 10.5,
+    "_count": 9,
+    "_avgPos": 10.1,
     "_lead": 0
   },
   "篠原涼子": {
@@ -7160,15 +7160,15 @@
   "細田佳央太": {
     "rank": "star",
     "yomi": "ほそだ かなた",
-    "_count": 13,
-    "_avgPos": 8.5,
+    "_count": 15,
+    "_avgPos": 7.9,
     "_lead": 0
   },
   "細田善彦": {
     "rank": "veteran",
     "yomi": "ほそだ よしひこ",
-    "_count": 23,
-    "_avgPos": 11.6,
+    "_count": 25,
+    "_avgPos": 11.2,
     "_lead": 0
   },
   "結城萌": {
@@ -7254,16 +7254,16 @@
   "美村里江": {
     "rank": "veteran",
     "yomi": "みむら りえ",
-    "_count": 9,
-    "_avgPos": 3.4,
+    "_count": 10,
+    "_avgPos": 3.3,
     "_lead": 0
   },
   "羽場裕一": {
     "rank": "veteran",
     "yomi": "はば ゆういち",
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 18
+    "_avgPos": 17.2
   },
   "羽田美智子": {
     "rank": "veteran",
@@ -7441,8 +7441,8 @@
   "荒川良々": {
     "rank": "veteran",
     "yomi": "あらかわ よしよし",
-    "_count": 26,
-    "_avgPos": 13.6,
+    "_count": 28,
+    "_avgPos": 13.5,
     "_lead": 0
   },
   "菅井きん": {
@@ -7469,9 +7469,9 @@
   "菅田将暉": {
     "rank": "star",
     "yomi": "すだ まさき",
-    "_count": 12,
-    "_avgPos": 4.9,
-    "_lead": 4
+    "_count": 13,
+    "_avgPos": 4.5,
+    "_lead": 5
   },
   "菅野美穂": {
     "rank": "veteran",
@@ -7532,9 +7532,9 @@
   "萩原聖人": {
     "rank": "veteran",
     "yomi": "はぎわら まさと",
-    "_count": 26,
-    "_avgPos": 9,
-    "_lead": 4
+    "_count": 29,
+    "_avgPos": 8.2,
+    "_lead": 6
   },
   "萩野公介": {
     "_count": 2,
@@ -7593,22 +7593,22 @@
   "蓮佛美沙子": {
     "rank": "star",
     "yomi": "れんぶつ みさこ",
-    "_count": 6,
-    "_avgPos": 1.3,
+    "_count": 7,
+    "_avgPos": 1.4,
     "_lead": 2
   },
   "薬師丸ひろ子": {
     "rank": "star",
     "yomi": "やくしまる ひろこ",
-    "_count": 8,
+    "_count": 10,
     "_avgPos": 12,
     "_lead": 0
   },
   "藤ヶ谷太輔(Kis-My-Ft2)": {
     "rank": "star",
     "yomi": "ふじがや たいすけ",
-    "_count": 2,
-    "_avgPos": 6.5,
+    "_count": 3,
+    "_avgPos": 8.3,
     "_lead": 0
   },
   "藤原さくら": {
@@ -7661,9 +7661,9 @@
   "藤田まこと": {
     "rank": "veteran",
     "yomi": "ふじだ まこと",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 0,
-    "_lead": 7
+    "_lead": 8
   },
   "藤田咲": {
     "yomi": "ふじた さき",
@@ -7779,8 +7779,8 @@
   "西田尚美": {
     "rank": "veteran",
     "yomi": "にしだ なおみ",
-    "_count": 30,
-    "_avgPos": 8.7,
+    "_count": 32,
+    "_avgPos": 8.6,
     "_lead": 0
   },
   "西田敏行": {
@@ -7840,15 +7840,15 @@
   },
   "諸星すみれ": {
     "yomi": "もろぼし すみれ",
-    "_count": 4,
-    "_avgPos": 5.3,
+    "_count": 5,
+    "_avgPos": 5.6,
     "_lead": 2
   },
   "谷原章介": {
     "rank": "veteran",
     "yomi": "たにはら しょうすけ",
-    "_count": 9,
-    "_avgPos": 3.1,
+    "_count": 10,
+    "_avgPos": 2.9,
     "_lead": 0
   },
   "谷村美月": {
@@ -7893,7 +7893,7 @@
   "財前直見": {
     "rank": "veteran",
     "yomi": "ざいぜん なおみ",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 14,
     "_lead": 0
   },
@@ -7907,15 +7907,15 @@
   "賀来千香子": {
     "rank": "veteran",
     "yomi": "かく ちかこ",
-    "_count": 13,
-    "_avgPos": 8.4,
+    "_count": 14,
+    "_avgPos": 8.2,
     "_lead": 0
   },
   "賀来賢人": {
     "rank": "star",
     "yomi": "かく けんと",
-    "_count": 15,
-    "_avgPos": 1.7,
+    "_count": 17,
+    "_avgPos": 1.9,
     "_lead": 6
   },
   "赤楚衛二": {
@@ -7982,8 +7982,8 @@
   "遊井亮子": {
     "rank": "veteran",
     "yomi": "ゆうい りょうこ",
-    "_count": 11,
-    "_avgPos": 6,
+    "_count": 12,
+    "_avgPos": 5.8,
     "_lead": 0
   },
   "遠山俊也": {
@@ -8009,8 +8009,8 @@
   "遠藤憲一": {
     "rank": "veteran",
     "yomi": "えんどう けんいち",
-    "_count": 27,
-    "_avgPos": 7.7,
+    "_count": 28,
+    "_avgPos": 7.8,
     "_lead": 1
   },
   "遼河はるひ": {
@@ -8132,8 +8132,8 @@
   "野間口徹": {
     "rank": "veteran",
     "yomi": "のまぐち とおる",
-    "_count": 20,
-    "_avgPos": 7.5,
+    "_count": 23,
+    "_avgPos": 7.6,
     "_lead": 0
   },
   "野際陽子": {
@@ -8173,8 +8173,8 @@
   "金田明夫": {
     "rank": "veteran",
     "yomi": "かねだ あきお",
-    "_count": 11,
-    "_avgPos": 11.4,
+    "_count": 13,
+    "_avgPos": 10.8,
     "_lead": 0
   },
   "金田朋子": {
@@ -8206,22 +8206,22 @@
   "鈴木亮平": {
     "rank": "star",
     "yomi": "すずき りょうへい",
-    "_count": 5,
-    "_avgPos": 1.6,
+    "_count": 6,
+    "_avgPos": 1.7,
     "_lead": 1
   },
   "鈴木伸之": {
     "rank": "star",
     "yomi": "すずき のぶゆき",
-    "_count": 27,
+    "_count": 28,
     "_avgPos": 5,
     "_lead": 0
   },
   "鈴木保奈美": {
     "rank": "veteran",
     "yomi": "すずき ほなみ",
-    "_count": 17,
-    "_avgPos": 6.5,
+    "_count": 20,
+    "_avgPos": 6.8,
     "_lead": 3
   },
   "鈴木康介": {
@@ -8248,8 +8248,8 @@
   "鈴木浩介": {
     "rank": "veteran",
     "yomi": "すずき こうすけ",
-    "_count": 27,
-    "_avgPos": 5.4,
+    "_count": 28,
+    "_avgPos": 5.3,
     "_lead": 0
   },
   "鈴木真仁": {
@@ -8261,8 +8261,8 @@
   "鈴木砂羽": {
     "rank": "veteran",
     "yomi": "すずき さわ",
-    "_count": 5,
-    "_avgPos": 2.8,
+    "_count": 6,
+    "_avgPos": 2.7,
     "_lead": 0
   },
   "鈴木福": {
@@ -8347,9 +8347,9 @@
   "長瀬智也": {
     "rank": "star",
     "yomi": "ながせ ともや",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 0,
-    "_lead": 4
+    "_lead": 5
   },
   "長田成哉": {
     "rank": "veteran",
@@ -8381,9 +8381,9 @@
   "長谷川博己": {
     "rank": "star",
     "yomi": "はせがわ ひろき",
-    "_count": 4,
+    "_count": 5,
     "_avgPos": 0,
-    "_lead": 4
+    "_lead": 5
   },
   "長谷川朝晴": {
     "rank": "veteran",
@@ -8408,9 +8408,9 @@
   "門脇麦": {
     "rank": "star",
     "yomi": "かどわき むぎ",
-    "_count": 17,
-    "_avgPos": 2.8,
-    "_lead": 4
+    "_count": 18,
+    "_avgPos": 2.6,
+    "_lead": 5
   },
   "間宮祥太朗": {
     "rank": "star",
@@ -8468,16 +8468,16 @@
   "阿部サダヲ": {
     "rank": "star",
     "yomi": "あべ さだを",
-    "_count": 22,
+    "_count": 23,
     "_avgPos": 3,
     "_lead": 11
   },
   "阿部寛": {
     "rank": "star",
     "yomi": "あべ ひろし",
-    "_count": 12,
-    "_avgPos": 1.1,
-    "_lead": 4
+    "_count": 13,
+    "_avgPos": 1,
+    "_lead": 5
   },
   "陣内孝則": {
     "yomi": "じんない たかのり",
@@ -8516,7 +8516,7 @@
   "音尾琢真": {
     "rank": "veteran",
     "yomi": "おとお たくま",
-    "_count": 10,
+    "_count": 11,
     "_avgPos": 5.4,
     "_lead": 0
   },
@@ -8530,8 +8530,8 @@
   "須藤理彩": {
     "rank": "veteran",
     "yomi": "すどう りさ",
-    "_count": 18,
-    "_avgPos": 6.8,
+    "_count": 20,
+    "_avgPos": 6.7,
     "_lead": 0
   },
   "風間トオル": {
@@ -8544,15 +8544,15 @@
   "風間俊介": {
     "rank": "veteran",
     "yomi": "かざま しゅんすけ",
-    "_count": 38,
+    "_count": 42,
     "_avgPos": 4.4,
     "_lead": 2
   },
   "風間杜夫": {
     "rank": "veteran",
     "yomi": "かざま もりお",
-    "_count": 7,
-    "_avgPos": 11,
+    "_count": 8,
+    "_avgPos": 10.4,
     "_lead": 0
   },
   "飛田展男": {
@@ -8585,16 +8585,16 @@
   "飯田基祐": {
     "rank": "veteran",
     "yomi": "いいだ きすけ",
-    "_count": 17,
-    "_avgPos": 8.5,
+    "_count": 18,
+    "_avgPos": 8.8,
     "_lead": 0
   },
   "飯豊まりえ": {
     "rank": "star",
     "yomi": "いいとよ まりえ",
-    "_count": 9,
+    "_count": 10,
     "_avgPos": 0,
-    "_lead": 9
+    "_lead": 10
   },
   "香取慎吾": {
     "rank": "veteran",
@@ -8715,7 +8715,7 @@
   "高橋メアリージュン": {
     "rank": "veteran",
     "yomi": "たかはし めありーじゅん",
-    "_count": 11,
+    "_count": 13,
     "_avgPos": 2.5,
     "_lead": 0
   },
@@ -8818,15 +8818,15 @@
   "高畑充希": {
     "rank": "star",
     "yomi": "たかはた みつき",
-    "_count": 10,
-    "_avgPos": 7.2,
-    "_lead": 5
+    "_count": 12,
+    "_avgPos": 6.4,
+    "_lead": 6
   },
   "高畑淳子": {
     "rank": "veteran",
     "yomi": "たかはた あつこ",
-    "_count": 12,
-    "_avgPos": 7.9,
+    "_count": 13,
+    "_avgPos": 8.1,
     "_lead": 0
   },
   "高良健吾": {
@@ -8880,7 +8880,7 @@
   "鮎川いずみ": {
     "rank": "veteran",
     "yomi": "あゆかわ いずみ",
-    "_count": 7,
+    "_count": 8,
     "_avgPos": 4,
     "_lead": 0
   },
@@ -8978,8 +8978,8 @@
   "黒沢あすか": {
     "rank": "veteran",
     "yomi": "くろさわ あすか",
-    "_count": 8,
-    "_avgPos": 9.8,
+    "_count": 9,
+    "_avgPos": 9,
     "_lead": 0
   },
   "黒沢年雄": {
@@ -8998,7 +8998,7 @@
   "黒谷友香": {
     "rank": "veteran",
     "yomi": "くろたに ともか",
-    "_count": 1,
+    "_count": 2,
     "_avgPos": 14,
     "_lead": 0
   },
@@ -9157,9 +9157,9 @@
     "_avgPos": 8.3
   },
   "宅間孝行": {
-    "_count": 9,
+    "_count": 10,
     "_lead": 0,
-    "_avgPos": 2.9
+    "_avgPos": 2.8
   },
   "大河内浩": {
     "_count": 2,
@@ -9212,7 +9212,7 @@
     "_avgPos": 6.8
   },
   "日比美思": {
-    "_count": 8,
+    "_count": 9,
     "_lead": 0,
     "_avgPos": 4.8
   },
@@ -9262,9 +9262,9 @@
     "_avgPos": 6
   },
   "柳生みゆ": {
-    "_count": 10,
+    "_count": 11,
     "_lead": 0,
-    "_avgPos": 8.4
+    "_avgPos": 8.6
   },
   "片岡信和": {
     "_count": 1,
@@ -9304,9 +9304,9 @@
     "_avgPos": 2
   },
   "安井順平": {
-    "_count": 11,
+    "_count": 12,
     "_lead": 0,
-    "_avgPos": 7.8
+    "_avgPos": 7.9
   },
   "佐藤大樹": {
     "_count": 2,
@@ -9466,9 +9466,9 @@
   "横田真悠": {
     "rank": "star",
     "yomi": "よこた まゆう",
-    "_count": 13,
+    "_count": 14,
     "_lead": 0,
-    "_avgPos": 7.3
+    "_avgPos": 7.4
   },
   "チャンカワイ(Wエンジン)": {
     "_count": 1,
@@ -9621,9 +9621,9 @@
     "_avgPos": 3.2
   },
   "内山昂輝": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 1,
-    "_avgPos": 5.4
+    "_avgPos": 5
   },
   "伊東健人": {
     "_count": 3,
@@ -9721,14 +9721,14 @@
     "_avgPos": 18.7
   },
   "平子祐希(アルコ&ピース)": {
-    "_count": 15,
-    "_lead": 0,
-    "_avgPos": 9.7
+    "_count": 16,
+    "_lead": 1,
+    "_avgPos": 9.1
   },
   "酒井健太(アルコ&ピース)": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 12.7
+    "_avgPos": 9.8
   },
   "柴田英嗣(アンタッチャブル)": {
     "_count": 9,
@@ -9846,9 +9846,9 @@
     "_avgPos": 12.6
   },
   "近藤春菜(ハリセンボン)": {
-    "_count": 10,
+    "_count": 11,
     "_lead": 0,
-    "_avgPos": 12.4
+    "_avgPos": 11.7
   },
   "アタック西本(ジェラードン)": {
     "_count": 2,
@@ -10056,9 +10056,9 @@
     "_avgPos": 6.7
   },
   "和田明日香": {
-    "_count": 4,
-    "_lead": 2,
-    "_avgPos": 4
+    "_count": 6,
+    "_lead": 4,
+    "_avgPos": 2.7
   },
   "菊田大輔": {
     "_count": 7,
@@ -10643,7 +10643,7 @@
     "_avgPos": 0
   },
   "井上麻里奈": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 0,
     "_avgPos": 1.9
   },
@@ -10758,9 +10758,9 @@
     "_avgPos": 4
   },
   "デビット伊東": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 9.5
+    "_avgPos": 9.6
   },
   "大西利空": {
     "_count": 8,
@@ -11128,9 +11128,9 @@
     "_avgPos": 15
   },
   "中村悠一": {
-    "_count": 5,
+    "_count": 7,
     "_lead": 1,
-    "_avgPos": 5.2
+    "_avgPos": 5
   },
   "諏訪部順一": {
     "_count": 8,
@@ -11208,9 +11208,9 @@
     "_avgPos": 1.5
   },
   "岡本玲": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 6.2
+    "_avgPos": 5.9
   },
   "けえ【島育ち】": {
     "_count": 1,
@@ -11283,7 +11283,7 @@
     "_avgPos": 12.6
   },
   "鎌苅健太": {
-    "_count": 13,
+    "_count": 14,
     "_lead": 0,
     "_avgPos": 1.5
   },
@@ -11295,29 +11295,29 @@
   "野添義弘": {
     "rank": "veteran",
     "yomi": "のぞえ よしひろ",
-    "_count": 15,
+    "_count": 16,
     "_lead": 0,
-    "_avgPos": 2.3
+    "_avgPos": 2.4
   },
   "渡部瑞貴": {
-    "_count": 11,
+    "_count": 14,
     "_lead": 0,
-    "_avgPos": 3.7
+    "_avgPos": 3.6
   },
   "佐古井隆之": {
-    "_count": 10,
+    "_count": 12,
     "_lead": 0,
-    "_avgPos": 5.1
+    "_avgPos": 5
   },
   "長谷川慎也": {
-    "_count": 7,
+    "_count": 9,
     "_lead": 0,
     "_avgPos": 5.6
   },
   "しおつかこうへい": {
-    "_count": 10,
+    "_count": 12,
     "_lead": 0,
-    "_avgPos": 7.2
+    "_avgPos": 7.1
   },
   "田実陽子": {
     "_count": 2,
@@ -11345,9 +11345,9 @@
     "_avgPos": 7.7
   },
   "金子大地": {
-    "_count": 11,
+    "_count": 13,
     "_lead": 0,
-    "_avgPos": 3.6
+    "_avgPos": 3.7
   },
   "飯島寛騎": {
     "_count": 5,
@@ -11375,9 +11375,9 @@
     "_avgPos": 8
   },
   "大高洋夫": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 10.5
+    "_avgPos": 11
   },
   "田中洸希(SUPER★DRAGON)": {
     "_count": 8,
@@ -11820,92 +11820,92 @@
     "_avgPos": 8
   },
   "興津和幸": {
-    "_count": 18,
-    "_lead": 15,
-    "_avgPos": 1.8
+    "_count": 19,
+    "_lead": 16,
+    "_avgPos": 1.7
   },
   "花澤香菜": {
-    "_count": 23,
+    "_count": 24,
     "_lead": 0,
     "_avgPos": 2.8
   },
   "大塚明夫": {
-    "_count": 38,
+    "_count": 39,
     "_lead": 0,
-    "_avgPos": 5.6
+    "_avgPos": 5.5
   },
   "小村哲生": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 4
   },
   "福島潤": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 5
   },
   "石井康嗣": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 6
   },
   "岩崎諒太": {
-    "_count": 15,
+    "_count": 16,
     "_lead": 1,
-    "_avgPos": 6.5
+    "_avgPos": 6.6
   },
   "三野雄大": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 8
   },
   "高橋耕次郎": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 9
   },
   "三上哲": {
-    "_count": 15,
+    "_count": 16,
     "_lead": 0,
     "_avgPos": 9.9
   },
   "水内清光": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 11
   },
   "大西健晴": {
-    "_count": 21,
+    "_count": 23,
     "_lead": 0,
-    "_avgPos": 9
+    "_avgPos": 8.9
   },
   "一条和矢": {
-    "_count": 17,
+    "_count": 18,
     "_lead": 0,
     "_avgPos": 12.8
   },
   "梶裕貴": {
-    "_count": 38,
-    "_lead": 6,
-    "_avgPos": 8.1
+    "_count": 40,
+    "_lead": 7,
+    "_avgPos": 8
   },
   "星野貴紀": {
-    "_count": 16,
+    "_count": 17,
     "_lead": 0,
     "_avgPos": 15.1
   },
   "吉野裕行": {
-    "_count": 21,
-    "_lead": 6,
-    "_avgPos": 10.9
+    "_count": 23,
+    "_lead": 7,
+    "_avgPos": 10.6
   },
   "楠大典": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 17
   },
   "藤原聖侑": {
-    "_count": 14,
+    "_count": 15,
     "_lead": 0,
     "_avgPos": 18
   },
@@ -12217,9 +12217,9 @@
     "_avgPos": 6.9
   },
   "八木亜希子": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 6.8
+    "_avgPos": 5.8
   },
   "伊藤俊人": {
     "_count": 1,
@@ -12402,9 +12402,9 @@
     "_avgPos": 7.5
   },
   "フェルナンデス直行": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 0,
-    "_avgPos": 8.7
+    "_avgPos": 9
   },
   "井頭愛海": {
     "_count": 5,
@@ -12567,9 +12567,9 @@
     "_avgPos": 5
   },
   "遠藤雄弥": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 6.6
+    "_avgPos": 6.8
   },
   "瑛太": {
     "_count": 2,
@@ -12637,9 +12637,9 @@
     "_avgPos": 10.4
   },
   "矢島健一": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 4.2
+    "_avgPos": 4.1
   },
   "ガッツ石松": {
     "_count": 4,
@@ -12703,9 +12703,9 @@
     "_avgPos": 6
   },
   "永田崇人": {
-    "_count": 9,
+    "_count": 10,
     "_lead": 0,
-    "_avgPos": 5.2
+    "_avgPos": 5.9
   },
   "小宮健五": {
     "_count": 1,
@@ -12738,9 +12738,9 @@
     "_avgPos": 16
   },
   "下野紘": {
-    "_count": 15,
+    "_count": 16,
     "_lead": 0,
-    "_avgPos": 6.1
+    "_avgPos": 5.9
   },
   "櫻井海音": {
     "_count": 5,
@@ -12973,9 +12973,9 @@
     "_avgPos": 12
   },
   "萩原護": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 11.5
+    "_avgPos": 10.7
   },
   "浅野竣哉": {
     "_count": 8,
@@ -13008,9 +13008,9 @@
     "_avgPos": 21.8
   },
   "岩瀬洋志": {
-    "_count": 10,
+    "_count": 11,
     "_lead": 0,
-    "_avgPos": 13.5
+    "_avgPos": 12.5
   },
   "阪本颯希": {
     "_count": 5,
@@ -13018,9 +13018,9 @@
     "_avgPos": 25
   },
   "岡井みおん": {
-    "_count": 9,
+    "_count": 10,
     "_lead": 0,
-    "_avgPos": 17.9
+    "_avgPos": 17
   },
   "藤崎ゆみあ": {
     "_count": 5,
@@ -13118,9 +13118,9 @@
     "_avgPos": 4.5
   },
   "優希美青": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 0,
-    "_avgPos": 8
+    "_avgPos": 7.6
   },
   "南沙良": {
     "_count": 2,
@@ -13213,24 +13213,24 @@
     "_avgPos": 8.4
   },
   "潘めぐみ": {
-    "_count": 10,
-    "_lead": 7,
-    "_avgPos": 2.7
+    "_count": 12,
+    "_lead": 8,
+    "_avgPos": 3.3
   },
   "伊瀬茉莉也": {
-    "_count": 12,
+    "_count": 13,
     "_lead": 0,
-    "_avgPos": 6.6
+    "_avgPos": 6.2
   },
   "藤原啓治": {
-    "_count": 8,
+    "_count": 9,
     "_lead": 0,
-    "_avgPos": 4
+    "_avgPos": 3.8
   },
   "浪川大輔": {
-    "_count": 17,
+    "_count": 18,
     "_lead": 0,
-    "_avgPos": 8.3
+    "_avgPos": 8.1
   },
   "鈴木瑠梨": {
     "_count": 1,
@@ -13358,9 +13358,9 @@
     "_avgPos": 30
   },
   "東風万智子": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
-    "_avgPos": 33
+    "_avgPos": 24
   },
   "内田朝陽": {
     "_count": 1,
@@ -13988,24 +13988,24 @@
     "_avgPos": 5
   },
   "清原翔": {
-    "_count": 12,
+    "_count": 13,
     "_lead": 0,
-    "_avgPos": 6.5
+    "_avgPos": 6.7
   },
   "小宮山莉渚": {
-    "_count": 10,
+    "_count": 11,
     "_lead": 0,
     "_avgPos": 2.4
   },
   "竹野世梛(ICEx)": {
-    "_count": 8,
+    "_count": 9,
     "_lead": 0,
     "_avgPos": 5.1
   },
   "並木彩華": {
-    "_count": 8,
+    "_count": 9,
     "_lead": 0,
-    "_avgPos": 6.4
+    "_avgPos": 6.3
   },
   "中村里帆": {
     "_count": 6,
@@ -14013,9 +14013,9 @@
     "_avgPos": 7.8
   },
   "千賀健永(Kis-My-Ft2)": {
-    "_count": 10,
+    "_count": 11,
     "_lead": 0,
-    "_avgPos": 7.7
+    "_avgPos": 7.6
   },
   "ベンガル": {
     "_count": 4,
@@ -14338,9 +14338,9 @@
     "_avgPos": 3.6
   },
   "毎熊克哉": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 7.4
+    "_avgPos": 7.2
   },
   "篠原悠伸": {
     "_count": 1,
@@ -14403,9 +14403,9 @@
     "_avgPos": 9
   },
   "堀丞": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 9.5
+    "_avgPos": 10
   },
   "吉柳咲良": {
     "_count": 1,
@@ -14580,9 +14580,9 @@
     "_avgPos": 3.3
   },
   "八代拓": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 3.3
+    "_avgPos": 3.6
   },
   "日笠陽子": {
     "_count": 7,
@@ -14710,9 +14710,9 @@
     "_avgPos": 21
   },
   "立木文彦": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 16.6
+    "_avgPos": 15
   },
   "杉田智和": {
     "_count": 9,
@@ -14825,9 +14825,9 @@
     "_avgPos": 5
   },
   "片山萌美": {
-    "_count": 2,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 25.5
+    "_avgPos": 18
   },
   "松倉海斗(Travis Japan)": {
     "_count": 4,
@@ -14940,9 +14940,9 @@
     "_avgPos": 2
   },
   "細谷佳正": {
-    "_count": 10,
+    "_count": 11,
     "_lead": 0,
-    "_avgPos": 5.7
+    "_avgPos": 5.8
   },
   "永塚拓馬": {
     "_count": 3,
@@ -14995,9 +14995,9 @@
     "_avgPos": 4.7
   },
   "松本保典": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 7
+    "_avgPos": 6.4
   },
   "西村知道": {
     "_count": 3,
@@ -15105,9 +15105,9 @@
     "_avgPos": 9
   },
   "岩田絵里奈": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
-    "_avgPos": 1
+    "_avgPos": 1.5
   },
   "本田紗来": {
     "_count": 1,
@@ -15434,9 +15434,9 @@
   "秋山菜津子": {
     "rank": "veteran",
     "yomi": "あきやま なつこ",
-    "_count": 9,
+    "_count": 10,
     "_lead": 0,
-    "_avgPos": 10.1
+    "_avgPos": 10
   },
   "北原もも": {
     "_count": 4,
@@ -15516,9 +15516,9 @@
   "水橋研二": {
     "rank": "veteran",
     "yomi": "みずはし けんじ",
-    "_count": 13,
+    "_count": 14,
     "_lead": 0,
-    "_avgPos": 8.2
+    "_avgPos": 7.9
   },
   "千葉哲也": {
     "_count": 5,
@@ -15533,9 +15533,9 @@
   "森崎ウィン": {
     "rank": "star",
     "yomi": "もりさき ウィン",
-    "_count": 12,
+    "_count": 13,
     "_lead": 0,
-    "_avgPos": 6.7
+    "_avgPos": 6.9
   },
   "佐藤直子": {
     "_count": 3,
@@ -15763,9 +15763,9 @@
     "_avgPos": 7
   },
   "金澤美穂": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 21.5
+    "_avgPos": 15.7
   },
   "久我陽子": {
     "_count": 4,
@@ -15803,9 +15803,9 @@
     "_avgPos": 8
   },
   "松岡禎丞": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 8.7
+    "_avgPos": 8.8
   },
   "竹本英史": {
     "_count": 2,
@@ -15813,9 +15813,9 @@
     "_avgPos": 11
   },
   "小西克幸": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 0,
-    "_avgPos": 10.3
+    "_avgPos": 9.4
   },
   "佐藤彩加": {
     "_count": 1,
@@ -16053,47 +16053,47 @@
     "_avgPos": 11
   },
   "阿久津慶人": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 7
   },
   "永瀬ゆずな": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
     "_avgPos": 8.2
   },
   "朝倉あき": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 5
   },
   "法月康平": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 6
   },
   "加藤みづき": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 7
   },
   "柳沢太介": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 8
   },
   "夏目鈴": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 9
   },
   "堀夏喜": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 7
   },
   "濱田祐太郎": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 8
   },
@@ -16103,12 +16103,12 @@
     "_avgPos": 13
   },
   "加藤厚成": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 5
   },
   "白国秀樹": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 7
   },
@@ -16118,7 +16118,7 @@
     "_avgPos": 11
   },
   "小瀧望(WEST.)": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 3
   },
@@ -16138,52 +16138,52 @@
     "_avgPos": 4
   },
   "長尾純子": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
-    "_avgPos": 4.8
+    "_avgPos": 5
   },
   "呉城久美": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
-    "_avgPos": 5.8
+    "_avgPos": 6
   },
   "伊藤あさひ": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 5.2
+    "_avgPos": 5.6
   },
   "半田周平": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
-    "_avgPos": 8.8
+    "_avgPos": 9
   },
   "藤原しおり": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 3
   },
   "山根和馬": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 5
   },
   "小越勇輝": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 6
   },
   "石田ニコル": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 8
   },
   "ついひじ杏奈": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 9
   },
   "白羽ゆり": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 6
   },
@@ -16193,29 +16193,29 @@
     "_avgPos": 13
   },
   "谷口翔太": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 6
   },
   "濱田めぐみ": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 7
   },
   "福田麻由子": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 7
   },
   "松岡璃奈子": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 10
   },
   "田中裕二(爆笑問題)": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 10.6
+    "_avgPos": 11
   },
   "近江晃成": {
     "_count": 2,
@@ -16233,17 +16233,17 @@
     "_avgPos": 3
   },
   "青柳翔": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 3.7
   },
   "佐野圭亮": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 11
   },
   "宮澤寿梨": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 4
   },
@@ -16268,14 +16268,14 @@
     "_avgPos": 9
   },
   "住田萌乃": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
     "_avgPos": 3
   },
   "上田竜也": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 4.5
+    "_avgPos": 4.6
   },
   "笠原弘子": {
     "_count": 2,
@@ -16323,44 +16323,44 @@
     "_avgPos": 10
   },
   "石川由依": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 1
   },
   "小林ゆう": {
-    "_count": 8,
-    "_lead": 0,
-    "_avgPos": 6.9
-  },
-  "三上枝織": {
     "_count": 9,
     "_lead": 0,
-    "_avgPos": 8.4
+    "_avgPos": 6.6
   },
-  "谷山紀章": {
-    "_count": 7,
+  "三上枝織": {
+    "_count": 10,
     "_lead": 0,
     "_avgPos": 8.1
   },
+  "谷山紀章": {
+    "_count": 8,
+    "_lead": 0,
+    "_avgPos": 7.9
+  },
   "橋詰知久": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 8
   },
   "朴璐美": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 9
   },
   "小野大輔": {
-    "_count": 15,
+    "_count": 16,
     "_lead": 0,
-    "_avgPos": 8.9
+    "_avgPos": 9
   },
   "神谷浩史": {
-    "_count": 12,
+    "_count": 13,
     "_lead": 2,
-    "_avgPos": 6.4
+    "_avgPos": 6.8
   },
   "山路和弘": {
     "_count": 1,
@@ -16693,9 +16693,9 @@
     "_avgPos": 14
   },
   "浜中文一": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 13.5
+    "_avgPos": 12.3
   },
   "橋本良亮(A.B.C-Z)": {
     "_count": 11,
@@ -16788,14 +16788,14 @@
     "_avgPos": 2
   },
   "入来茉里": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 4
+    "_avgPos": 4.1
   },
   "カトウシンスケ": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 5
+    "_avgPos": 5.1
   },
   "加部亜門": {
     "_count": 1,
@@ -16818,9 +16818,9 @@
     "_avgPos": 4.8
   },
   "玄田哲章": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 1,
-    "_avgPos": 5.6
+    "_avgPos": 5
   },
   "勝生真沙子": {
     "_count": 3,
@@ -16848,9 +16848,9 @@
     "_avgPos": 0
   },
   "大塚剛央": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 1,
-    "_avgPos": 1
+    "_avgPos": 3.2
   },
   "市ノ瀬加那": {
     "_count": 6,
@@ -17078,9 +17078,9 @@
     "_avgPos": 10.5
   },
   "小宮浩信(三四郎)": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 5
+    "_avgPos": 4.3
   },
   "御手洗菜々": {
     "_count": 1,
@@ -17138,9 +17138,9 @@
     "_avgPos": 2.7
   },
   "関根明良": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 0,
-    "_avgPos": 4.9
+    "_avgPos": 5.5
   },
   "津田篤宏(ダイアン)": {
     "_count": 5,
@@ -17593,9 +17593,9 @@
     "_avgPos": 3
   },
   "杉山里穂": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
-    "_avgPos": 4
+    "_avgPos": 3.5
   },
   "水中雅章": {
     "_count": 1,
@@ -17718,7 +17718,7 @@
     "_avgPos": 11
   },
   "サポン・アッサワマンコーン": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
     "_avgPos": 2
   },
@@ -17738,12 +17738,12 @@
     "_avgPos": 10
   },
   "井出卓也": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
     "_avgPos": 1
   },
   "谷合純矢": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
     "_avgPos": 3
   },
@@ -17813,14 +17813,14 @@
     "_avgPos": 8.2
   },
   "村瀬歩": {
-    "_count": 7,
+    "_count": 9,
     "_lead": 0,
-    "_avgPos": 3.9
+    "_avgPos": 4.6
   },
   "堀江瞬": {
-    "_count": 4,
-    "_lead": 2,
-    "_avgPos": 3
+    "_count": 5,
+    "_lead": 3,
+    "_avgPos": 2.4
   },
   "白井悠介": {
     "_count": 2,
@@ -18858,9 +18858,9 @@
     "_avgPos": 10
   },
   "鳴海唯": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 1.3
+    "_avgPos": 1.9
   },
   "山田健人": {
     "_count": 2,
@@ -18913,9 +18913,9 @@
     "_avgPos": 5
   },
   "高野洸": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 3.3
+    "_avgPos": 3.4
   },
   "金井勇太": {
     "_count": 1,
@@ -19208,47 +19208,47 @@
     "_avgPos": 5
   },
   "斉藤梨絵": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 1
   },
   "多田野曜平": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 4
   },
   "田中真弓": {
-    "_count": 7,
+    "_count": 8,
     "_lead": 0,
     "_avgPos": 5
   },
   "村治学": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 6
   },
   "川庄美雪": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 7
   },
   "百々麻子": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 8
   },
   "倉本清子": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 9
   },
   "宮内敦士": {
-    "_count": 9,
+    "_count": 10,
     "_lead": 0,
-    "_avgPos": 10.6
+    "_avgPos": 10.5
   },
   "宮下栄治": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
     "_avgPos": 11
   },
@@ -19283,9 +19283,9 @@
     "_avgPos": 3
   },
   "川野直輝": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 3.7
+    "_avgPos": 3.5
   },
   "芳賀優里亜": {
     "_count": 1,
@@ -19293,7 +19293,7 @@
     "_avgPos": 4
   },
   "髙橋優斗": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
     "_avgPos": 2
   },
@@ -19358,9 +19358,9 @@
     "_avgPos": 22
   },
   "小山力也": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 3.6
+    "_avgPos": 3.2
   },
   "甲斐田裕子": {
     "_count": 1,
@@ -19368,7 +19368,7 @@
     "_avgPos": 26
   },
   "高木渉": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 4
   },
@@ -19388,9 +19388,9 @@
     "_avgPos": 1.5
   },
   "小野賢章": {
-    "_count": 2,
-    "_lead": 1,
-    "_avgPos": 1.5
+    "_count": 3,
+    "_lead": 2,
+    "_avgPos": 1
   },
   "寺澤百花": {
     "_count": 1,
@@ -19438,9 +19438,9 @@
     "_avgPos": 6
   },
   "斉藤貴美子": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 7
+    "_avgPos": 7.3
   },
   "井上剛": {
     "_count": 1,
@@ -19798,9 +19798,9 @@
     "_avgPos": 6
   },
   "ミキ": {
-    "_count": 1,
-    "_lead": 0,
-    "_avgPos": 7
+    "_count": 2,
+    "_lead": 1,
+    "_avgPos": 3.5
   },
   "鹿取茂雄": {
     "_count": 1,
@@ -19830,7 +19830,7 @@
   "浅野真澄": {
     "_count": 1,
     "_lead": 0,
-    "_avgPos": 6
+    "_avgPos": 5
   },
   "栁俊太郎": {
     "_count": 1,
@@ -19883,32 +19883,32 @@
     "_avgPos": 11
   },
   "千眼美子": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 8.5
+    "_avgPos": 7
   },
   "松山鷹志": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
     "_avgPos": 3
   },
   "浅沼晋太郎": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
     "_avgPos": 4
   },
   "武内駿輔": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
-    "_avgPos": 6.3
+    "_avgPos": 6
   },
   "河西健吾": {
-    "_count": 6,
+    "_count": 7,
     "_lead": 0,
-    "_avgPos": 6.7
+    "_avgPos": 6.6
   },
   "川島得愛": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
     "_avgPos": 9
   },
@@ -19933,19 +19933,19 @@
     "_avgPos": 2
   },
   "安済知佳": {
-    "_count": 5,
+    "_count": 6,
     "_lead": 0,
-    "_avgPos": 6.6
+    "_avgPos": 6.5
   },
   "山野井仁": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
-    "_avgPos": 5
+    "_avgPos": 6
   },
   "笠間淳": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
-    "_avgPos": 10
+    "_avgPos": 9
   },
   "峰晃弘": {
     "_count": 1,
@@ -19958,9 +19958,9 @@
     "_avgPos": 11
   },
   "青山吉能": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
-    "_avgPos": 8.5
+    "_avgPos": 10.7
   },
   "酒井広大": {
     "_count": 1,
@@ -19968,9 +19968,9 @@
     "_avgPos": 17
   },
   "葉山翔太": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
-    "_avgPos": 15
+    "_avgPos": 16.5
   },
   "綿貫竜之介": {
     "_count": 1,
@@ -19998,9 +19998,9 @@
     "_avgPos": 23
   },
   "子安武人": {
-    "_count": 9,
+    "_count": 10,
     "_lead": 3,
-    "_avgPos": 7.1
+    "_avgPos": 7.6
   },
   "ケンドーコバヤシ": {
     "_count": 4,
@@ -20588,9 +20588,9 @@
     "_avgPos": 4
   },
   "石川英郎": {
-    "_count": 3,
+    "_count": 4,
     "_lead": 0,
-    "_avgPos": 5.3
+    "_avgPos": 5.5
   },
   "大原さやか": {
     "_count": 2,
@@ -20668,12 +20668,12 @@
     "_avgPos": 9.7
   },
   "都家かつ江": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 1
   },
   "若原瞳": {
-    "_count": 4,
+    "_count": 5,
     "_lead": 0,
     "_avgPos": 3
   },
@@ -22758,32 +22758,32 @@
     "_avgPos": 30
   },
   "中田浩二": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 3
   },
   "田中秀幸": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 5
   },
   "古谷徹": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 7
   },
   "内田直哉": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 2
   },
   "桜井敏治": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 4
   },
   "家中宏": {
-    "_count": 2,
+    "_count": 3,
     "_lead": 0,
     "_avgPos": 5
   },
@@ -23293,12 +23293,12 @@
     "_avgPos": 9.3
   },
   "邑野みあ": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
     "_avgPos": 11
   },
   "加賀美早紀": {
-    "_count": 1,
+    "_count": 2,
     "_lead": 0,
     "_avgPos": 12
   },
@@ -24376,5 +24376,80 @@
     "_count": 1,
     "_lead": 0,
     "_avgPos": 20
+  },
+  "寺田心": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 13
+  },
+  "染谷隼生": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 16
+  },
+  "下京慶子": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 17
+  },
+  "門間航": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 2
+  },
+  "大城麗生": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 9
+  },
+  "ヒデ(ペナルティ)": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 10
+  },
+  "高橋侃": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 7
+  },
+  "アフロ": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 9
+  },
+  "廣田あいか": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 3
+  },
+  "塩山誠司": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 5
+  },
+  "STU48": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 2
+  },
+  "穂志もえか": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 9
+  },
+  "陽月華": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 6
+  },
+  "kemio": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 4
+  },
+  "芋生悠": {
+    "_count": 1,
+    "_lead": 0,
+    "_avgPos": 5
   }
 }
