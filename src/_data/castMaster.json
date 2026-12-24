@@ -9304,6 +9304,8 @@
     "_avgPos": 2
   },
   "安井順平": {
+    "rank": "veteran",
+    "yomi": "やすい じゅんぺい",
     "_count": 12,
     "_lead": 0,
     "_avgPos": 7.9
@@ -10603,6 +10605,7 @@
     "_avgPos": 19
   },
   "伊藤百花(AKB48)": {
+    "yomi": "いとう ももか",
     "_count": 4,
     "_lead": 0,
     "_avgPos": 6.3
@@ -11300,11 +11303,15 @@
     "_avgPos": 2.4
   },
   "渡部瑞貴": {
+    "rank": "star",
+    "yomi": "わたなべ みずき",
     "_count": 14,
     "_lead": 0,
     "_avgPos": 3.6
   },
   "佐古井隆之": {
+    "rank": "veteran",
+    "yomi": "さこい たかゆき",
     "_count": 12,
     "_lead": 0,
     "_avgPos": 5
@@ -11345,6 +11352,8 @@
     "_avgPos": 7.7
   },
   "金子大地": {
+    "rank": "veteran",
+    "yomi": "かねこ だいち",
     "_count": 13,
     "_lead": 0,
     "_avgPos": 3.7
@@ -11859,7 +11868,9 @@
     "_lead": 0,
     "_avgPos": 8
   },
-  "高橋耕次郎": {
+  "髙橋耕次郎": {
+    "rank": "veteran",
+    "yomi": "たかはし こうじろう",
     "_count": 15,
     "_lead": 0,
     "_avgPos": 9
@@ -12948,6 +12959,8 @@
     "_avgPos": 24
   },
   "山時聡真": {
+    "rank": "star",
+    "yomi": "さんとき そうま",
     "_count": 13,
     "_lead": 0,
     "_avgPos": 6.9
@@ -13053,6 +13066,8 @@
     "_avgPos": 15.4
   },
   "松田元太(Travis Japan)": {
+    "rank": "star",
+    "yomi": "まつだ げんた",
     "_count": 11,
     "_lead": 1,
     "_avgPos": 5.7
@@ -22808,6 +22823,8 @@
     "_avgPos": 13
   },
   "津嘉山正種": {
+    "rank": "veteran",
+    "yomi": "つかやま まさたね",
     "_count": 2,
     "_lead": 0,
     "_avgPos": 18
@@ -23718,6 +23735,8 @@
     "_avgPos": 20
   },
   "葉月里緒奈": {
+    "rank": "veteran",
+    "yomi": "はづき りおな",
     "_count": 1,
     "_lead": 0,
     "_avgPos": 22
@@ -23936,11 +23955,6 @@
     "_count": 1,
     "_lead": 0,
     "_avgPos": 7
-  },
-  "鶏むね肉": {
-    "_count": 1,
-    "_lead": 0,
-    "_avgPos": 3
   },
   "平埜生成": {
     "_count": 1,
@@ -24253,6 +24267,8 @@
     "_avgPos": 8
   },
   "趣里": {
+    "rank": "star",
+    "yomi": "しゅり",
     "_count": 1,
     "_lead": 0,
     "_avgPos": 10
@@ -24328,6 +24344,8 @@
     "_avgPos": 12
   },
   "大路恵美": {
+    "rank": "veteran",
+    "yomi": "おおじ めぐみ",
     "_count": 1,
     "_lead": 0,
     "_avgPos": 8

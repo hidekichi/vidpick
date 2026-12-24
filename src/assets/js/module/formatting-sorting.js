@@ -1,26 +1,4 @@
 import castMaster from "../../../_data/castMaster.json";
-/*
-
-const compareRanking = (a, b) => {
-  if (b.count !== a.count) return b.count - a.count;
-  if (b.lead !== a.lead) return b.lead - a.lead;
-  return a.avgPos - b.avgPos;
-};
-*/
-
-const readCastMasterJSON = (searchName) => {
-  return Object.entries(castMaster)
-    .filter(([prename, { } ]) => (prename === searchName))
-      .map( ([name, info]) => ({
-        name,
-        yomi: info.yomi ?? "",
-        count: info._count ?? 0,
-        avgPos: info._avgPos ?? 0,
-        lead: info._lead ?? 0,
-      }));
-};
-
-console.log("json: ", readCastMasterJSON("小栗旬"));
 
 const leftDay = (limit) =>
   Math.ceil((new Date(limit) - new Date()) / 864e5);
@@ -261,6 +239,12 @@ const buildCast = (cast) => {
  // 「、」区切り → 従来通り
  if (!hasRoles) {
    let inner = isArray ? cast.join("、") : cast;
+   let listCast = inner.split("、").map(lc => {
+     let yomi = castMaster[lc]?.yomi || "";
+      return yomi ? `<span title="${yomi}">${lc}</span>` : lc;
+   });
+   //console.log(listCast)
+   inner = listCast.join("、");
    inner = inner.replace(/\((.*?)\)/g, `<span class="artistGroup">($1)</span>`);
    return `<div class="cast">${inner}</div>`;
  }
