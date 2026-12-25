@@ -268,16 +268,39 @@ const buildCast = (cast) => {
    </div>`;
 };
 
+// formattedDeuration
+const formatDuration = (input) => {
+  // "45:00" / "1:30:00" / 数値(分) のどれでも総秒数にそろえる
+  const totalSeconds =
+    typeof input === "string" && input.includes(":")
+      ? input.split(":").reduce((acc, part) => acc * 60 + Number(part), 0)
+      : parseFloat(input) * 60;
+
+  const hours = Math.floor(totalSeconds / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+
+  const parts = [];
+  if (hours) parts.push(`${hours}時間`);
+  if (minutes) parts.push(`${minutes}分`);
+  if (seconds) parts.push(`${seconds}秒`);
+  return parts.join("") || "0分";
+};
+
 // head部分はTVerとYoutubeで構造が違う
-const buildHead = (d) => d.type === "youtube"
+const buildHead = (d) => {
+  let movieTime = d.type === "youtube" ? d.episode?.split("分")[0] || d.episode : d.duration?.split("分")[0] || d.duration;
+  const movieDuration = formatDuration(movieTime);
+  return d.type === "youtube"
   ? `<span class="title">${d.title}</span>
      <span class="channel">${d.season}</span>
      <span class="date">${d.year}</span>
-     <span class="duration">${d.episode}</span>`
+     <span class="duration"><span title="${movieDuration}">${d.episode}</span></span>`
   : `<span class="title">${d.title}</span>
      <span class="broadcastYear">${d.year}<span class="season">${d.season}</span></span>
      <span class="episode">${d.episode}</span>
-     ${d.duration ? `<span class="duration" title="複数動画の場合は、最初の動画の時間">${d.duration}</span>` : ""}`;
+     ${d.duration ? `<span class="duration" title="複数動画の場合は、最初の動画の時間"><span title="${movieDuration}">${d.duration}</span></span>` : ""}`
+};
 
 const allVideoData = [];
 
