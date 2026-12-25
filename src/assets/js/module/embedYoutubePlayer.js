@@ -1,6 +1,6 @@
 export function embbedYoutubePlayer() {
 	const makeData = (url) => {
-		const iframeSrc = '//www.youtube.com/embed/';
+		const iframeSrc = 'https://www.youtube-nocookie.com/embed/';
 
 		let dats = [];
 		let pickupID;
@@ -116,7 +116,7 @@ export function embbedYoutubePlayer() {
 	});
 
 	document.addEventListener('click', (e) => {
-		if (e.target.classList.contains('play-button')) {
+		if (e.target.closest('play-button')) {
 			const target = e.target.getAttribute('data-target');
 			const targetIframe = document.getElementById(target);
 			targetIframe.setAttribute('src', targetIframe.getAttribute('data-src'));
