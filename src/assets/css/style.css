@@ -2327,6 +2327,14 @@ kbd {
     padding-inline: 1em;
     margin-inline: auto;
   }
+
+  .ongoing-sublist{
+    margin-block-start: 1.5em;
+
+    .post-card {
+      padding-inline-start: 2em;
+    }
+  }
 }
 
 .ytp {

@@ -313,6 +313,34 @@ export default async function (eleventyConfig) {
     return noDraft(api.getFilteredByTag("individual")).reverse();
   });
 
+  eleventyConfig.addCollection("ongoingSections", (api) => {
+    const posts = api
+      .getFilteredByGlob("src/ongoing/**/*.{njk,md}")
+      .filter((post) => post.fileSlug !== "ongoing-list")
+      .sort((a, b) => b.date - a.date);   // 新しい順
+
+    // individual タグの有無で仕分ける
+    // 通常記事にも Youtube タグが付いているので、Youtube タグでは分けられない
+    const individual = posts.filter((p) => p.data.tags?.includes("individual"));
+    const normal = posts.filter(
+      (p) => !p.data.tags?.includes("individual") && p.fileSlug !== "youtube-ongoing"
+    );
+
+    // 通常記事を年ごとにまとめる
+    const years = new Map();
+    for (const post of normal) {
+      const year = post.data.ongoingYear ?? post.date.getFullYear();
+      if (!years.has(year)) years.set(year, []);
+      years.get(year).push(post);
+    }
+
+    const sections = [...years]
+        .sort((a, b) => b[0] - a[0])
+        .map(([year, posts]) => ({ label: String(year), posts }));
+    sections.push({ label: "Youtube", posts: individual });
+    return sections;
+  });
+
   // -----------------------------------------------------------------
   // shortcode
   // -----------------------------------------------------------------
