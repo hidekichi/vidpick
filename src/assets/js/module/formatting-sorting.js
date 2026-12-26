@@ -523,6 +523,8 @@ for (let i = 0; i < targets.length; i++) {
   };
   */
 
+
+/*
   const LEAD_ZONE = 3; // 主演格とみなす人数
 
   // 2作品間の関連スコアを計算
@@ -547,9 +549,45 @@ for (let i = 0; i < targets.length; i++) {
 
     return score;
   };
+*/
+
+// その作品の中での「役どころ」の重み
+const personWeight = (name, i, len) => {
+  const m = castMaster[name] ?? {};
+  const pos = [12, 10, 8, 6, 5, 4, 3][i] ?? 2;
+  const floor = m.rank === "star" ? 8 : m.rank === "veteran" ? 7 : 0;
+
+  let w = Math.max(pos, floor);              // ランクは下限として効く
+  if (i === len - 1 && len > 3) w += 2;      // 締めのクレジット
+  w += Math.min(m._lead ?? 0, 3) * 0.5;      // 主演歴は少しだけ
+  if (m._avgPos != null && m._avgPos <= 2) w += 1;
+
+  return i === 0 ? w : Math.min(w, 11);      // 主演は超えない
+};
+
+// 2作品間の関連スコア
+const calcRelationScore = (castA, castB, titleA = "", titleB = "") => {
+  const posB = new Map(castB.map((name, j) => [name, j]));
+  let score = titleA && titleA === titleB ? 12 : 0;   // シリーズもの
+
+  castA.forEach((name, i) => {
+    const j = posB.get(name);
+    if (j === undefined) return;
+
+    const m = castMaster[name] ?? {};
+    // ランクのある人は割り引かない。無ランクの常連だけ少し割り引く
+    const rarity = m.rank ? 1 : 1 / Math.sqrt(1 + (m._count ?? 0) / 10);
+    score += Math.sqrt(
+      personWeight(name, i, castA.length) *
+      personWeight(name, j, castB.length)
+    ) * rarity;
+  });
+
+  return score;
+};
 
   // クラスタリング本体をスコアベースに変更
-  const clusterCastWithinList = (list, targetCatId, threshold = 20) => {
+  const clusterCastWithinList = (list, targetCatId, threshold = 10) => {
     const targetIdxs = [];
     list.forEach((item, i) => { if (item.d.catId === targetCatId) targetIdxs.push(i); });
     if (targetIdxs.length < 2) return list;
@@ -565,7 +603,11 @@ for (let i = 0; i < targets.length; i++) {
     const scoreMatrix = Array.from({ length: n }, () => new Array(n).fill(0));
     for (let i = 0; i < n; i++) {
       for (let j = i + 1; j < n; j++) {
-        const s = calcRelationScore(castArrays[i], castArrays[j]);
+        //const s = calcRelationScore(castArrays[i], castArrays[j]);
+        const s = calcRelationScore(
+          castArrays[i], castArrays[j],
+          targets[i].d.title, targets[j].d.title
+        );
         scoreMatrix[i][j] = s;
         scoreMatrix[j][i] = s;
       }
@@ -575,6 +617,7 @@ for (let i = 0; i < targets.length; i++) {
     //const used = new Array(n).fill(false);
     //const order = [];
 
+    /*
     const columns = [];
 
     for (let i = 0; i < n; i++) {           // 上(新しい方)から順に引く
@@ -598,30 +641,63 @@ for (let i = 0; i < targets.length; i++) {
       ...col.members.sort((a, b) => b.score - a.score).map(m => m.idx),
     ]);
 
-    /*
-    for (let i = 0; i < n; i++) {
-      if (used[i]) continue;
-      used[i] = true;
-      order.push(i);
+    */
 
-      // iと最もスコアの高い未使用要素を連鎖的に引き寄せる
-      let current = i;
-      while (true) {
-        let bestJ = -1, bestScore = threshold; // しきい値未満は繋げない
-        for (let j = 0; j < n; j++) {
-          if (used[j]) continue;
-          if (scoreMatrix[current][j] > bestScore) {
-            bestScore = scoreMatrix[current][j];
-            bestJ = j;
-          }
-        }
-        if (bestJ === -1) break;
-        used[bestJ] = true;
-        order.push(bestJ);
-        current = bestJ;
+   // const columns = [];
+
+    // しきい値を超えたペアをすべてつないでグループ化（Union-Find）
+    const parent = targets.map((_, i) => i);
+    const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+    const union = (a, b) => {
+      const ra = find(a), rb = find(b);
+      if (ra !== rb) parent[rb] = ra;
+    };
+
+    for (let i = 0; i < n; i++) {
+      for (let j = i + 1; j < n; j++) {
+        if (scoreMatrix[i][j] > threshold) union(i, j);
       }
     }
-    */
+
+    const groups = new Map();
+    for (let i = 0; i < n; i++) {
+      const root = find(i);
+      if (!groups.has(root)) groups.set(root, []);
+      groups.get(root).push(i);
+    }
+
+    // グループ内：置いたものの中で一番近い相手の隣に挿入していく
+    const orderGroup = (members) => {
+      if (members.length < 2) return members;
+      const placed = [members[0]];
+      const rest = new Set(members.slice(1));
+
+      while (rest.size) {
+        let next = -1, anchor = -1, best = -Infinity;
+        for (const idx of rest) {
+          for (const p of placed) {
+            if (scoreMatrix[p][idx] > best) {
+              best = scoreMatrix[p][idx];
+              next = idx;
+              anchor = p;
+            }
+          }
+        }
+        rest.delete(next);
+
+        const at = placed.indexOf(anchor);
+        const left  = at > 0 ? scoreMatrix[placed[at - 1]][anchor] : -Infinity;
+        const right = at < placed.length - 1 ? scoreMatrix[anchor][placed[at + 1]] : -Infinity;
+        // 既にある強い隣接は割らず、弱い側に入れる
+        placed.splice(left <= right ? at : at + 1, 0, next);
+      }
+      return placed;
+    };
+
+    // グループの位置は、その中で一番先に引いたカードの位置で決める
+    const order = [...groups.values()]
+      .sort((a, b) => a[0] - b[0])
+      .flatMap(orderGroup);
 
     const reorderedTargets = order.map(i => targets[i]);
     const result = [...list];
