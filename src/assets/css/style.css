@@ -2864,7 +2864,7 @@ kbd {
 
         &:not(:has(a))::before {
           display:block;
-          content: "（現在は該当なし）";
+          content: "（現在のページでは該当なし）";
           color: #999;
         }
       }

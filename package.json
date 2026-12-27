@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"eleventy --serve --incremental\" \"vite\"",
+    "dev": "concurrently \"eleventy --serve\" \"vite\"",
     "build": "eleventy && vite build",
     "build-cast-master": "node scripts/build-cast-master.js",
     "preview": "npx serve _site",
@@ -11,24 +11,24 @@
     "fresh": "npm run clean && npm run dev"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^6.0.4",
     "@11ty/eleventy-navigation": "^1.0.5",
-    "@11ty/eleventy-plugin-rss": "^3.0.0",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
-    "@tailwindcss/vite": "^4.0.0",
-    "fast-glob": "^3.3.0",
-    "fs-extra": "^11.2.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "fast-glob": "^3.3.3",
+    "fs-extra": "^11.4.1",
     "luxon": "^3.7.2",
-    "markdown-it": "^14.2.0",
-    "markdown-it-attrs": "^4.3.1",
-    "markdown-it-multimd-table-ext": "^4.2.35",
+    "markdown-it": "^14.4.0",
+    "markdown-it-attrs": "^4.5.0",
+    "markdown-it-multimd-table-ext": "^4.2.36",
     "markdown-it-ruby": "^1.1.2",
     "nunjucks": "^3.2.4",
-    "serve": "^14.2.6",
+    "serve": "^14.2.8",
     "tailwindcss": "^4.0.0",
-    "vite": "^6.0.0"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "concurrently": "^10.1.0"
