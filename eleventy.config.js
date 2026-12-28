@@ -31,7 +31,9 @@ export default async function (eleventyConfig) {
   //eleventyConfig.watchIgnores.add("src/assets");
 
   eleventyConfig.watchIgnores.add("src/assets/css/**");
-  eleventyConfig.watchIgnores.add("src/assets/js/**");
+  //eleventyConfig.watchIgnores.add("src/assets/js/**");
+
+  eleventyConfig.addWatchTarget("src/posts/**/*.{njk,md}", { resetConfig: true });
 
   // passthrough を実コピーにする（Vite の root から見えるようにするため）
   //eleventyConfig.setServerPassthroughCopyBehavior("copy");
