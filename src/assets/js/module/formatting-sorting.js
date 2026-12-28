@@ -467,89 +467,6 @@ export function formattingSorting() {
     return result.map(s => s.trim()).filter(Boolean);
   };
 
-  /*
-  // list内でcatIdが一致する要素だけを対象にクラスタリングし、
-  // 他のcatIdの要素の位置(スロット)は一切動かさない
-  const clusterCastWithinList = (list, targetCatId) => {
-    const targetIdxs = [];
-    list.forEach((item, i) => { if (item.d.catId === targetCatId) targetIdxs.push(i); });
-    if (targetIdxs.length < 2) return list; // 対象が1件以下なら何もしない
-
-    const targets = targetIdxs.map(i => list[i]);
-    const castArrays = targets.map(t =>
-      splitCastSafe(Array.isArray(t.d.cast) ? t.d.cast.join("、") : t.d.cast)
-    );
-
-    // Union-Find
-    const parent = targets.map((_, i) => i);
-    const find = (i) => (parent[i] === i ? i : (parent[i] = find(parent[i])));
-    const union = (a, b) => {
-      const ra = find(a), rb = find(b);
-      if (ra !== rb) parent[ra] = rb;
-    };
-
-
-for (let i = 0; i < targets.length; i++) {
-  for (let j = i + 1; j < targets.length; j++) {
-    const sameLead = castArrays[i][0] && castArrays[i][0] === castArrays[j][0];
-    const overlapNames = castArrays[i].filter(name => castArrays[j].includes(name));
-
-    // 主演一致は無条件、脇役重複は2人以上必要
-    const strongEnough = sameLead || overlapNames.length >=2;
-
-    if (strongEnough) {
-      union(i, j);
-    }
-  }
-}
-    // 元の順番を保ったまま、同じグループのものだけ隣接させる
-    const visited = new Set();
-    const reorderedTargets = [];
-    targets.forEach((_, i) => {
-      if (visited.has(i)) return;
-      const gid = find(i);
-      targets.forEach((t2, j) => {
-        if (!visited.has(j) && find(j) === gid) {
-          reorderedTargets.push(t2);
-          visited.add(j);
-        }
-      });
-    });
-
-    // 元のスロット位置に、並べ替え後の中身を戻す
-    const result = [...list];
-    targetIdxs.forEach((slot, k) => { result[slot] = reorderedTargets[k]; });
-    return result;
-  };
-  */
-
-
-/*
-  const LEAD_ZONE = 3; // 主演格とみなす人数
-
-  // 2作品間の関連スコアを計算
-  const calcRelationScore = (castA, castB) => {
-    let score = 0;
-
-    castA.forEach((name, i) => {
-      const j = castB.indexOf(name);
-      if (j === -1) return;
-
-      const aIsLead = i === 0;
-      const bIsLead = j === 0;
-      const aInZone = i < LEAD_ZONE;
-      const bInZone = j < LEAD_ZONE;
-
-      if (aIsLead && bIsLead)                                score += 100; // 主演同士
-      else if ((aIsLead && bInZone) || (bIsLead && aInZone)) score += 50;  // 主演↔メイン圏内
-      else if (aInZone && bInZone)                           score += 30;  // メイン圏内同士
-      else if (aIsLead || bIsLead)                           score += 20;  // 主演↔圏外
-      else                                                   score += 5;   // それ以外
-    });
-
-    return score;
-  };
-*/
 
 // その作品の中での「役どころ」の重み
 const personWeight = (name, i, len) => {
@@ -587,7 +504,7 @@ const calcRelationScore = (castA, castB, titleA = "", titleB = "") => {
 };
 
   // クラスタリング本体をスコアベースに変更
-  const clusterCastWithinList = (list, targetCatId, threshold = 10) => {
+  const clusterCastWithinList = (list, targetCatId, threshold = 11) => {
     const targetIdxs = [];
     list.forEach((item, i) => { if (item.d.catId === targetCatId) targetIdxs.push(i); });
     if (targetIdxs.length < 2) return list;
