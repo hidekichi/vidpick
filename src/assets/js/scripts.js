@@ -130,7 +130,8 @@ const loadIsFeatured = async () => {
   set_isFeatured();
 };
 
-window.addEventListener("load", loadIsFeatured);
+// window.addEventListener("load", loadIsFeatured);
+document.addEventListener("DOMContentLoaded", loadIsFeatured);
 mediaQuery.addEventListener("change", loadIsFeatured);
 
 // サムネイルカードが入る親要素

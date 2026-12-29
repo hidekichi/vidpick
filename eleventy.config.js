@@ -31,7 +31,7 @@ export default async function (eleventyConfig) {
   //eleventyConfig.watchIgnores.add("src/assets");
 
   eleventyConfig.watchIgnores.add("src/assets/css/**");
-  //eleventyConfig.watchIgnores.add("src/assets/js/**");
+  eleventyConfig.watchIgnores.add("src/assets/js/**");
 
   eleventyConfig.addWatchTarget("src/posts/**/*.{njk,md}", { resetConfig: true });
 

@@ -17,12 +17,16 @@ function setFeaturedGenre(targetId) {
   header.scrollIntoView();
 }
 
-export function set_isFeatured() {
-  const scope = ["youtube-ongoing", "nmb-channel", "akb-channel"];
+// todo  asyncを何とか活かして画像の読み込みを邪魔せず書き換える感じにしたい
+export async function set_isFeatured() {
+  const scope = [
+    "youtube-ongoing", "nmb-channel", "akb-channel", "game-channel", "movie-channel"
+  ];
+
   if (scope.find(f => location.pathname.includes(f))) {
-      setFeaturedGenre('youtube');
-      return;
-    }
+    setFeaturedGenre('youtube');
+    return;
+  }
 
   const activeGenres = Array.from(
     document.querySelectorAll('.layout > div[id]:has(p)'),
@@ -44,7 +48,6 @@ export function set_isFeatured() {
 
     menu.addEventListener("click", (e) => {
       const targetValue = e.currentTarget.dataset.target;
-      //const targetElement = document.getElementById(targetValue);
 
       if (!document.startViewTransition) {
         setFeaturedGenre(targetValue);
