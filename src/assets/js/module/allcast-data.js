@@ -64,21 +64,6 @@ const collectDramaByCast = (starNames) => {
 
 
 /*
-const getStepColor = (rank) => {
-    const maxSteps = 20;
-    const startHue = 80;
-    const endHue = 220;
-    const clampedStep = Math.max(1, Math.min(rank, maxSteps));
-    const ratio = (clampedStep - 1) / (maxSteps - 1);
-    const hue = Math.round(startHue + (endHue - startHue) * ratio);
-
-    return `hsl(${hue}, 90%, 50%)`;
-};
-console.log("color: ", getStepColor(1));
-*/
-
-
-/*
 ranks | star, veteran, mix | string
 */
 export function starrank(ranks) {
@@ -119,28 +104,18 @@ export function starrank(ranks) {
     const position = index + 1;
     const nameEl = document.createElement("div");
     nameEl.className = "name";
-    //const nameYomi = createRuby(name, yomi);
 
     if (lastCount !== null && count !== lastCount) {
       rank = position;
-
-      //rank = position > 1 ? position : rank;
     }
     lastCount = count;
 
     const outRankEl = document.createElement("span");
     outRankEl.className = "rank";
-    //outRankEl.style.color = getStepColor(rank);
     outRankEl.textContent = rank.toString().padStart(2, "0");
 
     nameEl.append(outRankEl);
     appendRuby(nameEl, name, yomi);
-
-    //const outRank = `<span class="rank">${rank.toString().padStart(2, "0")}</span>`;
-    //nameEl.textContent = name;
-    //nameEl.innerHTML = `${ nameYomi }(${count})`;
-    //nameEl.innerHTML = `${outRank}${nameYomi}`;
-    //console.log("yomi: ", yomi)
 
     const titlesEl = document.createElement("div");
     titlesEl.className = "titles";

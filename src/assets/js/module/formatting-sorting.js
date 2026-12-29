@@ -583,7 +583,79 @@ const calcRelationScore = (castA, castB, titleA = "", titleB = "") => {
       groups.get(root).push(i);
     }
 
+    const orderByLeaderSubgroups = (members, castArrays, scoreMatrix, titles = []) => {
+      const leadOf = (i) => castArrays[i][0];
+      const appearance = new Map();
+      const leadCount = new Map();
+      for (const i of members) {
+        for (const name of new Set(castArrays[i])) appearance.set(name, (appearance.get(name) ?? 0) + 1);
+        leadCount.set(leadOf(i), (leadCount.get(leadOf(i)) ?? 0) + 1);
+      }
+      const isCandidate = (name) => (leadCount.get(name) ?? 0) > 0 && (appearance.get(name) ?? 0) >= 2;
+
+      // 同タイトル（シリーズ）は分けずに1単位として扱う
+      const units = [];
+      const byTitle = new Map();
+      for (const i of members) {
+        const title = titles[i];
+        if (title && members.filter(j => titles[j] === title).length > 1) {
+          if (!byTitle.has(title)) { const u = []; byTitle.set(title, u); units.push(u); }
+          byTitle.get(title).push(i);
+        } else units.push([i]);
+      }
+
+      const subgroups = new Map(); // leader -> unit[]
+      const assign = (leader, unit) => {
+        if (!subgroups.has(leader)) subgroups.set(leader, []);
+        subgroups.get(leader).push(unit);
+      };
+
+      for (const unit of units) {
+        const ownCandidate = unit.map(leadOf).find(isCandidate);
+        if (ownCandidate) { assign(ownCandidate, unit); continue; }
+        // 自分の先頭が候補でない場合、2番手以降にいる候補リーダーへ付ける
+        let best = null;
+        for (const i of unit) {
+          castArrays[i].slice(1).forEach((name, pos) => {
+            if (!isCandidate(name)) return;
+            const score = Math.max(...members.filter(j => leadOf(j) === name).map(j => scoreMatrix[i][j]));
+            if (!best || score > best.score || (score === best.score && pos < best.pos)) best = { name, score, pos };
+          });
+        }
+        assign(best?.name ?? leadOf(unit[0]), unit);
+      }
+
+      const groups = [...subgroups.entries()].map(([leader, us]) => {
+        const own = us.filter(u => u.some(i => leadOf(i) === leader));
+        const attached = us.filter(u => !own.includes(u));
+        const ownCards = own.flat();
+        attached.sort((a, b) => {
+          const s = (u) => Math.max(...u.flatMap(i => ownCards.map(j => scoreMatrix[i][j])));
+          return s(b) - s(a);
+        });
+        const cards = [...own, ...attached].flat();
+        return { leader, cards, firstPos: Math.min(...cards.map(i => members.indexOf(i))) };
+      });
+
+      const placed = [];
+      const rest = [...groups];
+      placed.push(rest.splice(rest.reduce((bi, g, i) => g.firstPos < rest[bi].firstPos ? i : bi, 0), 1)[0]);
+      while (rest.length) {
+        let bestI = 0, bestBridge = -Infinity;
+        rest.forEach((g, gi) => {
+          const bridge = Math.max(...placed.flatMap(p => p.cards.flatMap(a => g.cards.map(b => scoreMatrix[a][b]))));
+          if (bridge > bestBridge || (bridge === bestBridge && g.firstPos < rest[bestI].firstPos)) { bestBridge = bridge; bestI = gi; }
+        });
+        placed.push(rest.splice(bestI, 1)[0]);
+      }
+      return placed.flatMap(g => g.cards);
+    };
+
     // グループ内：置いたものの中で一番近い相手の隣に挿入していく
+    const orderGroup = (members) =>
+      orderByLeaderSubgroups(members, castArrays, scoreMatrix, targets.map(t => t.d.title));
+
+    /*
     const orderGroup = (members) => {
       if (members.length < 2) return members;
       const placed = [members[0]];
@@ -610,6 +682,8 @@ const calcRelationScore = (castA, castB, titleA = "", titleB = "") => {
       }
       return placed;
     };
+
+    */
 
     // グループの位置は、その中で一番先に引いたカードの位置で決める
     const order = [...groups.values()]
